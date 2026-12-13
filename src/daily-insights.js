@@ -13,6 +13,15 @@ const isObject = value => !!value && typeof value === 'object' && !Array.isArray
 const isTime = value => Number.isFinite(value) && value >= 0 && value <= 253402214400000;
 const isText = (value, max = 600) => typeof value === 'string' && value.trim().length > 0 && value.length <= max;
 const dateText = (year, month, day) => `${String(year).padStart(4, '0')}-${String(month).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+const GOAL_MINUTES = new Set([0, 10, 15, 20, 30, 45, 60]);
+const WEEKDAYS = Object.freeze(['周一', '周二', '周三', '周四', '周五', '周六', '周日']);
+const safeGoalMinutes = value => GOAL_MINUTES.has(value) ? value : 0;
+const validDayTime = (timeDays, timeAvailable, dayKey) => timeAvailable === true && isObject(timeDays)
+  && Object.hasOwn(timeDays, dayKey) && Number.isFinite(timeDays[dayKey]) && timeDays[dayKey] >= 0 ? timeDays[dayKey] : null;
+const dayEpochNumber = dayKey => {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(dayKey || '');
+  return m ? Math.floor(Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3])) / 86400000) : null;
+};
 export function localDay(at) {
   if (!isTime(at)) return null;
   const date = new Date(at);
@@ -176,9 +185,9 @@ function summarize(events) {
   stats.accuracy = stats.independentAttempts ? 100 * stats.independentCorrect / stats.independentAttempts : null;
   return stats;
 }
-export function buildDailyReport(snapshot, { at = Date.now(), timeMs = null, timeAvailable = true, dueCount = 0 } = {}) {
-  const day = localDay(at), source = isObject(snapshot) ? snapshot : {};
-  const seen = new Set(), today = [];
+function parseSnapshotEvents(snapshot) {
+  const source = isObject(snapshot) ? snapshot : {};
+  const seen = new Set(), events = [], eventsByDay = new Map();
   let invalidCount = Number.isSafeInteger(source.invalidCount) && source.invalidCount >= 0 ? source.invalidCount : 1;
   if (!Array.isArray(source.events)) invalidCount++;
   for (const raw of Array.isArray(source.events) ? source.events : []) {
@@ -186,12 +195,90 @@ export function buildDailyReport(snapshot, { at = Date.now(), timeMs = null, tim
     if (!event) { invalidCount++; continue; }
     if (seen.has(event.id)) continue;
     seen.add(event.id);
-    if (event.day === day) today.push(event);
+    events.push(event);
+    if (!eventsByDay.has(event.day)) eventsByDay.set(event.day, []);
+    eventsByDay.get(event.day).push(event);
   }
   const startedAt = isTime(source.startedAt) ? source.startedAt : null;
+  return { source, events, eventsByDay, startedAt, invalidCount, gap: source.gap === true };
+}
+
+export function buildStudyStreak({ eventsByDay = new Map(), timeDays = null, timeAvailable = true, at = Date.now(), goalMinutes = 0 } = {}) {
+  const todayKey = localDay(at);
+  if (todayKey === null) return null;
+  const eventsMap = eventsByDay instanceof Map ? eventsByDay : new Map();
+  const validGoal = safeGoalMinutes(goalMinutes), goalMs = validGoal * 60000;
+  const date = new Date(at);
+  const year = date.getFullYear(), month = date.getMonth(), dayNum = date.getDate();
+  const keyAtOffset = delta => {
+    const d = new Date(year, month, dayNum + delta);
+    return { key: dateText(d.getFullYear(), d.getMonth() + 1, d.getDate()), date: d };
+  };
+  const isDayActive = dayKey => {
+    const tMs = validDayTime(timeDays, timeAvailable, dayKey);
+    return (tMs !== null && tMs >= 60000) || (eventsMap.get(dayKey)?.length || 0) > 0;
+  };
+  const todayActive = isDayActive(todayKey);
+  let current = 0;
+  for (let offset = todayActive ? 0 : -1, steps = 0; steps < 3660; offset--, steps++) {
+    if (isDayActive(keyAtOffset(offset).key)) current++;
+    else break;
+  }
+  const activeDayKeys = new Set();
+  for (const [k, list] of eventsMap) {
+    if (Array.isArray(list) && list.length > 0 && dayEpochNumber(k) !== null) activeDayKeys.add(k);
+  }
+  if (timeAvailable === true && isObject(timeDays)) {
+    for (const [k, ms] of Object.entries(timeDays)) {
+      if (dayEpochNumber(k) !== null && Number.isFinite(ms) && ms >= 60000) activeDayKeys.add(k);
+    }
+  }
+  const sortedEpochs = [...activeDayKeys].map(dayEpochNumber).sort((a, b) => a - b);
+  let longest = current, run = 0, prevEpoch = null;
+  for (const epoch of sortedEpochs) {
+    run = prevEpoch !== null && epoch === prevEpoch + 1 ? run + 1 : 1;
+    if (run > longest) longest = run;
+    prevEpoch = epoch;
+  }
+  let activeDays30 = 0;
+  for (let i = 0; i < 30; i++) {
+    if (isDayActive(keyAtOffset(-i).key)) activeDays30++;
+  }
+  const todayDow = (date.getDay() + 6) % 7;
+  const calendar = [];
+  for (let idx = 0; idx < 42; idx++) {
+    const delta = -todayDow - 35 + idx;
+    const { key: cellKey, date: cellDate } = keyAtOffset(delta);
+    const isFuture = delta > 0, isToday = delta === 0;
+    const cellTimeMs = isFuture ? null : validDayTime(timeDays, timeAvailable, cellKey);
+    const active = !isFuture && isDayActive(cellKey);
+    const goalMet = !isFuture && validGoal > 0 && cellTimeMs !== null && cellTimeMs >= goalMs;
+    calendar.push({ day: cellKey, dayOfMonth: cellDate.getDate(), active, goalMet, isToday, isFuture, timeMs: cellTimeMs });
+  }
+  const todayMs = validDayTime(timeDays, timeAvailable, todayKey);
+  const goalMet = validGoal > 0 && todayMs !== null && todayMs >= goalMs;
+  const goalProgress = validGoal > 0 && timeAvailable === true ? Math.min(1, (todayMs || 0) / goalMs) : null;
+  return { current, longest, activeDays30, todayActive, todayMs, goalMinutes: validGoal, goalMs, goalMet, goalProgress, calendar };
+}
+
+export function buildDailyReport(snapshot, { at = Date.now(), timeMs = null, timeAvailable = true, timeDays = null, dueCount = 0, goalMinutes = 0 } = {}) {
+  const day = localDay(at);
+  const { source, eventsByDay, startedAt, invalidCount } = parseSnapshotEvents(snapshot);
+  const today = day === null ? [] : (eventsByDay.get(day) || []);
   const available = source.available === true && startedAt !== null && invalidCount === 0 && day !== null;
   const date = day === null ? null : new Date(at);
   const dayStart = date ? new Date(date.getFullYear(), date.getMonth(), date.getDate()).getTime() : null;
+  const trend7d = date ? Array.from({ length: 7 }, (_, index) => {
+    const offset = 6 - index;
+    const d = new Date(date.getFullYear(), date.getMonth(), date.getDate() - offset);
+    const dKey = dateText(d.getFullYear(), d.getMonth() + 1, d.getDate());
+    const dayEvents = eventsByDay.get(dKey) || [];
+    const knownTime = validDayTime(timeDays, timeAvailable, dKey);
+    const dayTimeMs = knownTime !== null ? knownTime
+      : offset === 0 && timeAvailable === true && Number.isFinite(timeMs) && timeMs >= 0 ? timeMs : null;
+    return { day: dKey, shortLabel: `${d.getMonth() + 1}/${d.getDate()}`, isToday: offset === 0, timeMs: dayTimeMs, ...summarize(dayEvents) };
+  }) : [];
+  const streak = day === null ? null : buildStudyStreak({ eventsByDay, timeDays, timeAvailable, at, goalMinutes });
   const priorities = new Map();
   for (const event of today) {
     if (event.kind !== 'answer' || !event.first) continue;
@@ -218,5 +305,104 @@ export function buildDailyReport(snapshot, { at = Date.now(), timeMs = null, tim
     timeMs: timeAvailable === true && Number.isFinite(timeMs) && timeMs >= 0 ? timeMs : null,
     dueCount: Number.isSafeInteger(dueCount) && dueCount >= 0 ? dueCount : null,
     ...summarize(today), modes: DAILY_MODES.map(mode => ({ ...mode, ...summarize(today.filter(event => event.mode === mode.id)) })),
+    trend7d,
+    streak,
     priorities: ranked };
+}
+
+function summarizeWeekRange(startDate, { todayMidnight, eventsByDay, timeDays, timeAvailable }) {
+  const days = [], weekEvents = [];
+  let activeDays = 0;
+  for (let i = 0; i < 7; i++) {
+    const d = new Date(startDate.getFullYear(), startDate.getMonth(), startDate.getDate() + i);
+    const dKey = dateText(d.getFullYear(), d.getMonth() + 1, d.getDate());
+    const msMidnight = d.getTime();
+    const isToday = msMidnight === todayMidnight;
+    const isFuture = msMidnight > todayMidnight;
+    const dayEvents = isFuture ? [] : (eventsByDay.get(dKey) || []);
+    const dayTimeMs = isFuture ? null : validDayTime(timeDays, timeAvailable, dKey);
+    const active = !isFuture && ((dayTimeMs !== null && dayTimeMs >= 60000) || dayEvents.length > 0);
+    if (active) activeDays++;
+    if (!isFuture) weekEvents.push(...dayEvents);
+    days.push({
+      day: dKey, weekday: WEEKDAYS[i], shortLabel: `${d.getMonth() + 1}/${d.getDate()}`,
+      isToday, isFuture, timeMs: dayTimeMs, active, ...summarize(dayEvents)
+    });
+  }
+  const timeMs = timeAvailable === true
+    ? days.filter(x => !x.isFuture && x.timeMs !== null).reduce((sum, x) => sum + x.timeMs, 0)
+    : null;
+  return { days, weekEvents, totals: { ...summarize(weekEvents), timeMs, activeDays } };
+}
+
+export function buildWeeklyReport(snapshot, { at = Date.now(), weekOffset = 0, timeDays = null, timeAvailable = true, masteredCount = null, learnedCount = null, totalWords = null } = {}) {
+  const safeAt = isTime(at) ? at : Date.now();
+  const safeOffset = Number.isFinite(weekOffset) ? Math.max(0, Math.min(52, Math.trunc(weekOffset))) : 0;
+  const { source, events, eventsByDay, startedAt, invalidCount, gap } = parseSnapshotEvents(snapshot);
+  const available = source.available === true && startedAt !== null && invalidCount === 0;
+  const d0 = new Date(safeAt);
+  const dow = (d0.getDay() + 6) % 7;
+  const todayMidnight = new Date(d0.getFullYear(), d0.getMonth(), d0.getDate()).getTime();
+  const weekStartDate = new Date(d0.getFullYear(), d0.getMonth(), d0.getDate() - dow - 7 * safeOffset);
+  const weekEndDate = new Date(weekStartDate.getFullYear(), weekStartDate.getMonth(), weekStartDate.getDate() + 6);
+  const prevStartDate = new Date(weekStartDate.getFullYear(), weekStartDate.getMonth(), weekStartDate.getDate() - 7);
+  const weekStartMs = weekStartDate.getTime();
+  const weekStart = dateText(weekStartDate.getFullYear(), weekStartDate.getMonth() + 1, weekStartDate.getDate());
+  const weekEnd = dateText(weekEndDate.getFullYear(), weekEndDate.getMonth() + 1, weekEndDate.getDate());
+  const rangeLabel = `${weekStartDate.getMonth() + 1}月${weekStartDate.getDate()}日 – ${weekEndDate.getMonth() + 1}月${weekEndDate.getDate()}日`;
+
+  const current = summarizeWeekRange(weekStartDate, { todayMidnight, eventsByDay, timeDays, timeAvailable });
+  const prev = summarizeWeekRange(prevStartDate, { todayMidnight, eventsByDay, timeDays, timeAvailable });
+
+  const modes = DAILY_MODES
+    .map(mode => ({ ...mode, ...summarize(current.weekEvents.filter(event => event.mode === mode.id)) }))
+    .filter(mode => mode.total > 0);
+
+  const firstEventByItem = new Map();
+  for (const event of events) {
+    const existing = firstEventByItem.get(event.itemId);
+    if (!existing || event.at < existing.at) firstEventByItem.set(event.itemId, event);
+  }
+  const weekDaySet = new Set(current.days.filter(d => !d.isFuture).map(d => d.day));
+  let newItems = 0;
+  for (const firstEvent of firstEventByItem.values()) {
+    if (weekDaySet.has(firstEvent.day)) newItems++;
+  }
+  const newItemsReliable = available && startedAt !== null && startedAt <= weekStartMs;
+
+  const mistakeMap = new Map();
+  for (const event of current.weekEvents) {
+    if (event.kind !== 'answer' || !event.first) continue;
+    const key = JSON.stringify([event.mode, event.itemId]);
+    const entry = mistakeMap.get(key) || { mode: event.mode, itemId: event.itemId, label: event.label, wrong: 0, attempts: 0 };
+    entry.attempts++;
+    if (!event.correct) entry.wrong++;
+    mistakeMap.set(key, entry);
+  }
+  const mistakes = [...mistakeMap.values()]
+    .filter(item => item.wrong > 0)
+    .sort((a, b) => b.wrong - a.wrong || a.mode.localeCompare(b.mode) || a.itemId.localeCompare(b.itemId))
+    .slice(0, 10);
+
+  const safeInt = value => Number.isSafeInteger(value) && value >= 0 ? value : null;
+  const partial = !available || gap || startedAt === null || startedAt > weekStartMs;
+  return {
+    weekOffset: safeOffset,
+    weekStart,
+    weekEnd,
+    rangeLabel,
+    available,
+    invalidCount,
+    partial,
+    days: current.days,
+    totals: current.totals,
+    previous: prev.totals,
+    modes,
+    newItems,
+    newItemsReliable,
+    mistakes,
+    masteredCount: safeInt(masteredCount),
+    learnedCount: safeInt(learnedCount),
+    totalWords: safeInt(totalWords),
+  };
 }

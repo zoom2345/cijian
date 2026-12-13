@@ -16,17 +16,12 @@ export function createControlReplay({isEnabled,getContext,onReplay}){
  }
  return {keydown,keyup,reset,pointerdown(){if(armed)blocked=true;},compositionstart(){composing=true;reset();},compositionend(){composing=false;reset();}};
 }
-/** Decorative cross-fade: route state and inputs change immediately, with no awaited animation. */
+/** Lightweight fade-in: route state and inputs change immediately, with no DOM cloning. */
 export function createPageTransitions({document,matchMedia}={}){
- let ghost=null,animations=[];
+ let animations=[];
  const reduced=()=>!!matchMedia?.('(prefers-reduced-motion: reduce)').matches;
- function clear(){for(const animation of animations)try{animation.cancel();}catch{}animations=[];ghost?.remove();ghost=null;}
- function capture(page){clear();if(!page||reduced()||typeof page.animate!=='function')return;const rect=page.getBoundingClientRect();if(!rect.width||!rect.height)return;
-  ghost=page.cloneNode(true);ghost.removeAttribute('id');ghost.querySelectorAll('[id]').forEach(el=>el.removeAttribute('id'));ghost.querySelectorAll('dialog').forEach(el=>el.remove());ghost.className='route-ghost';ghost.setAttribute('aria-hidden','true');ghost.inert=true;Object.assign(ghost.style,{left:`${rect.left}px`,top:`${rect.top}px`,width:`${rect.width}px`,maxHeight:`${Math.min(rect.height,document.defaultView.innerHeight)}px`});document.body.append(ghost);
- }
- function enter(page){if(reduced()||!page||typeof page.animate!=='function'){clear();return;}const old=ghost;
-  if(old){const exit=old.animate([{opacity:.35,transform:'translateY(0)'},{opacity:0,transform:'translateY(-3px)'}],{duration:90,easing:'ease-out'});exit.onfinish=()=>{old.remove();if(ghost===old)ghost=null;};animations.push(exit);}
-  animations.push(page.animate([{opacity:.65,transform:'translateY(5px)'},{opacity:1,transform:'translateY(0)'}],{duration:160,easing:'ease-out'}));
- }
+ function clear(){for(const animation of animations)try{animation.cancel();}catch{}animations=[];}
+ function capture(){clear();}
+ function enter(page){if(reduced()||!page||typeof page.animate!=='function'){clear();return;}clear();animations.push(page.animate([{opacity:.35,transform:'translateY(10px)'},{opacity:1,transform:'translateY(0)'}],{duration:190,easing:'cubic-bezier(0.22, 1, 0.36, 1)'}));}
  return {capture,enter,clear};
 }

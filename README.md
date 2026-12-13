@@ -1,20 +1,21 @@
 # 词间 · 英语学习中心
 
-当前备份版本：**1.13.7**（线上源码快照日期：2026-11-22）。
+当前版本：**1.15.0**。
 
-- 在线版本：https://cijian-grade7-20261003.linwanggoo.chatgpt.site/
-- GitHub 备份：https://github.com/ABOOAI/cijian
-- 旧版 1.11.3 备份继续保留在 `backups/1.11.3/`
-- 当前 1.13.7 独立恢复包位于 `backups/1.13.7/`
+- Cloudflare Pages（唯一正式主站，后续所有更新统一发布至此）：https://cijian-english.pages.dev/（项目名：`cijian-english`，生产分支：`main`）
+- GitHub 源码备份仓库：https://github.com/zoom2345/cijian （源自历史基准仓库 https://github.com/ABOOAI/cijian ；原 `ZOOM2364/cijian` 已停用）
+- 历史备份：`backups/1.11.3/`、`backups/1.13.7/`
+- 版本变更记录见 [CHANGELOG.md](CHANGELOG.md)
 
-## 1.13.7 主要能力
+## 1.15.0 主要能力
 
-- 必须注册登录；每个账号使用独立的 Supabase 云端学习记录。
+- 必须登录账户；每个账号使用独立的 Supabase 云端学习记录。
 - 711 个内置词项：289 个教材单元词项，422 个小学词汇、数词、月份和星期词项。
 - 单词记忆、翻译辨义、听力辨义、听写、默写、固定搭配与双层间隔复习。
+- 任务中心单元支持选择练习方式（单项巩固 / 全部进行），小学词汇与教材词分开练习。
 - 句子中心、50 句内置句子、自定义句子、句子记忆追踪和句子五种练习。
 - 搭配与语境、阅读理解、完形填空、句子讲解各 128 道题，共 512 道。
-- 掌握词四项自主复习、单元循环学习、今日学情、分页和完成后再学一遍。
+- 掌握词四项自主复习、单元循环学习、今日听写错词（归集当日听写与默写拼错单词，支持定向先学习再听写闭环）、今日学情（含连续学习打卡、每日时长目标、近 7 天学情趋势与每周学习报告打印/存 PDF）、分页和完成后再学一遍。
 - JSON 学习备份导出、合并或覆盖恢复；包含自定义内容、进度、排期、掌握状态、错题、学情、设置和未完成练习。
 - 所有朗读入口使用 Kokoro 美音；内置音频随项目提供，自定义内容由浏览器本机 Kokoro 生成。
 
@@ -22,14 +23,13 @@
 
 - `src/`：应用、账号、云端存储、JSON 备份、学习逻辑与题库。
 - `audio/`：1,049 个预生成 MP3 与许可说明。
-- `vendor/`：本机 Kokoro 运行库、模型分片、声音与来源说明。
+- `vendor/`：本机 Kokoro 运行库、模型分片、声音与 `@supabase/supabase-js` UMD 运行库。
 - `dictionary/`：ECDICT 分片与许可。
-- `tests/`：379 项自动测试所需源码。
-- `backups/1.13.7/`：六个独立 ZIP、SHA-256 清单与恢复说明。
-- `SITE_SOURCE_HISTORY.md`：原 Site 源码中的完整开发与版本记录。
-- `SOURCE_HISTORY.md`：1.11.3 以前的历史记录。
+- `tests/`：393 项自动测试所需源码。
+- `.github/workflows/deploy-pages.yml`：推送 `main` 分支后自动测试、构建 `dist/` 并部署至 GitHub Pages。
+- `SITE_SOURCE_HISTORY.md` / `SOURCE_HISTORY.md`：历史源码记录。
 
-## 本地验证
+## 本地验证与静态部署
 
 建议使用 Node.js 22 LTS 或更新的受支持版本：
 
@@ -40,7 +40,7 @@ npm run build
 npm start
 ```
 
-打开 `http://127.0.0.1:4173`。构建结果写入 `dist/`，不纳入 Git 备份。
+本地预览地址：`http://127.0.0.1:4173`。构建结果写入 `dist/`（不纳入 Git 备份）。后续统一使用 Cloudflare Pages 主站发布更新：先执行 `npm run build` 生成 `dist/`，再执行 `wrangler pages deploy dist --project-name cijian-english --branch main` 直接推送上线至 `https://cijian-english.pages.dev/`。
 
 ## 数据边界
 

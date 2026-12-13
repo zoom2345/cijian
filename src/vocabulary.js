@@ -1,11 +1,18 @@
 // The JSON is the replaceable source of vocabulary facts and their coverage notes.
 // Load from the same local origin; no account or external service is required.
-const response = await fetch(new URL('./vocabulary-data.json', import.meta.url));
+const [response, memoryResponse, supplementResponse] = await Promise.all([
+  fetch(new URL('./vocabulary-data.json', import.meta.url)),
+  fetch(new URL('./memory-hints.json', import.meta.url)),
+  fetch(new URL('./supplemental-vocabulary.json?v=1.13.7', import.meta.url)),
+]);
 if (!response.ok) throw new Error(`词库读取失败（${response.status}），请刷新重试。`);
-const data = await response.json();
-const memoryResponse = await fetch(new URL('./memory-hints.json', import.meta.url));
 if (!memoryResponse.ok) throw new Error(`记忆提示读取失败（${memoryResponse.status}），请刷新重试。`);
-const memories = await memoryResponse.json();
+if (!supplementResponse.ok) throw new Error('补充词库读取失败，请刷新重试。');
+const [data, memories, supplement] = await Promise.all([
+  response.json(),
+  memoryResponse.json(),
+  supplementResponse.json(),
+]);
 const vocabularyWords = data.units.flatMap(unit => unit.words);
 if (memories.schemaVersion !== 1 || memories.count !== vocabularyWords.length ||
     !memories.byId || Object.keys(memories.byId).length !== vocabularyWords.length) {
@@ -19,9 +26,6 @@ for (const word of vocabularyWords) {
     throw new Error(`记忆提示内容未匹配（${word.id}），请刷新重试。`);
   }
 }
-const supplementResponse=await fetch(new URL('./supplemental-vocabulary.json?v=1.13.7',import.meta.url));
-if(!supplementResponse.ok)throw new Error('补充词库读取失败，请刷新重试。');
-const supplement=await supplementResponse.json();
 if(supplement.schemaVersion!==1||!Array.isArray(supplement.words)||!Array.isArray(supplement.groups))throw new Error('补充词库格式不正确。');
 const metadata = data.metadata;
 const sources = metadata.sources.map(source => ({

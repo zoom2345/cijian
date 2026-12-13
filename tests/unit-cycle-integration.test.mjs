@@ -103,7 +103,10 @@ function fixture({session=null,learned=true}={}){
  return {[workspaceKey]:JSON.stringify({version:2,records,memoryStrength,exposure:{},autoCooldown:Object.fromEntries(school.map(w=>[w.id,today+30*60000])),stars:9,session,results:{legacy:{correct:true}},settings:{steps:[1,5]},selectedUnit:'unit3'}),'qa-account-record':'preserve verbatim'};
 }
 function changeSaved(saved,edit){const next={...saved},state=JSON.parse(next[workspaceKey]);edit(state);next[workspaceKey]=JSON.stringify(state);return next;}
-function start(t,id='unit3',part='core'){t.click(`[data-action="unit-cycle"][data-unit-id="${id}"][data-unit-part="${part}"]`);}
+function start(t,id='unit3',part='core'){
+ if(t.w.document.querySelector(`[data-action="unit-cycle"][data-unit-id="${id}"][data-unit-part="${part}"]`))t.click(`[data-action="unit-cycle"][data-unit-id="${id}"][data-unit-part="${part}"]`);
+ t.click('[data-action="unit-cycle-start"]');
+}
 function checkpoint(t,wordId,skill){return changeSaved(t.storage(),state=>{const s=state.session;s.index=s.items.findIndex(i=>i.wordId===wordId&&i.skill===skill);assert.ok(s.index>=0);Object.assign(s,{result:null,draft:'',hint:false,hintReason:null,remediation:null,revealed:false,done:false,practiceOnly:false,attemptNo:0});});}
 function answerSpelling(t,text){t.input('#spell-input',text);t.click('#check-answer');}
 function noErrors(...apps){for(const t of apps)assert.deepEqual(t.errors,[]);}
@@ -230,7 +233,7 @@ test('same-unit entry resumes a saved draft after navigation and reload without 
 test('switching units confirms before replacing pending work and archives it without touching progress',async()=>{
  const t=await boot({saved:fixture()});try{
   start(t);t.click('[data-action="next-item"]');t.click('[data-action="back-parent"]');const pending=t.state().session,before=t.state().records;
-  let prompts=0;t.w.confirm=()=>{prompts++;return false;};start(t,'unit4');assert.equal(prompts,1);assert.deepEqual(t.state().session,pending);assert.equal(t.w.location.hash,'#tasks');
+  let prompts=0;t.w.confirm=()=>{prompts++;return false;};start(t,'unit4');assert.equal(prompts,1);assert.deepEqual(t.state().session,pending);assert.equal(t.w.location.hash,'#unit-practice/unit4/core');
   t.w.confirm=()=>{prompts++;return true;};start(t,'unit4');assert.equal(prompts,2);assert.notEqual(t.state().session.id,pending.id);assert.equal(t.state().session.unitId,'unit4');
   assert.deepEqual(t.state().sessionHistory.at(-1),pending);assert.deepEqual(t.state().records,before);noErrors(t);
  }finally{t.close();}
