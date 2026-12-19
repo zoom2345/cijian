@@ -1,0 +1,5669 @@
+{
+  "schemaVersion": 1,
+  "courseId": "nce1",
+  "ready": true,
+  "metadata": {
+    "title": "新概念英语第一册 · 课文生词与短语",
+    "shortLabel": "新概念英语第一册",
+    "coverageLabel": "全册课文生词与短语（共 115 课有生词栏）",
+    "edition": "朗文·外研社新概念英语（新版）1 英语初阶",
+    "asOf": "2026-12-19",
+    "scope": "按课提取来源 PDF（14797329 (1).pdf）全部 115 课「New words and expressions（生词和短语）」栏（其余 29 课为纯练习无生词栏），共 906 个词条。",
+    "verification": "已逐页裁切 23 张高清生词拼版图并人工级视觉核对录入全部 115 课词条与中文释义，通过完整性与格式校验。",
+    "totalWords": 906,
+    "unitCount": 115
+  },
+  "units": [
+    {
+      "id": "nce1-l001",
+      "lesson": 1,
+      "label": "Lesson 1",
+      "title": "Excuse me！对不起！",
+      "sourcePdfPage": 37,
+      "words": [
+        {
+          "id": "nce1-l001-001",
+          "word": "excuse",
+          "meaning": "v. 原谅"
+        },
+        {
+          "id": "nce1-l001-002",
+          "word": "me",
+          "meaning": "pron. 我（宾格）"
+        },
+        {
+          "id": "nce1-l001-003",
+          "word": "yes",
+          "meaning": "adv. 是的"
+        },
+        {
+          "id": "nce1-l001-004",
+          "word": "is",
+          "meaning": "v. be 动词现在时第三人称单数"
+        },
+        {
+          "id": "nce1-l001-005",
+          "word": "this",
+          "meaning": "pron. 这"
+        },
+        {
+          "id": "nce1-l001-006",
+          "word": "your",
+          "meaning": "possessive adjective 你的，你们的"
+        },
+        {
+          "id": "nce1-l001-007",
+          "word": "handbag",
+          "meaning": "n. （女用）手提包"
+        },
+        {
+          "id": "nce1-l001-008",
+          "word": "pardon",
+          "meaning": "int. 原谅，请再说一遍"
+        },
+        {
+          "id": "nce1-l001-009",
+          "word": "it",
+          "meaning": "pron. 它"
+        },
+        {
+          "id": "nce1-l001-010",
+          "word": "thank you",
+          "meaning": "感谢你（们）"
+        },
+        {
+          "id": "nce1-l001-011",
+          "word": "very much",
+          "meaning": "非常地"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l002",
+      "lesson": 2,
+      "label": "Lesson 2",
+      "title": "Is this your…？这是你的……吗？",
+      "sourcePdfPage": 39,
+      "words": [
+        {
+          "id": "nce1-l002-001",
+          "word": "pen",
+          "meaning": "n. 钢笔"
+        },
+        {
+          "id": "nce1-l002-002",
+          "word": "pencil",
+          "meaning": "n. 铅笔"
+        },
+        {
+          "id": "nce1-l002-003",
+          "word": "book",
+          "meaning": "n. 书"
+        },
+        {
+          "id": "nce1-l002-004",
+          "word": "watch",
+          "meaning": "n. 手表"
+        },
+        {
+          "id": "nce1-l002-005",
+          "word": "coat",
+          "meaning": "n. 上衣，外衣"
+        },
+        {
+          "id": "nce1-l002-006",
+          "word": "dress",
+          "meaning": "n. 连衣裙"
+        },
+        {
+          "id": "nce1-l002-007",
+          "word": "skirt",
+          "meaning": "n. 裙子"
+        },
+        {
+          "id": "nce1-l002-008",
+          "word": "shirt",
+          "meaning": "n. 衬衣"
+        },
+        {
+          "id": "nce1-l002-009",
+          "word": "car",
+          "meaning": "n. 小汽车"
+        },
+        {
+          "id": "nce1-l002-010",
+          "word": "house",
+          "meaning": "n. 房子"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l003",
+      "lesson": 3,
+      "label": "Lesson 3",
+      "title": "Sorry，sir.对不起，先生。",
+      "sourcePdfPage": 41,
+      "words": [
+        {
+          "id": "nce1-l003-001",
+          "word": "umbrella",
+          "meaning": "n. 伞"
+        },
+        {
+          "id": "nce1-l003-002",
+          "word": "please",
+          "meaning": "int. 请"
+        },
+        {
+          "id": "nce1-l003-003",
+          "word": "here",
+          "meaning": "adv. 这里"
+        },
+        {
+          "id": "nce1-l003-004",
+          "word": "my",
+          "meaning": "possessive adjective 我的"
+        },
+        {
+          "id": "nce1-l003-005",
+          "word": "ticket",
+          "meaning": "n. 票"
+        },
+        {
+          "id": "nce1-l003-006",
+          "word": "number",
+          "meaning": "n. 号码"
+        },
+        {
+          "id": "nce1-l003-007",
+          "word": "five",
+          "meaning": "num. 五"
+        },
+        {
+          "id": "nce1-l003-008",
+          "word": "sorry",
+          "meaning": "adj. 对不起的"
+        },
+        {
+          "id": "nce1-l003-009",
+          "word": "sir",
+          "meaning": "n. 先生"
+        },
+        {
+          "id": "nce1-l003-010",
+          "word": "cloakroom",
+          "meaning": "n. 衣帽存放处"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l004",
+      "lesson": 4,
+      "label": "Lesson 4",
+      "title": "Is this your…？这是你的……吗？",
+      "sourcePdfPage": 43,
+      "words": [
+        {
+          "id": "nce1-l004-001",
+          "word": "suit",
+          "meaning": "n. 一套衣服"
+        },
+        {
+          "id": "nce1-l004-002",
+          "word": "school",
+          "meaning": "n. 学校"
+        },
+        {
+          "id": "nce1-l004-003",
+          "word": "teacher",
+          "meaning": "n. 老师"
+        },
+        {
+          "id": "nce1-l004-004",
+          "word": "son",
+          "meaning": "n. 儿子"
+        },
+        {
+          "id": "nce1-l004-005",
+          "word": "daughter",
+          "meaning": "n. 女儿"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l005",
+      "lesson": 5,
+      "label": "Lesson 5",
+      "title": "Nice to meet you.很高兴见到你。",
+      "sourcePdfPage": 45,
+      "words": [
+        {
+          "id": "nce1-l005-001",
+          "word": "Mr.",
+          "meaning": "先生",
+          "acceptedAnswers": [
+            "Mr"
+          ]
+        },
+        {
+          "id": "nce1-l005-002",
+          "word": "good",
+          "meaning": "adj. 好的"
+        },
+        {
+          "id": "nce1-l005-003",
+          "word": "morning",
+          "meaning": "n. 早晨"
+        },
+        {
+          "id": "nce1-l005-004",
+          "word": "Miss",
+          "meaning": "小姐"
+        },
+        {
+          "id": "nce1-l005-005",
+          "word": "new",
+          "meaning": "adj. 新的"
+        },
+        {
+          "id": "nce1-l005-006",
+          "word": "student",
+          "meaning": "n. 学生"
+        },
+        {
+          "id": "nce1-l005-007",
+          "word": "French",
+          "meaning": "adj. & n. 法国的；法国人"
+        },
+        {
+          "id": "nce1-l005-008",
+          "word": "German",
+          "meaning": "adj. & n. 德国的；德国人"
+        },
+        {
+          "id": "nce1-l005-009",
+          "word": "nice",
+          "meaning": "adj. 美好的"
+        },
+        {
+          "id": "nce1-l005-010",
+          "word": "meet",
+          "meaning": "v. 遇见"
+        },
+        {
+          "id": "nce1-l005-011",
+          "word": "Japanese",
+          "meaning": "adj. & n. 日本的；日本人"
+        },
+        {
+          "id": "nce1-l005-012",
+          "word": "Korean",
+          "meaning": "adj. & n. 韩国的；韩国人"
+        },
+        {
+          "id": "nce1-l005-013",
+          "word": "Chinese",
+          "meaning": "adj. & n. 中国的；中国人"
+        },
+        {
+          "id": "nce1-l005-014",
+          "word": "too",
+          "meaning": "adv. 也"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l006",
+      "lesson": 6,
+      "label": "Lesson 6",
+      "title": "What make is it？它是什么牌子的？",
+      "sourcePdfPage": 47,
+      "words": [
+        {
+          "id": "nce1-l006-001",
+          "word": "make",
+          "meaning": "n. （产品的）牌号"
+        },
+        {
+          "id": "nce1-l006-002",
+          "word": "Swedish",
+          "meaning": "adj. 瑞典的"
+        },
+        {
+          "id": "nce1-l006-003",
+          "word": "English",
+          "meaning": "adj. 英国的"
+        },
+        {
+          "id": "nce1-l006-004",
+          "word": "American",
+          "meaning": "adj. 美国的"
+        },
+        {
+          "id": "nce1-l006-005",
+          "word": "Italian",
+          "meaning": "adj. 意大利的"
+        },
+        {
+          "id": "nce1-l006-006",
+          "word": "Volvo",
+          "meaning": "n. 沃尔沃"
+        },
+        {
+          "id": "nce1-l006-007",
+          "word": "Peugeot",
+          "meaning": "n. 标致"
+        },
+        {
+          "id": "nce1-l006-008",
+          "word": "Mercedes",
+          "meaning": "n. 梅赛德斯"
+        },
+        {
+          "id": "nce1-l006-009",
+          "word": "Toyota",
+          "meaning": "n. 丰田"
+        },
+        {
+          "id": "nce1-l006-010",
+          "word": "Daewoo",
+          "meaning": "n. 大宇"
+        },
+        {
+          "id": "nce1-l006-011",
+          "word": "Mini",
+          "meaning": "n. 迷你"
+        },
+        {
+          "id": "nce1-l006-012",
+          "word": "Ford",
+          "meaning": "n. 福特"
+        },
+        {
+          "id": "nce1-l006-013",
+          "word": "Fiat",
+          "meaning": "n. 菲亚特"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l007",
+      "lesson": 7,
+      "label": "Lesson 7",
+      "title": "Are you a teacher？你是教师吗？",
+      "sourcePdfPage": 49,
+      "words": [
+        {
+          "id": "nce1-l007-001",
+          "word": "I",
+          "meaning": "pron. 我"
+        },
+        {
+          "id": "nce1-l007-002",
+          "word": "am",
+          "meaning": "v. be 动词现在时第一人称单数"
+        },
+        {
+          "id": "nce1-l007-003",
+          "word": "are",
+          "meaning": "v. be 动词现在时复数"
+        },
+        {
+          "id": "nce1-l007-004",
+          "word": "name",
+          "meaning": "n. 名字"
+        },
+        {
+          "id": "nce1-l007-005",
+          "word": "what",
+          "meaning": "adj. & pron. 什么"
+        },
+        {
+          "id": "nce1-l007-006",
+          "word": "nationality",
+          "meaning": "n. 国籍"
+        },
+        {
+          "id": "nce1-l007-007",
+          "word": "job",
+          "meaning": "n. 工作"
+        },
+        {
+          "id": "nce1-l007-008",
+          "word": "keyboard",
+          "meaning": "n. 电脑键盘"
+        },
+        {
+          "id": "nce1-l007-009",
+          "word": "operator",
+          "meaning": "n. 操作人员"
+        },
+        {
+          "id": "nce1-l007-010",
+          "word": "engineer",
+          "meaning": "n. 工程师"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l008",
+      "lesson": 8,
+      "label": "Lesson 8",
+      "title": "What’s your job？你是做什么工作的？",
+      "sourcePdfPage": 51,
+      "words": [
+        {
+          "id": "nce1-l008-001",
+          "word": "policeman",
+          "meaning": "n. 警察"
+        },
+        {
+          "id": "nce1-l008-002",
+          "word": "policewoman",
+          "meaning": "n. 女警察"
+        },
+        {
+          "id": "nce1-l008-003",
+          "word": "taxi driver",
+          "meaning": "出租汽车司机"
+        },
+        {
+          "id": "nce1-l008-004",
+          "word": "air hostess",
+          "meaning": "空中小姐"
+        },
+        {
+          "id": "nce1-l008-005",
+          "word": "postman",
+          "meaning": "n. 邮递员"
+        },
+        {
+          "id": "nce1-l008-006",
+          "word": "nurse",
+          "meaning": "n. 护士"
+        },
+        {
+          "id": "nce1-l008-007",
+          "word": "mechanic",
+          "meaning": "n. 机械师"
+        },
+        {
+          "id": "nce1-l008-008",
+          "word": "hairdresser",
+          "meaning": "n. 理发师"
+        },
+        {
+          "id": "nce1-l008-009",
+          "word": "housewife",
+          "meaning": "n. 家庭妇女"
+        },
+        {
+          "id": "nce1-l008-010",
+          "word": "milkman",
+          "meaning": "n. 送牛奶的人"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l009",
+      "lesson": 9,
+      "label": "Lesson 9",
+      "title": "How are you today？你今天好吗？",
+      "sourcePdfPage": 53,
+      "words": [
+        {
+          "id": "nce1-l009-001",
+          "word": "hello",
+          "meaning": "int. 喂（表示问候）"
+        },
+        {
+          "id": "nce1-l009-002",
+          "word": "hi",
+          "meaning": "int. 喂，嗨"
+        },
+        {
+          "id": "nce1-l009-003",
+          "word": "how",
+          "meaning": "adv. 怎样"
+        },
+        {
+          "id": "nce1-l009-004",
+          "word": "today",
+          "meaning": "adv. 今天"
+        },
+        {
+          "id": "nce1-l009-005",
+          "word": "well",
+          "meaning": "adj. 身体好"
+        },
+        {
+          "id": "nce1-l009-006",
+          "word": "fine",
+          "meaning": "adj. 美好的"
+        },
+        {
+          "id": "nce1-l009-007",
+          "word": "thanks",
+          "meaning": "int. 谢谢"
+        },
+        {
+          "id": "nce1-l009-008",
+          "word": "goodbye",
+          "meaning": "int. 再见"
+        },
+        {
+          "id": "nce1-l009-009",
+          "word": "see",
+          "meaning": "v. 见"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l010",
+      "lesson": 10,
+      "label": "Lesson 10",
+      "title": "Look at…看……",
+      "sourcePdfPage": 55,
+      "words": [
+        {
+          "id": "nce1-l010-001",
+          "word": "fat",
+          "meaning": "adj. 胖的"
+        },
+        {
+          "id": "nce1-l010-002",
+          "word": "woman",
+          "meaning": "n. 女人"
+        },
+        {
+          "id": "nce1-l010-003",
+          "word": "thin",
+          "meaning": "adj. 瘦的"
+        },
+        {
+          "id": "nce1-l010-004",
+          "word": "tall",
+          "meaning": "adj. 高的"
+        },
+        {
+          "id": "nce1-l010-005",
+          "word": "short",
+          "meaning": "adj. 矮的"
+        },
+        {
+          "id": "nce1-l010-006",
+          "word": "dirty",
+          "meaning": "adj. 脏的"
+        },
+        {
+          "id": "nce1-l010-007",
+          "word": "clean",
+          "meaning": "adj. 干净的"
+        },
+        {
+          "id": "nce1-l010-008",
+          "word": "hot",
+          "meaning": "adj. 热的"
+        },
+        {
+          "id": "nce1-l010-009",
+          "word": "cold",
+          "meaning": "adj. 冷的"
+        },
+        {
+          "id": "nce1-l010-010",
+          "word": "old",
+          "meaning": "adj. 老的"
+        },
+        {
+          "id": "nce1-l010-011",
+          "word": "young",
+          "meaning": "adj. 年轻的"
+        },
+        {
+          "id": "nce1-l010-012",
+          "word": "busy",
+          "meaning": "adj. 忙的"
+        },
+        {
+          "id": "nce1-l010-013",
+          "word": "lazy",
+          "meaning": "adj. 懒的"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l011",
+      "lesson": 11,
+      "label": "Lesson 11",
+      "title": "Is this your shirt？这是你的衬衫吗？",
+      "sourcePdfPage": 57,
+      "words": [
+        {
+          "id": "nce1-l011-001",
+          "word": "whose",
+          "meaning": "pron. 谁的"
+        },
+        {
+          "id": "nce1-l011-002",
+          "word": "blue",
+          "meaning": "adj. 蓝色的"
+        },
+        {
+          "id": "nce1-l011-003",
+          "word": "perhaps",
+          "meaning": "adv. 大概"
+        },
+        {
+          "id": "nce1-l011-004",
+          "word": "white",
+          "meaning": "adj. 白色的"
+        },
+        {
+          "id": "nce1-l011-005",
+          "word": "catch",
+          "meaning": "v. 抓住"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l012",
+      "lesson": 12,
+      "label": "Lesson 12",
+      "title": "Whose is this…？This is my/your/his/her…这……是谁的？这是我的/你的/他的/她的……  Whose is …",
+      "sourcePdfPage": 59,
+      "words": [
+        {
+          "id": "nce1-l012-001",
+          "word": "father",
+          "meaning": "n. 父亲"
+        },
+        {
+          "id": "nce1-l012-002",
+          "word": "mother",
+          "meaning": "n. 母亲"
+        },
+        {
+          "id": "nce1-l012-003",
+          "word": "blouse",
+          "meaning": "n. 女衬衫"
+        },
+        {
+          "id": "nce1-l012-004",
+          "word": "sister",
+          "meaning": "n. 姐，妹"
+        },
+        {
+          "id": "nce1-l012-005",
+          "word": "tie",
+          "meaning": "n. 领带"
+        },
+        {
+          "id": "nce1-l012-006",
+          "word": "brother",
+          "meaning": "n. 兄，弟"
+        },
+        {
+          "id": "nce1-l012-007",
+          "word": "his",
+          "meaning": "possessive adjective 他的"
+        },
+        {
+          "id": "nce1-l012-008",
+          "word": "her",
+          "meaning": "possessive adjective 她的"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l013",
+      "lesson": 13,
+      "label": "Lesson 13",
+      "title": "A new dress一件新连衣裙",
+      "sourcePdfPage": 61,
+      "words": [
+        {
+          "id": "nce1-l013-001",
+          "word": "colour",
+          "meaning": "n. 颜色",
+          "acceptedAnswers": [
+            "color"
+          ]
+        },
+        {
+          "id": "nce1-l013-002",
+          "word": "green",
+          "meaning": "adj. 绿色"
+        },
+        {
+          "id": "nce1-l013-003",
+          "word": "come",
+          "meaning": "v. 来"
+        },
+        {
+          "id": "nce1-l013-004",
+          "word": "upstairs",
+          "meaning": "adv. 楼上"
+        },
+        {
+          "id": "nce1-l013-005",
+          "word": "smart",
+          "meaning": "adj. 漂亮的，时髦的"
+        },
+        {
+          "id": "nce1-l013-006",
+          "word": "hat",
+          "meaning": "n. 帽子"
+        },
+        {
+          "id": "nce1-l013-007",
+          "word": "same",
+          "meaning": "adj. 相同的"
+        },
+        {
+          "id": "nce1-l013-008",
+          "word": "lovely",
+          "meaning": "adj. 可爱的，秀美动人的"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l014",
+      "lesson": 14,
+      "label": "Lesson 14",
+      "title": "What colour is your…？你的……是什么颜色的？",
+      "sourcePdfPage": 63,
+      "words": [
+        {
+          "id": "nce1-l014-001",
+          "word": "case",
+          "meaning": "n. 箱子"
+        },
+        {
+          "id": "nce1-l014-002",
+          "word": "carpet",
+          "meaning": "n. 地毯"
+        },
+        {
+          "id": "nce1-l014-003",
+          "word": "dog",
+          "meaning": "n. 狗"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l015",
+      "lesson": 15,
+      "label": "Lesson 15",
+      "title": "Your passports，please.请出示你们的护照。",
+      "sourcePdfPage": 65,
+      "words": [
+        {
+          "id": "nce1-l015-001",
+          "word": "customs",
+          "meaning": "n. 海关"
+        },
+        {
+          "id": "nce1-l015-002",
+          "word": "officer",
+          "meaning": "n. 官员"
+        },
+        {
+          "id": "nce1-l015-003",
+          "word": "girl",
+          "meaning": "n. 女孩，姑娘"
+        },
+        {
+          "id": "nce1-l015-004",
+          "word": "Danish",
+          "meaning": "adj. & n. 丹麦的；丹麦人"
+        },
+        {
+          "id": "nce1-l015-005",
+          "word": "friend",
+          "meaning": "n. 朋友"
+        },
+        {
+          "id": "nce1-l015-006",
+          "word": "Norwegian",
+          "meaning": "adj. & n. 挪威的；挪威人"
+        },
+        {
+          "id": "nce1-l015-007",
+          "word": "passport",
+          "meaning": "n. 护照"
+        },
+        {
+          "id": "nce1-l015-008",
+          "word": "brown",
+          "meaning": "adj. 棕色的"
+        },
+        {
+          "id": "nce1-l015-009",
+          "word": "tourist",
+          "meaning": "n. 旅游者"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l016",
+      "lesson": 16,
+      "label": "Lesson 16",
+      "title": "Are you…？你们是……吗？",
+      "sourcePdfPage": 67,
+      "words": [
+        {
+          "id": "nce1-l016-001",
+          "word": "Russian",
+          "meaning": "adj. & n. 俄罗斯的；俄罗斯人"
+        },
+        {
+          "id": "nce1-l016-002",
+          "word": "Dutch",
+          "meaning": "adj. & n. 荷兰的；荷兰人"
+        },
+        {
+          "id": "nce1-l016-003",
+          "word": "these",
+          "meaning": "pron. 这些（this 的复数）"
+        },
+        {
+          "id": "nce1-l016-004",
+          "word": "red",
+          "meaning": "adj. 红色的"
+        },
+        {
+          "id": "nce1-l016-005",
+          "word": "grey",
+          "meaning": "adj. 灰色的",
+          "acceptedAnswers": [
+            "gray"
+          ]
+        },
+        {
+          "id": "nce1-l016-006",
+          "word": "yellow",
+          "meaning": "adj. 黄色的"
+        },
+        {
+          "id": "nce1-l016-007",
+          "word": "black",
+          "meaning": "adj. 黑色的"
+        },
+        {
+          "id": "nce1-l016-008",
+          "word": "orange",
+          "meaning": "adj. 橘黄色的"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l017",
+      "lesson": 17,
+      "label": "Lesson 17",
+      "title": "How do you do？你好！",
+      "sourcePdfPage": 69,
+      "words": [
+        {
+          "id": "nce1-l017-001",
+          "word": "employee",
+          "meaning": "n. 雇员"
+        },
+        {
+          "id": "nce1-l017-002",
+          "word": "hard-working",
+          "meaning": "adj. 勤奋的",
+          "acceptedAnswers": [
+            "hardworking"
+          ]
+        },
+        {
+          "id": "nce1-l017-003",
+          "word": "sales rep",
+          "meaning": "推销员"
+        },
+        {
+          "id": "nce1-l017-004",
+          "word": "man",
+          "meaning": "n. 男人"
+        },
+        {
+          "id": "nce1-l017-005",
+          "word": "office",
+          "meaning": "n. 办公室"
+        },
+        {
+          "id": "nce1-l017-006",
+          "word": "assistant",
+          "meaning": "n. 助手"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l019",
+      "lesson": 19,
+      "label": "Lesson 19",
+      "title": "Tired and thirsty又累又渴",
+      "sourcePdfPage": 73,
+      "words": [
+        {
+          "id": "nce1-l019-001",
+          "word": "matter",
+          "meaning": "n. 事情"
+        },
+        {
+          "id": "nce1-l019-002",
+          "word": "children",
+          "meaning": "n. 孩子们（child 的复数）"
+        },
+        {
+          "id": "nce1-l019-003",
+          "word": "tired",
+          "meaning": "adj. 累的，疲乏的"
+        },
+        {
+          "id": "nce1-l019-004",
+          "word": "boy",
+          "meaning": "n. 男孩"
+        },
+        {
+          "id": "nce1-l019-005",
+          "word": "thirsty",
+          "meaning": "adj. 渴的"
+        },
+        {
+          "id": "nce1-l019-006",
+          "word": "mum",
+          "meaning": "n. 妈妈",
+          "acceptedAnswers": [
+            "mom"
+          ]
+        },
+        {
+          "id": "nce1-l019-007",
+          "word": "sit down",
+          "meaning": "坐下"
+        },
+        {
+          "id": "nce1-l019-008",
+          "word": "right",
+          "meaning": "adj. 好，可以"
+        },
+        {
+          "id": "nce1-l019-009",
+          "word": "ice cream",
+          "meaning": "冰淇淋"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l020",
+      "lesson": 20,
+      "label": "Lesson 20",
+      "title": "Look at them！看看他们/它们！",
+      "sourcePdfPage": 75,
+      "words": [
+        {
+          "id": "nce1-l020-001",
+          "word": "big",
+          "meaning": "adj. 大的"
+        },
+        {
+          "id": "nce1-l020-002",
+          "word": "small",
+          "meaning": "adj. 小的"
+        },
+        {
+          "id": "nce1-l020-003",
+          "word": "open",
+          "meaning": "adj. 开着的"
+        },
+        {
+          "id": "nce1-l020-004",
+          "word": "shut",
+          "meaning": "adj. 关着的"
+        },
+        {
+          "id": "nce1-l020-005",
+          "word": "light",
+          "meaning": "adj. 轻的"
+        },
+        {
+          "id": "nce1-l020-006",
+          "word": "heavy",
+          "meaning": "adj. 重的"
+        },
+        {
+          "id": "nce1-l020-007",
+          "word": "long",
+          "meaning": "adj. 长的"
+        },
+        {
+          "id": "nce1-l020-008",
+          "word": "shoe",
+          "meaning": "n. 鞋子"
+        },
+        {
+          "id": "nce1-l020-009",
+          "word": "grandfather",
+          "meaning": "n. 祖父，外祖父"
+        },
+        {
+          "id": "nce1-l020-010",
+          "word": "grandmother",
+          "meaning": "n. 祖母，外祖母"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l021",
+      "lesson": 21,
+      "label": "Lesson 21",
+      "title": "Which book？哪一本书？",
+      "sourcePdfPage": 77,
+      "words": [
+        {
+          "id": "nce1-l021-001",
+          "word": "give",
+          "meaning": "v. 给"
+        },
+        {
+          "id": "nce1-l021-002",
+          "word": "one",
+          "meaning": "pron. 一个"
+        },
+        {
+          "id": "nce1-l021-003",
+          "word": "which",
+          "meaning": "question word 哪一个"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l022",
+      "lesson": 22,
+      "label": "Lesson 22",
+      "title": "Give me/him/her/us/them a…给我/他/她/我们/他们一……  Which one？哪一……？",
+      "sourcePdfPage": 79,
+      "words": [
+        {
+          "id": "nce1-l022-001",
+          "word": "empty",
+          "meaning": "adj. 空的"
+        },
+        {
+          "id": "nce1-l022-002",
+          "word": "full",
+          "meaning": "adj. 满的"
+        },
+        {
+          "id": "nce1-l022-003",
+          "word": "large",
+          "meaning": "adj. 大的"
+        },
+        {
+          "id": "nce1-l022-004",
+          "word": "little",
+          "meaning": "adj. 小的"
+        },
+        {
+          "id": "nce1-l022-005",
+          "word": "sharp",
+          "meaning": "adj. 尖的，锋利的"
+        },
+        {
+          "id": "nce1-l022-006",
+          "word": "small",
+          "meaning": "adj. 小的"
+        },
+        {
+          "id": "nce1-l022-007",
+          "word": "big",
+          "meaning": "adj. 大的"
+        },
+        {
+          "id": "nce1-l022-008",
+          "word": "blunt",
+          "meaning": "adj. 钝的"
+        },
+        {
+          "id": "nce1-l022-009",
+          "word": "box",
+          "meaning": "n. 盒子，箱子"
+        },
+        {
+          "id": "nce1-l022-010",
+          "word": "glass",
+          "meaning": "n. 杯子"
+        },
+        {
+          "id": "nce1-l022-011",
+          "word": "cup",
+          "meaning": "n. 茶杯"
+        },
+        {
+          "id": "nce1-l022-012",
+          "word": "bottle",
+          "meaning": "n. 瓶子"
+        },
+        {
+          "id": "nce1-l022-013",
+          "word": "tin",
+          "meaning": "n. 罐头"
+        },
+        {
+          "id": "nce1-l022-014",
+          "word": "knife",
+          "meaning": "n. 刀子"
+        },
+        {
+          "id": "nce1-l022-015",
+          "word": "fork",
+          "meaning": "n. 叉子"
+        },
+        {
+          "id": "nce1-l022-016",
+          "word": "spoon",
+          "meaning": "n. 勺子"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l023",
+      "lesson": 23,
+      "label": "Lesson 23",
+      "title": "Which glasses？哪几只杯子？",
+      "sourcePdfPage": 81,
+      "words": [
+        {
+          "id": "nce1-l023-001",
+          "word": "on",
+          "meaning": "prep. 在……之上"
+        },
+        {
+          "id": "nce1-l023-002",
+          "word": "shelf",
+          "meaning": "n. 架子，搁板"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l024",
+      "lesson": 24,
+      "label": "Lesson 24",
+      "title": "Give me/him/her/us/them some…给我/他/她/我们/他们一些……  Which ones？哪些？",
+      "sourcePdfPage": 83,
+      "words": [
+        {
+          "id": "nce1-l024-001",
+          "word": "desk",
+          "meaning": "n. 课桌"
+        },
+        {
+          "id": "nce1-l024-002",
+          "word": "table",
+          "meaning": "n. 桌子"
+        },
+        {
+          "id": "nce1-l024-003",
+          "word": "plate",
+          "meaning": "n. 盘子"
+        },
+        {
+          "id": "nce1-l024-004",
+          "word": "cupboard",
+          "meaning": "n. 食橱"
+        },
+        {
+          "id": "nce1-l024-005",
+          "word": "cigarette",
+          "meaning": "n. 香烟"
+        },
+        {
+          "id": "nce1-l024-006",
+          "word": "television",
+          "meaning": "n. 电视机"
+        },
+        {
+          "id": "nce1-l024-007",
+          "word": "floor",
+          "meaning": "n. 地板"
+        },
+        {
+          "id": "nce1-l024-008",
+          "word": "dressing table",
+          "meaning": "梳妆台"
+        },
+        {
+          "id": "nce1-l024-009",
+          "word": "magazine",
+          "meaning": "n. 杂志"
+        },
+        {
+          "id": "nce1-l024-010",
+          "word": "bed",
+          "meaning": "n. 床"
+        },
+        {
+          "id": "nce1-l024-011",
+          "word": "newspaper",
+          "meaning": "n. 报纸"
+        },
+        {
+          "id": "nce1-l024-012",
+          "word": "stereo",
+          "meaning": "n. 立体声音响"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l025",
+      "lesson": 25,
+      "label": "Lesson 25",
+      "title": "Mrs.Smith’s kitchen史密斯太太的厨房",
+      "sourcePdfPage": 85,
+      "words": [
+        {
+          "id": "nce1-l025-001",
+          "word": "Mrs.",
+          "meaning": "夫人",
+          "acceptedAnswers": [
+            "Mrs"
+          ]
+        },
+        {
+          "id": "nce1-l025-002",
+          "word": "kitchen",
+          "meaning": "n. 厨房"
+        },
+        {
+          "id": "nce1-l025-003",
+          "word": "refrigerator",
+          "meaning": "n. 电冰箱"
+        },
+        {
+          "id": "nce1-l025-004",
+          "word": "right",
+          "meaning": "n. 右边"
+        },
+        {
+          "id": "nce1-l025-005",
+          "word": "electric",
+          "meaning": "adj. 带电的，可通电的"
+        },
+        {
+          "id": "nce1-l025-006",
+          "word": "left",
+          "meaning": "n. 左边"
+        },
+        {
+          "id": "nce1-l025-007",
+          "word": "cooker",
+          "meaning": "n. 炉子，炊具"
+        },
+        {
+          "id": "nce1-l025-008",
+          "word": "middle",
+          "meaning": "n. 中间"
+        },
+        {
+          "id": "nce1-l025-009",
+          "word": "of",
+          "meaning": "prep. （属于）……的"
+        },
+        {
+          "id": "nce1-l025-010",
+          "word": "room",
+          "meaning": "n. 房间"
+        },
+        {
+          "id": "nce1-l025-011",
+          "word": "cup",
+          "meaning": "n. 杯子"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l026",
+      "lesson": 26,
+      "label": "Lesson 26",
+      "title": "Where is it？它在哪里？",
+      "sourcePdfPage": 87,
+      "words": [
+        {
+          "id": "nce1-l026-001",
+          "word": "where",
+          "meaning": "adv. 在哪里"
+        },
+        {
+          "id": "nce1-l026-002",
+          "word": "in",
+          "meaning": "prep. 在……里"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l027",
+      "lesson": 27,
+      "label": "Lesson 27",
+      "title": "Mrs.Smith’s living room史密斯太太的客厅",
+      "sourcePdfPage": 89,
+      "words": [
+        {
+          "id": "nce1-l027-001",
+          "word": "living room",
+          "meaning": "客厅"
+        },
+        {
+          "id": "nce1-l027-002",
+          "word": "near",
+          "meaning": "prep. 靠近"
+        },
+        {
+          "id": "nce1-l027-003",
+          "word": "window",
+          "meaning": "n. 窗户"
+        },
+        {
+          "id": "nce1-l027-004",
+          "word": "armchair",
+          "meaning": "n. 扶手椅"
+        },
+        {
+          "id": "nce1-l027-005",
+          "word": "door",
+          "meaning": "n. 门"
+        },
+        {
+          "id": "nce1-l027-006",
+          "word": "picture",
+          "meaning": "n. 图画"
+        },
+        {
+          "id": "nce1-l027-007",
+          "word": "wall",
+          "meaning": "n. 墙"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l028",
+      "lesson": 28,
+      "label": "Lesson 28",
+      "title": "Where are they？它们在哪里？",
+      "sourcePdfPage": 91,
+      "words": [
+        {
+          "id": "nce1-l028-001",
+          "word": "trousers",
+          "meaning": "n. 〔复数〕长裤"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l029",
+      "lesson": 29,
+      "label": "Lesson 29",
+      "title": "Come in，Amy进来，艾米。",
+      "sourcePdfPage": 93,
+      "words": [
+        {
+          "id": "nce1-l029-001",
+          "word": "shut",
+          "meaning": "v. 关闭"
+        },
+        {
+          "id": "nce1-l029-002",
+          "word": "bedroom",
+          "meaning": "n. 卧室"
+        },
+        {
+          "id": "nce1-l029-003",
+          "word": "untidy",
+          "meaning": "adj. 乱的，不整齐的"
+        },
+        {
+          "id": "nce1-l029-004",
+          "word": "must",
+          "meaning": "modal verb 必须，应该"
+        },
+        {
+          "id": "nce1-l029-005",
+          "word": "open",
+          "meaning": "v. 打开"
+        },
+        {
+          "id": "nce1-l029-006",
+          "word": "air",
+          "meaning": "v. 使……通风，换换空气"
+        },
+        {
+          "id": "nce1-l029-007",
+          "word": "put",
+          "meaning": "v. 放置"
+        },
+        {
+          "id": "nce1-l029-008",
+          "word": "clothes",
+          "meaning": "n. 衣服"
+        },
+        {
+          "id": "nce1-l029-009",
+          "word": "wardrobe",
+          "meaning": "n. 衣柜"
+        },
+        {
+          "id": "nce1-l029-010",
+          "word": "dust",
+          "meaning": "v. 掸掉灰尘"
+        },
+        {
+          "id": "nce1-l029-011",
+          "word": "sweep",
+          "meaning": "v. 扫"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l030",
+      "lesson": 30,
+      "label": "Lesson 30",
+      "title": "What must I do？我应该做什么？",
+      "sourcePdfPage": 95,
+      "words": [
+        {
+          "id": "nce1-l030-001",
+          "word": "empty",
+          "meaning": "v. 倒空，使……变空"
+        },
+        {
+          "id": "nce1-l030-002",
+          "word": "read",
+          "meaning": "v. 读"
+        },
+        {
+          "id": "nce1-l030-003",
+          "word": "sharpen",
+          "meaning": "v. 削尖，使锋利"
+        },
+        {
+          "id": "nce1-l030-004",
+          "word": "put on",
+          "meaning": "穿上"
+        },
+        {
+          "id": "nce1-l030-005",
+          "word": "take off",
+          "meaning": "脱掉"
+        },
+        {
+          "id": "nce1-l030-006",
+          "word": "turn on",
+          "meaning": "开（电灯）"
+        },
+        {
+          "id": "nce1-l030-007",
+          "word": "turn off",
+          "meaning": "关（电灯）"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l031",
+      "lesson": 31,
+      "label": "Lesson 31",
+      "title": "Where’s Sally？萨莉在哪里？",
+      "sourcePdfPage": 97,
+      "words": [
+        {
+          "id": "nce1-l031-001",
+          "word": "garden",
+          "meaning": "n. 花园"
+        },
+        {
+          "id": "nce1-l031-002",
+          "word": "under",
+          "meaning": "prep. 在……之下"
+        },
+        {
+          "id": "nce1-l031-003",
+          "word": "tree",
+          "meaning": "n. 树"
+        },
+        {
+          "id": "nce1-l031-004",
+          "word": "climb",
+          "meaning": "v. 爬，攀登"
+        },
+        {
+          "id": "nce1-l031-005",
+          "word": "who",
+          "meaning": "pron. 谁"
+        },
+        {
+          "id": "nce1-l031-006",
+          "word": "run",
+          "meaning": "v. 跑"
+        },
+        {
+          "id": "nce1-l031-007",
+          "word": "grass",
+          "meaning": "n. 草，草地"
+        },
+        {
+          "id": "nce1-l031-008",
+          "word": "after",
+          "meaning": "prep. 在……之后"
+        },
+        {
+          "id": "nce1-l031-009",
+          "word": "across",
+          "meaning": "prep. 横过，穿过"
+        },
+        {
+          "id": "nce1-l031-010",
+          "word": "cat",
+          "meaning": "n. 猫"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l032",
+      "lesson": 32,
+      "label": "Lesson 32",
+      "title": "What’s he/she/it doing？他/她/它正在做什么？",
+      "sourcePdfPage": 99,
+      "words": [
+        {
+          "id": "nce1-l032-001",
+          "word": "type",
+          "meaning": "v. 打字"
+        },
+        {
+          "id": "nce1-l032-002",
+          "word": "letter",
+          "meaning": "n. 信"
+        },
+        {
+          "id": "nce1-l032-003",
+          "word": "basket",
+          "meaning": "n. 篮子"
+        },
+        {
+          "id": "nce1-l032-004",
+          "word": "eat",
+          "meaning": "v. 吃"
+        },
+        {
+          "id": "nce1-l032-005",
+          "word": "bone",
+          "meaning": "n. 骨头"
+        },
+        {
+          "id": "nce1-l032-006",
+          "word": "clean",
+          "meaning": "v. 清洗"
+        },
+        {
+          "id": "nce1-l032-007",
+          "word": "tooth",
+          "meaning": "n. 牙齿",
+          "textbookEntry": "tooth (复数 teeth)"
+        },
+        {
+          "id": "nce1-l032-008",
+          "word": "cook",
+          "meaning": "v. 做（饭菜）"
+        },
+        {
+          "id": "nce1-l032-009",
+          "word": "milk",
+          "meaning": "n. 牛奶"
+        },
+        {
+          "id": "nce1-l032-010",
+          "word": "meal",
+          "meaning": "n. 饭，一顿饭"
+        },
+        {
+          "id": "nce1-l032-011",
+          "word": "drink",
+          "meaning": "v. 喝"
+        },
+        {
+          "id": "nce1-l032-012",
+          "word": "tap",
+          "meaning": "n. （水）龙头"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l033",
+      "lesson": 33,
+      "label": "Lesson 33",
+      "title": "A fine day晴天",
+      "sourcePdfPage": 101,
+      "words": [
+        {
+          "id": "nce1-l033-001",
+          "word": "day",
+          "meaning": "n. 日子"
+        },
+        {
+          "id": "nce1-l033-002",
+          "word": "cloud",
+          "meaning": "n. 云"
+        },
+        {
+          "id": "nce1-l033-003",
+          "word": "sky",
+          "meaning": "n. 天空"
+        },
+        {
+          "id": "nce1-l033-004",
+          "word": "sun",
+          "meaning": "n. 太阳"
+        },
+        {
+          "id": "nce1-l033-005",
+          "word": "shine",
+          "meaning": "v. 照耀"
+        },
+        {
+          "id": "nce1-l033-006",
+          "word": "with",
+          "meaning": "prep. 和……在一起"
+        },
+        {
+          "id": "nce1-l033-007",
+          "word": "family",
+          "meaning": "n. 家庭（成员）"
+        },
+        {
+          "id": "nce1-l033-008",
+          "word": "walk",
+          "meaning": "v. 走路，步行"
+        },
+        {
+          "id": "nce1-l033-009",
+          "word": "over",
+          "meaning": "prep. 跨越，在……之上"
+        },
+        {
+          "id": "nce1-l033-010",
+          "word": "bridge",
+          "meaning": "n. 桥"
+        },
+        {
+          "id": "nce1-l033-011",
+          "word": "boat",
+          "meaning": "n. 船"
+        },
+        {
+          "id": "nce1-l033-012",
+          "word": "river",
+          "meaning": "n. 河"
+        },
+        {
+          "id": "nce1-l033-013",
+          "word": "ship",
+          "meaning": "n. 轮船"
+        },
+        {
+          "id": "nce1-l033-014",
+          "word": "aeroplane",
+          "meaning": "n. 飞机",
+          "acceptedAnswers": [
+            "airplane"
+          ]
+        },
+        {
+          "id": "nce1-l033-015",
+          "word": "fly",
+          "meaning": "v. 飞"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l034",
+      "lesson": 34,
+      "label": "Lesson 34",
+      "title": "What are they doing？他们在做什么？",
+      "sourcePdfPage": 103,
+      "words": [
+        {
+          "id": "nce1-l034-001",
+          "word": "sleep",
+          "meaning": "v. 睡觉"
+        },
+        {
+          "id": "nce1-l034-002",
+          "word": "shave",
+          "meaning": "v. 刮脸"
+        },
+        {
+          "id": "nce1-l034-003",
+          "word": "cry",
+          "meaning": "v. 哭，喊"
+        },
+        {
+          "id": "nce1-l034-004",
+          "word": "wash",
+          "meaning": "v. 洗"
+        },
+        {
+          "id": "nce1-l034-005",
+          "word": "wait",
+          "meaning": "v. 等"
+        },
+        {
+          "id": "nce1-l034-006",
+          "word": "jump",
+          "meaning": "v. 跳"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l035",
+      "lesson": 35,
+      "label": "Lesson 35",
+      "title": "Our village我们的村庄",
+      "sourcePdfPage": 105,
+      "words": [
+        {
+          "id": "nce1-l035-001",
+          "word": "photograph",
+          "meaning": "n. 照片"
+        },
+        {
+          "id": "nce1-l035-002",
+          "word": "village",
+          "meaning": "n. 村庄"
+        },
+        {
+          "id": "nce1-l035-003",
+          "word": "valley",
+          "meaning": "n. 山谷"
+        },
+        {
+          "id": "nce1-l035-004",
+          "word": "between",
+          "meaning": "prep. 在……之间"
+        },
+        {
+          "id": "nce1-l035-005",
+          "word": "hill",
+          "meaning": "n. 小山"
+        },
+        {
+          "id": "nce1-l035-006",
+          "word": "another",
+          "meaning": "det. 另一个"
+        },
+        {
+          "id": "nce1-l035-007",
+          "word": "wife",
+          "meaning": "n. 妻子"
+        },
+        {
+          "id": "nce1-l035-008",
+          "word": "along",
+          "meaning": "prep. 沿着"
+        },
+        {
+          "id": "nce1-l035-009",
+          "word": "bank",
+          "meaning": "n. 河岸"
+        },
+        {
+          "id": "nce1-l035-010",
+          "word": "water",
+          "meaning": "n. 水"
+        },
+        {
+          "id": "nce1-l035-011",
+          "word": "swim",
+          "meaning": "v. 游泳"
+        },
+        {
+          "id": "nce1-l035-012",
+          "word": "building",
+          "meaning": "n. 大楼，建筑物"
+        },
+        {
+          "id": "nce1-l035-013",
+          "word": "park",
+          "meaning": "n. 公园"
+        },
+        {
+          "id": "nce1-l035-014",
+          "word": "into",
+          "meaning": "prep. 进入"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l036",
+      "lesson": 36,
+      "label": "Lesson 36",
+      "title": "Where…？……在哪里？",
+      "sourcePdfPage": 107,
+      "words": [
+        {
+          "id": "nce1-l036-001",
+          "word": "beside",
+          "meaning": "prep. 在……旁"
+        },
+        {
+          "id": "nce1-l036-002",
+          "word": "off",
+          "meaning": "prep. 离开"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l037",
+      "lesson": 37,
+      "label": "Lesson 37",
+      "title": "Making a bookcase做书架",
+      "sourcePdfPage": 109,
+      "words": [
+        {
+          "id": "nce1-l037-001",
+          "word": "work",
+          "meaning": "v. 工作"
+        },
+        {
+          "id": "nce1-l037-002",
+          "word": "hard",
+          "meaning": "adv. 努力地"
+        },
+        {
+          "id": "nce1-l037-003",
+          "word": "make",
+          "meaning": "v. 做"
+        },
+        {
+          "id": "nce1-l037-004",
+          "word": "bookcase",
+          "meaning": "n. 书橱，书架"
+        },
+        {
+          "id": "nce1-l037-005",
+          "word": "hammer",
+          "meaning": "n. 锤子"
+        },
+        {
+          "id": "nce1-l037-006",
+          "word": "paint",
+          "meaning": "v. 上漆，涂"
+        },
+        {
+          "id": "nce1-l037-007",
+          "word": "pink",
+          "meaning": "n. & adj. 粉红色；粉红色的"
+        },
+        {
+          "id": "nce1-l037-008",
+          "word": "favourite",
+          "meaning": "adj. 最喜欢的",
+          "acceptedAnswers": [
+            "favorite"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nce1-l038",
+      "lesson": 38,
+      "label": "Lesson 38",
+      "title": "What are you going to do？你准备做什么？  What are you doing now？你现在正在做什么？",
+      "sourcePdfPage": 111,
+      "words": [
+        {
+          "id": "nce1-l038-001",
+          "word": "homework",
+          "meaning": "n. 作业"
+        },
+        {
+          "id": "nce1-l038-002",
+          "word": "listen",
+          "meaning": "v. 听"
+        },
+        {
+          "id": "nce1-l038-003",
+          "word": "dish",
+          "meaning": "n. 盘子，碟子"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l039",
+      "lesson": 39,
+      "label": "Lesson 39",
+      "title": "Don’t drop it！别摔了！",
+      "sourcePdfPage": 113,
+      "words": [
+        {
+          "id": "nce1-l039-001",
+          "word": "front",
+          "meaning": "n. 前面"
+        },
+        {
+          "id": "nce1-l039-002",
+          "word": "in front of",
+          "meaning": "在……之前"
+        },
+        {
+          "id": "nce1-l039-003",
+          "word": "careful",
+          "meaning": "adj. 小心的，仔细的"
+        },
+        {
+          "id": "nce1-l039-004",
+          "word": "vase",
+          "meaning": "n. 花瓶"
+        },
+        {
+          "id": "nce1-l039-005",
+          "word": "drop",
+          "meaning": "v. 掉下"
+        },
+        {
+          "id": "nce1-l039-006",
+          "word": "flower",
+          "meaning": "n. 花"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l040",
+      "lesson": 40,
+      "label": "Lesson 40",
+      "title": "What are you going to do？你准备做什么？  I’m going to…我准备……",
+      "sourcePdfPage": 115,
+      "words": [
+        {
+          "id": "nce1-l040-001",
+          "word": "show",
+          "meaning": "v. 给……看"
+        },
+        {
+          "id": "nce1-l040-002",
+          "word": "send",
+          "meaning": "v. 送给"
+        },
+        {
+          "id": "nce1-l040-003",
+          "word": "take",
+          "meaning": "v. 带给"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l041",
+      "lesson": 41,
+      "label": "Lesson 41",
+      "title": "Penny’s bag彭妮的提包",
+      "sourcePdfPage": 117,
+      "words": [
+        {
+          "id": "nce1-l041-001",
+          "word": "cheese",
+          "meaning": "n. 乳酪，干酪"
+        },
+        {
+          "id": "nce1-l041-002",
+          "word": "bread",
+          "meaning": "n. 面包"
+        },
+        {
+          "id": "nce1-l041-003",
+          "word": "soap",
+          "meaning": "n. 肥皂"
+        },
+        {
+          "id": "nce1-l041-004",
+          "word": "chocolate",
+          "meaning": "n. 巧克力"
+        },
+        {
+          "id": "nce1-l041-005",
+          "word": "sugar",
+          "meaning": "n. 糖"
+        },
+        {
+          "id": "nce1-l041-006",
+          "word": "coffee",
+          "meaning": "n. 咖啡"
+        },
+        {
+          "id": "nce1-l041-007",
+          "word": "tea",
+          "meaning": "n. 茶"
+        },
+        {
+          "id": "nce1-l041-008",
+          "word": "tobacco",
+          "meaning": "n. 烟草，烟丝"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l042",
+      "lesson": 42,
+      "label": "Lesson 42",
+      "title": "Is there a…in/on that…？在那个……中/上有一个……吗？  Is there any…in/on that…？在那个……中/…",
+      "sourcePdfPage": 119,
+      "words": [
+        {
+          "id": "nce1-l042-001",
+          "word": "bird",
+          "meaning": "n. 鸟"
+        },
+        {
+          "id": "nce1-l042-002",
+          "word": "any",
+          "meaning": "det. 一些"
+        },
+        {
+          "id": "nce1-l042-003",
+          "word": "some",
+          "meaning": "det. 一些"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l043",
+      "lesson": 43,
+      "label": "Lesson 43",
+      "title": "Hurry up！快点！",
+      "sourcePdfPage": 121,
+      "words": [
+        {
+          "id": "nce1-l043-001",
+          "word": "of course",
+          "meaning": "当然"
+        },
+        {
+          "id": "nce1-l043-002",
+          "word": "kettle",
+          "meaning": "n. 水壶"
+        },
+        {
+          "id": "nce1-l043-003",
+          "word": "behind",
+          "meaning": "prep. 在……后面"
+        },
+        {
+          "id": "nce1-l043-004",
+          "word": "teapot",
+          "meaning": "n. 茶壶"
+        },
+        {
+          "id": "nce1-l043-005",
+          "word": "now",
+          "meaning": "adv. 现在，此刻"
+        },
+        {
+          "id": "nce1-l043-006",
+          "word": "find",
+          "meaning": "v. 找到"
+        },
+        {
+          "id": "nce1-l043-007",
+          "word": "boil",
+          "meaning": "v. 沸腾，烧开"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l045",
+      "lesson": 45,
+      "label": "Lesson 45",
+      "title": "The boss’s letter老板的信",
+      "sourcePdfPage": 125,
+      "words": [
+        {
+          "id": "nce1-l045-001",
+          "word": "can",
+          "meaning": "modal verb 能够"
+        },
+        {
+          "id": "nce1-l045-002",
+          "word": "boss",
+          "meaning": "n. 老板，上司"
+        },
+        {
+          "id": "nce1-l045-003",
+          "word": "minute",
+          "meaning": "n. 分（钟）"
+        },
+        {
+          "id": "nce1-l045-004",
+          "word": "ask",
+          "meaning": "v. 请求，要求"
+        },
+        {
+          "id": "nce1-l045-005",
+          "word": "handwriting",
+          "meaning": "n. 书写"
+        },
+        {
+          "id": "nce1-l045-006",
+          "word": "terrible",
+          "meaning": "adj. 糟糕的，可怕的"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l046",
+      "lesson": 46,
+      "label": "Lesson 46",
+      "title": "Can you…？你能……吗？",
+      "sourcePdfPage": 127,
+      "words": [
+        {
+          "id": "nce1-l046-001",
+          "word": "lift",
+          "meaning": "v. 拿起，搬起，举起"
+        },
+        {
+          "id": "nce1-l046-002",
+          "word": "cake",
+          "meaning": "n. 饼，蛋糕"
+        },
+        {
+          "id": "nce1-l046-003",
+          "word": "biscuit",
+          "meaning": "n. 饼干"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l047",
+      "lesson": 47,
+      "label": "Lesson 47",
+      "title": "A cup of coffee一杯咖啡",
+      "sourcePdfPage": 129,
+      "words": [
+        {
+          "id": "nce1-l047-001",
+          "word": "like",
+          "meaning": "v. 喜欢，想要"
+        },
+        {
+          "id": "nce1-l047-002",
+          "word": "want",
+          "meaning": "v. 想"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l048",
+      "lesson": 48,
+      "label": "Lesson 48",
+      "title": "Do you like…？你喜欢……吗？  Do you want…？你想要……吗？",
+      "sourcePdfPage": 131,
+      "words": [
+        {
+          "id": "nce1-l048-001",
+          "word": "fresh",
+          "meaning": "adj. 新鲜的"
+        },
+        {
+          "id": "nce1-l048-002",
+          "word": "egg",
+          "meaning": "n. 鸡蛋"
+        },
+        {
+          "id": "nce1-l048-003",
+          "word": "butter",
+          "meaning": "n. 黄油"
+        },
+        {
+          "id": "nce1-l048-004",
+          "word": "pure",
+          "meaning": "adj. 纯净的"
+        },
+        {
+          "id": "nce1-l048-005",
+          "word": "honey",
+          "meaning": "n. 蜂蜜"
+        },
+        {
+          "id": "nce1-l048-006",
+          "word": "ripe",
+          "meaning": "adj. 成熟的"
+        },
+        {
+          "id": "nce1-l048-007",
+          "word": "banana",
+          "meaning": "n. 香蕉"
+        },
+        {
+          "id": "nce1-l048-008",
+          "word": "jam",
+          "meaning": "n. 果酱"
+        },
+        {
+          "id": "nce1-l048-009",
+          "word": "sweet",
+          "meaning": "adj. 甜的"
+        },
+        {
+          "id": "nce1-l048-010",
+          "word": "orange",
+          "meaning": "n. 橙"
+        },
+        {
+          "id": "nce1-l048-011",
+          "word": "Scotch whisky",
+          "meaning": "苏格兰威士忌"
+        },
+        {
+          "id": "nce1-l048-012",
+          "word": "choice",
+          "meaning": "adj. 上等的，精选的"
+        },
+        {
+          "id": "nce1-l048-013",
+          "word": "apple",
+          "meaning": "n. 苹果"
+        },
+        {
+          "id": "nce1-l048-014",
+          "word": "wine",
+          "meaning": "n. 酒，果酒"
+        },
+        {
+          "id": "nce1-l048-015",
+          "word": "beer",
+          "meaning": "n. 啤酒"
+        },
+        {
+          "id": "nce1-l048-016",
+          "word": "blackboard",
+          "meaning": "n. 黑板"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l049",
+      "lesson": 49,
+      "label": "Lesson 49",
+      "title": "At the butcher’s在肉店",
+      "sourcePdfPage": 133,
+      "words": [
+        {
+          "id": "nce1-l049-001",
+          "word": "butcher",
+          "meaning": "n. 卖肉者"
+        },
+        {
+          "id": "nce1-l049-002",
+          "word": "meat",
+          "meaning": "n. （食用）肉"
+        },
+        {
+          "id": "nce1-l049-003",
+          "word": "beef",
+          "meaning": "n. 牛肉"
+        },
+        {
+          "id": "nce1-l049-004",
+          "word": "lamb",
+          "meaning": "n. 羔羊肉"
+        },
+        {
+          "id": "nce1-l049-005",
+          "word": "husband",
+          "meaning": "n. 丈夫"
+        },
+        {
+          "id": "nce1-l049-006",
+          "word": "steak",
+          "meaning": "n. 牛排"
+        },
+        {
+          "id": "nce1-l049-007",
+          "word": "mince",
+          "meaning": "n. 肉馅"
+        },
+        {
+          "id": "nce1-l049-008",
+          "word": "chicken",
+          "meaning": "n. 鸡"
+        },
+        {
+          "id": "nce1-l049-009",
+          "word": "tell",
+          "meaning": "v. 告诉"
+        },
+        {
+          "id": "nce1-l049-010",
+          "word": "truth",
+          "meaning": "n. 实情"
+        },
+        {
+          "id": "nce1-l049-011",
+          "word": "either",
+          "meaning": "adv. 也（用于否定句）"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l050",
+      "lesson": 50,
+      "label": "Lesson 50",
+      "title": "He likes…他喜欢……  But he doesn’t like…但是他不喜欢……",
+      "sourcePdfPage": 135,
+      "words": [
+        {
+          "id": "nce1-l050-001",
+          "word": "tomato",
+          "meaning": "n. 西红柿"
+        },
+        {
+          "id": "nce1-l050-002",
+          "word": "potato",
+          "meaning": "n. 土豆"
+        },
+        {
+          "id": "nce1-l050-003",
+          "word": "cabbage",
+          "meaning": "n. 卷心菜"
+        },
+        {
+          "id": "nce1-l050-004",
+          "word": "lettuce",
+          "meaning": "n. 莴苣"
+        },
+        {
+          "id": "nce1-l050-005",
+          "word": "pea",
+          "meaning": "n. 豌豆"
+        },
+        {
+          "id": "nce1-l050-006",
+          "word": "bean",
+          "meaning": "n. 豆角"
+        },
+        {
+          "id": "nce1-l050-007",
+          "word": "pear",
+          "meaning": "n. 梨"
+        },
+        {
+          "id": "nce1-l050-008",
+          "word": "grape",
+          "meaning": "n. 葡萄"
+        },
+        {
+          "id": "nce1-l050-009",
+          "word": "peach",
+          "meaning": "n. 桃"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l051",
+      "lesson": 51,
+      "label": "Lesson 51",
+      "title": "A pleasant climate宜人的气候",
+      "sourcePdfPage": 137,
+      "words": [
+        {
+          "id": "nce1-l051-001",
+          "word": "Greece",
+          "meaning": "n. 希腊"
+        },
+        {
+          "id": "nce1-l051-002",
+          "word": "climate",
+          "meaning": "n. 气候"
+        },
+        {
+          "id": "nce1-l051-003",
+          "word": "country",
+          "meaning": "n. 国家"
+        },
+        {
+          "id": "nce1-l051-004",
+          "word": "pleasant",
+          "meaning": "adj. 宜人的"
+        },
+        {
+          "id": "nce1-l051-005",
+          "word": "weather",
+          "meaning": "n. 天气"
+        },
+        {
+          "id": "nce1-l051-006",
+          "word": "spring",
+          "meaning": "n. 春季"
+        },
+        {
+          "id": "nce1-l051-007",
+          "word": "windy",
+          "meaning": "adj. 有风的"
+        },
+        {
+          "id": "nce1-l051-008",
+          "word": "warm",
+          "meaning": "adj. 温暖的"
+        },
+        {
+          "id": "nce1-l051-009",
+          "word": "rain",
+          "meaning": "v. 下雨"
+        },
+        {
+          "id": "nce1-l051-010",
+          "word": "sometimes",
+          "meaning": "adv. 有时"
+        },
+        {
+          "id": "nce1-l051-011",
+          "word": "summer",
+          "meaning": "n. 夏天"
+        },
+        {
+          "id": "nce1-l051-012",
+          "word": "autumn",
+          "meaning": "n. 秋天"
+        },
+        {
+          "id": "nce1-l051-013",
+          "word": "winter",
+          "meaning": "n. 冬天"
+        },
+        {
+          "id": "nce1-l051-014",
+          "word": "snow",
+          "meaning": "v. 下雪"
+        },
+        {
+          "id": "nce1-l051-015",
+          "word": "January",
+          "meaning": "n. 1月"
+        },
+        {
+          "id": "nce1-l051-016",
+          "word": "February",
+          "meaning": "n. 2月"
+        },
+        {
+          "id": "nce1-l051-017",
+          "word": "March",
+          "meaning": "n. 3月"
+        },
+        {
+          "id": "nce1-l051-018",
+          "word": "April",
+          "meaning": "n. 4月"
+        },
+        {
+          "id": "nce1-l051-019",
+          "word": "May",
+          "meaning": "n. 5月"
+        },
+        {
+          "id": "nce1-l051-020",
+          "word": "June",
+          "meaning": "n. 6月"
+        },
+        {
+          "id": "nce1-l051-021",
+          "word": "July",
+          "meaning": "n. 7月"
+        },
+        {
+          "id": "nce1-l051-022",
+          "word": "August",
+          "meaning": "n. 8月"
+        },
+        {
+          "id": "nce1-l051-023",
+          "word": "September",
+          "meaning": "n. 9月"
+        },
+        {
+          "id": "nce1-l051-024",
+          "word": "October",
+          "meaning": "n. 10月"
+        },
+        {
+          "id": "nce1-l051-025",
+          "word": "November",
+          "meaning": "n. 11月"
+        },
+        {
+          "id": "nce1-l051-026",
+          "word": "December",
+          "meaning": "n. 12月"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l052",
+      "lesson": 52,
+      "label": "Lesson 52",
+      "title": "What nationality are they？他们是哪国人？  Where do they come from？他们来自哪个国家？",
+      "sourcePdfPage": 139,
+      "words": [
+        {
+          "id": "nce1-l052-001",
+          "word": "the U.S.",
+          "meaning": "美国",
+          "acceptedAnswers": [
+            "the US"
+          ]
+        },
+        {
+          "id": "nce1-l052-002",
+          "word": "Brazil",
+          "meaning": "n. 巴西"
+        },
+        {
+          "id": "nce1-l052-003",
+          "word": "Holland",
+          "meaning": "n. 荷兰"
+        },
+        {
+          "id": "nce1-l052-004",
+          "word": "England",
+          "meaning": "n. 英国"
+        },
+        {
+          "id": "nce1-l052-005",
+          "word": "France",
+          "meaning": "n. 法国"
+        },
+        {
+          "id": "nce1-l052-006",
+          "word": "Germany",
+          "meaning": "n. 德国"
+        },
+        {
+          "id": "nce1-l052-007",
+          "word": "Italy",
+          "meaning": "n. 意大利"
+        },
+        {
+          "id": "nce1-l052-008",
+          "word": "Norway",
+          "meaning": "n. 挪威"
+        },
+        {
+          "id": "nce1-l052-009",
+          "word": "Russia",
+          "meaning": "n. 俄罗斯"
+        },
+        {
+          "id": "nce1-l052-010",
+          "word": "Spain",
+          "meaning": "n. 西班牙"
+        },
+        {
+          "id": "nce1-l052-011",
+          "word": "Sweden",
+          "meaning": "n. 瑞典"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l053",
+      "lesson": 53,
+      "label": "Lesson 53",
+      "title": "An interesting climate有趣的气候",
+      "sourcePdfPage": 141,
+      "words": [
+        {
+          "id": "nce1-l053-001",
+          "word": "mild",
+          "meaning": "adj. 温和的，温暖的"
+        },
+        {
+          "id": "nce1-l053-002",
+          "word": "always",
+          "meaning": "adv. 总是"
+        },
+        {
+          "id": "nce1-l053-003",
+          "word": "north",
+          "meaning": "n. 北方"
+        },
+        {
+          "id": "nce1-l053-004",
+          "word": "east",
+          "meaning": "n. 东方"
+        },
+        {
+          "id": "nce1-l053-005",
+          "word": "wet",
+          "meaning": "adj. 潮湿的"
+        },
+        {
+          "id": "nce1-l053-006",
+          "word": "west",
+          "meaning": "n. 西方"
+        },
+        {
+          "id": "nce1-l053-007",
+          "word": "south",
+          "meaning": "n. 南方"
+        },
+        {
+          "id": "nce1-l053-008",
+          "word": "season",
+          "meaning": "n. 季节"
+        },
+        {
+          "id": "nce1-l053-009",
+          "word": "best",
+          "meaning": "adv. 最"
+        },
+        {
+          "id": "nce1-l053-010",
+          "word": "night",
+          "meaning": "n. 夜晚"
+        },
+        {
+          "id": "nce1-l053-011",
+          "word": "rise",
+          "meaning": "v. 升起"
+        },
+        {
+          "id": "nce1-l053-012",
+          "word": "early",
+          "meaning": "adv. 早"
+        },
+        {
+          "id": "nce1-l053-013",
+          "word": "set",
+          "meaning": "v. （太阳）落下去"
+        },
+        {
+          "id": "nce1-l053-014",
+          "word": "late",
+          "meaning": "adv. 晚，迟"
+        },
+        {
+          "id": "nce1-l053-015",
+          "word": "interesting",
+          "meaning": "adj. 有趣的，有意思的"
+        },
+        {
+          "id": "nce1-l053-016",
+          "word": "subject",
+          "meaning": "n. 话题"
+        },
+        {
+          "id": "nce1-l053-017",
+          "word": "conversation",
+          "meaning": "n. 谈话"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l054",
+      "lesson": 54,
+      "label": "Lesson 54",
+      "title": "What nationality are they？他们是哪国人？  Where do they come from？他们来自哪个国家？",
+      "sourcePdfPage": 143,
+      "words": [
+        {
+          "id": "nce1-l054-001",
+          "word": "Australia",
+          "meaning": "n. 澳大利亚"
+        },
+        {
+          "id": "nce1-l054-002",
+          "word": "Australian",
+          "meaning": "n. 澳大利亚人"
+        },
+        {
+          "id": "nce1-l054-003",
+          "word": "Austria",
+          "meaning": "n. 奥地利"
+        },
+        {
+          "id": "nce1-l054-004",
+          "word": "Austrian",
+          "meaning": "n. 奥地利人"
+        },
+        {
+          "id": "nce1-l054-005",
+          "word": "Canada",
+          "meaning": "n. 加拿大"
+        },
+        {
+          "id": "nce1-l054-006",
+          "word": "Canadian",
+          "meaning": "n. 加拿大人"
+        },
+        {
+          "id": "nce1-l054-007",
+          "word": "China",
+          "meaning": "n. 中国"
+        },
+        {
+          "id": "nce1-l054-008",
+          "word": "Finland",
+          "meaning": "n. 芬兰"
+        },
+        {
+          "id": "nce1-l054-009",
+          "word": "Finnish",
+          "meaning": "n. 芬兰人"
+        },
+        {
+          "id": "nce1-l054-010",
+          "word": "India",
+          "meaning": "n. 印度"
+        },
+        {
+          "id": "nce1-l054-011",
+          "word": "Indian",
+          "meaning": "n. 印度人"
+        },
+        {
+          "id": "nce1-l054-012",
+          "word": "Japan",
+          "meaning": "n. 日本"
+        },
+        {
+          "id": "nce1-l054-013",
+          "word": "Nigeria",
+          "meaning": "n. 尼日利亚"
+        },
+        {
+          "id": "nce1-l054-014",
+          "word": "Nigerian",
+          "meaning": "n. 尼日利亚人"
+        },
+        {
+          "id": "nce1-l054-015",
+          "word": "Turkey",
+          "meaning": "n. 土耳其"
+        },
+        {
+          "id": "nce1-l054-016",
+          "word": "Turkish",
+          "meaning": "n. 土耳其人"
+        },
+        {
+          "id": "nce1-l054-017",
+          "word": "South Korea",
+          "meaning": "n. 韩国"
+        },
+        {
+          "id": "nce1-l054-018",
+          "word": "Polish",
+          "meaning": "n. 波兰人"
+        },
+        {
+          "id": "nce1-l054-019",
+          "word": "Poland",
+          "meaning": "n. 波兰"
+        },
+        {
+          "id": "nce1-l054-020",
+          "word": "Thai",
+          "meaning": "n. 泰国人"
+        },
+        {
+          "id": "nce1-l054-021",
+          "word": "Thailand",
+          "meaning": "n. 泰国"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l055",
+      "lesson": 55,
+      "label": "Lesson 55",
+      "title": "The Sawyer family索耶一家人",
+      "sourcePdfPage": 145,
+      "words": [
+        {
+          "id": "nce1-l055-001",
+          "word": "live",
+          "meaning": "v. 住，生活"
+        },
+        {
+          "id": "nce1-l055-002",
+          "word": "stay",
+          "meaning": "v. 呆在，停留"
+        },
+        {
+          "id": "nce1-l055-003",
+          "word": "home",
+          "meaning": "n. 家；adv. 在家，到家"
+        },
+        {
+          "id": "nce1-l055-004",
+          "word": "housework",
+          "meaning": "n. 家务"
+        },
+        {
+          "id": "nce1-l055-005",
+          "word": "lunch",
+          "meaning": "n. 午饭"
+        },
+        {
+          "id": "nce1-l055-006",
+          "word": "afternoon",
+          "meaning": "n. 下午"
+        },
+        {
+          "id": "nce1-l055-007",
+          "word": "usually",
+          "meaning": "adv. 通常"
+        },
+        {
+          "id": "nce1-l055-008",
+          "word": "together",
+          "meaning": "adv. 一起"
+        },
+        {
+          "id": "nce1-l055-009",
+          "word": "evening",
+          "meaning": "n. 晚上"
+        },
+        {
+          "id": "nce1-l055-010",
+          "word": "arrive",
+          "meaning": "v. 到达"
+        },
+        {
+          "id": "nce1-l055-011",
+          "word": "night",
+          "meaning": "n. 夜间"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l057",
+      "lesson": 57,
+      "label": "Lesson 57",
+      "title": "An unusual day不平常的一天",
+      "sourcePdfPage": 149,
+      "words": [
+        {
+          "id": "nce1-l057-001",
+          "word": "o'clock",
+          "meaning": "adv. 点钟"
+        },
+        {
+          "id": "nce1-l057-002",
+          "word": "shop",
+          "meaning": "n. 商店"
+        },
+        {
+          "id": "nce1-l057-003",
+          "word": "moment",
+          "meaning": "n. 片刻，瞬间"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l059",
+      "lesson": 59,
+      "label": "Lesson 59",
+      "title": "Is that all？就这些吗？",
+      "sourcePdfPage": 153,
+      "words": [
+        {
+          "id": "nce1-l059-001",
+          "word": "envelope",
+          "meaning": "n. 信封"
+        },
+        {
+          "id": "nce1-l059-002",
+          "word": "writing paper",
+          "meaning": "信纸"
+        },
+        {
+          "id": "nce1-l059-003",
+          "word": "shop assistant",
+          "meaning": "售货员"
+        },
+        {
+          "id": "nce1-l059-004",
+          "word": "size",
+          "meaning": "n. 尺寸，尺码，大小"
+        },
+        {
+          "id": "nce1-l059-005",
+          "word": "pad",
+          "meaning": "n. 信笺簿"
+        },
+        {
+          "id": "nce1-l059-006",
+          "word": "glue",
+          "meaning": "n. 胶水"
+        },
+        {
+          "id": "nce1-l059-007",
+          "word": "chalk",
+          "meaning": "n. 粉笔"
+        },
+        {
+          "id": "nce1-l059-008",
+          "word": "change",
+          "meaning": "n. 零钱，找给的钱"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l061",
+      "lesson": 61,
+      "label": "Lesson 61",
+      "title": "A bad cold重感冒",
+      "sourcePdfPage": 157,
+      "words": [
+        {
+          "id": "nce1-l061-001",
+          "word": "feel",
+          "meaning": "v. 感觉"
+        },
+        {
+          "id": "nce1-l061-002",
+          "word": "look",
+          "meaning": "v. 看（起来）"
+        },
+        {
+          "id": "nce1-l061-003",
+          "word": "must",
+          "meaning": "modal verb 必须"
+        },
+        {
+          "id": "nce1-l061-004",
+          "word": "call",
+          "meaning": "v. 叫，请"
+        },
+        {
+          "id": "nce1-l061-005",
+          "word": "doctor",
+          "meaning": "n. 医生"
+        },
+        {
+          "id": "nce1-l061-006",
+          "word": "telephone",
+          "meaning": "n. 电话"
+        },
+        {
+          "id": "nce1-l061-007",
+          "word": "remember",
+          "meaning": "v. 记得，记住"
+        },
+        {
+          "id": "nce1-l061-008",
+          "word": "mouth",
+          "meaning": "n. 嘴"
+        },
+        {
+          "id": "nce1-l061-009",
+          "word": "tongue",
+          "meaning": "n. 舌头"
+        },
+        {
+          "id": "nce1-l061-010",
+          "word": "bad",
+          "meaning": "adj. 坏的，严重的"
+        },
+        {
+          "id": "nce1-l061-011",
+          "word": "cold",
+          "meaning": "n. 感冒"
+        },
+        {
+          "id": "nce1-l061-012",
+          "word": "news",
+          "meaning": "n. 消息"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l062",
+      "lesson": 62,
+      "label": "Lesson 62",
+      "title": "What’s the matter with them？他们怎么啦？  What must they do？他们该怎么办？",
+      "sourcePdfPage": 159,
+      "words": [
+        {
+          "id": "nce1-l062-001",
+          "word": "headache",
+          "meaning": "n. 头痛"
+        },
+        {
+          "id": "nce1-l062-002",
+          "word": "aspirin",
+          "meaning": "n. 阿斯匹林"
+        },
+        {
+          "id": "nce1-l062-003",
+          "word": "earache",
+          "meaning": "n. 耳痛"
+        },
+        {
+          "id": "nce1-l062-004",
+          "word": "toothache",
+          "meaning": "n. 牙痛"
+        },
+        {
+          "id": "nce1-l062-005",
+          "word": "dentist",
+          "meaning": "n. 牙医"
+        },
+        {
+          "id": "nce1-l062-006",
+          "word": "stomach ache",
+          "meaning": "胃痛",
+          "acceptedAnswers": [
+            "stomachache"
+          ]
+        },
+        {
+          "id": "nce1-l062-007",
+          "word": "medicine",
+          "meaning": "n. 药"
+        },
+        {
+          "id": "nce1-l062-008",
+          "word": "temperature",
+          "meaning": "n. 温度"
+        },
+        {
+          "id": "nce1-l062-009",
+          "word": "flu",
+          "meaning": "n. 流行性感冒"
+        },
+        {
+          "id": "nce1-l062-010",
+          "word": "measles",
+          "meaning": "n. 麻疹"
+        },
+        {
+          "id": "nce1-l062-011",
+          "word": "mumps",
+          "meaning": "n. 腮腺炎"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l063",
+      "lesson": 63,
+      "label": "Lesson 63",
+      "title": "Thank you，doctor.谢谢你，医生。",
+      "sourcePdfPage": 161,
+      "words": [
+        {
+          "id": "nce1-l063-001",
+          "word": "better",
+          "meaning": "adj. 形容词 well 的比较级"
+        },
+        {
+          "id": "nce1-l063-002",
+          "word": "certainly",
+          "meaning": "adv. 当然"
+        },
+        {
+          "id": "nce1-l063-003",
+          "word": "get up",
+          "meaning": "起床"
+        },
+        {
+          "id": "nce1-l063-004",
+          "word": "yet",
+          "meaning": "adv. 还，仍"
+        },
+        {
+          "id": "nce1-l063-005",
+          "word": "rich",
+          "meaning": "adj. 油腻的"
+        },
+        {
+          "id": "nce1-l063-006",
+          "word": "food",
+          "meaning": "n. 食物"
+        },
+        {
+          "id": "nce1-l063-007",
+          "word": "remain",
+          "meaning": "v. 保持，继续"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l064",
+      "lesson": 64,
+      "label": "Lesson 64",
+      "title": "Don’t…！不要……！  You mustn’t…！你不应该……！",
+      "sourcePdfPage": 163,
+      "words": [
+        {
+          "id": "nce1-l064-001",
+          "word": "play",
+          "meaning": "v. 玩"
+        },
+        {
+          "id": "nce1-l064-002",
+          "word": "match",
+          "meaning": "n. 火柴"
+        },
+        {
+          "id": "nce1-l064-003",
+          "word": "talk",
+          "meaning": "v. 谈话"
+        },
+        {
+          "id": "nce1-l064-004",
+          "word": "library",
+          "meaning": "n. 图书馆"
+        },
+        {
+          "id": "nce1-l064-005",
+          "word": "drive",
+          "meaning": "v. 开车"
+        },
+        {
+          "id": "nce1-l064-006",
+          "word": "so",
+          "meaning": "adv. 如此地"
+        },
+        {
+          "id": "nce1-l064-007",
+          "word": "quickly",
+          "meaning": "adv. 快地"
+        },
+        {
+          "id": "nce1-l064-008",
+          "word": "lean out of",
+          "meaning": "身体探出"
+        },
+        {
+          "id": "nce1-l064-009",
+          "word": "break",
+          "meaning": "v. 打破"
+        },
+        {
+          "id": "nce1-l064-010",
+          "word": "noise",
+          "meaning": "n. 喧闹声"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l065",
+      "lesson": 65,
+      "label": "Lesson 65",
+      "title": "Not a baby不是小孩子",
+      "sourcePdfPage": 165,
+      "words": [
+        {
+          "id": "nce1-l065-001",
+          "word": "dad",
+          "meaning": "n. 爸爸"
+        },
+        {
+          "id": "nce1-l065-002",
+          "word": "key",
+          "meaning": "n. 钥匙"
+        },
+        {
+          "id": "nce1-l065-003",
+          "word": "baby",
+          "meaning": "n. 婴儿"
+        },
+        {
+          "id": "nce1-l065-004",
+          "word": "hear",
+          "meaning": "v. 听见"
+        },
+        {
+          "id": "nce1-l065-005",
+          "word": "enjoy",
+          "meaning": "v. 玩得快活"
+        },
+        {
+          "id": "nce1-l065-006",
+          "word": "yourself",
+          "meaning": "pron. 你自己"
+        },
+        {
+          "id": "nce1-l065-007",
+          "word": "ourselves",
+          "meaning": "pron. 我们自己"
+        },
+        {
+          "id": "nce1-l065-008",
+          "word": "mum",
+          "meaning": "n. 妈妈",
+          "acceptedAnswers": [
+            "mom"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nce1-l066",
+      "lesson": 66,
+      "label": "Lesson 66",
+      "title": "What’s the time？几点钟？",
+      "sourcePdfPage": 167,
+      "words": [
+        {
+          "id": "nce1-l066-001",
+          "word": "myself",
+          "meaning": "pron. 我自己"
+        },
+        {
+          "id": "nce1-l066-002",
+          "word": "themselves",
+          "meaning": "pron. 他们自己"
+        },
+        {
+          "id": "nce1-l066-003",
+          "word": "himself",
+          "meaning": "pron. 他自己"
+        },
+        {
+          "id": "nce1-l066-004",
+          "word": "herself",
+          "meaning": "pron. 她自己"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l067",
+      "lesson": 67,
+      "label": "Lesson 67",
+      "title": "The weekend周末",
+      "sourcePdfPage": 169,
+      "words": [
+        {
+          "id": "nce1-l067-001",
+          "word": "greengrocer",
+          "meaning": "n. 蔬菜水果零售商"
+        },
+        {
+          "id": "nce1-l067-002",
+          "word": "absent",
+          "meaning": "adj. 缺席的"
+        },
+        {
+          "id": "nce1-l067-003",
+          "word": "Monday",
+          "meaning": "n. 星期一"
+        },
+        {
+          "id": "nce1-l067-004",
+          "word": "Tuesday",
+          "meaning": "n. 星期二"
+        },
+        {
+          "id": "nce1-l067-005",
+          "word": "Wednesday",
+          "meaning": "n. 星期三"
+        },
+        {
+          "id": "nce1-l067-006",
+          "word": "Thursday",
+          "meaning": "n. 星期四"
+        },
+        {
+          "id": "nce1-l067-007",
+          "word": "keep",
+          "meaning": "v. （身体健康）处于（状况）"
+        },
+        {
+          "id": "nce1-l067-008",
+          "word": "spend",
+          "meaning": "v. 度过"
+        },
+        {
+          "id": "nce1-l067-009",
+          "word": "weekend",
+          "meaning": "n. 周末"
+        },
+        {
+          "id": "nce1-l067-010",
+          "word": "Friday",
+          "meaning": "n. 星期五"
+        },
+        {
+          "id": "nce1-l067-011",
+          "word": "Saturday",
+          "meaning": "n. 星期六"
+        },
+        {
+          "id": "nce1-l067-012",
+          "word": "Sunday",
+          "meaning": "n. 星期日"
+        },
+        {
+          "id": "nce1-l067-013",
+          "word": "country",
+          "meaning": "n. 乡村"
+        },
+        {
+          "id": "nce1-l067-014",
+          "word": "lucky",
+          "meaning": "adj. 幸运的"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l068",
+      "lesson": 68,
+      "label": "Lesson 68",
+      "title": "What’s the time？几点钟？",
+      "sourcePdfPage": 171,
+      "words": [
+        {
+          "id": "nce1-l068-001",
+          "word": "church",
+          "meaning": "n. 教堂"
+        },
+        {
+          "id": "nce1-l068-002",
+          "word": "dairy",
+          "meaning": "n. 乳品店"
+        },
+        {
+          "id": "nce1-l068-003",
+          "word": "baker",
+          "meaning": "n. 面包师傅"
+        },
+        {
+          "id": "nce1-l068-004",
+          "word": "grocer",
+          "meaning": "n. 食品杂货商"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l069",
+      "lesson": 69,
+      "label": "Lesson 69",
+      "title": "The car race汽车比赛",
+      "sourcePdfPage": 173,
+      "words": [
+        {
+          "id": "nce1-l069-001",
+          "word": "year",
+          "meaning": "n. 年"
+        },
+        {
+          "id": "nce1-l069-002",
+          "word": "race",
+          "meaning": "n. 比赛"
+        },
+        {
+          "id": "nce1-l069-003",
+          "word": "town",
+          "meaning": "n. 城镇"
+        },
+        {
+          "id": "nce1-l069-004",
+          "word": "crowd",
+          "meaning": "n. 人群"
+        },
+        {
+          "id": "nce1-l069-005",
+          "word": "stand",
+          "meaning": "v. 站立"
+        },
+        {
+          "id": "nce1-l069-006",
+          "word": "exciting",
+          "meaning": "adj. 使人激动的"
+        },
+        {
+          "id": "nce1-l069-007",
+          "word": "just",
+          "meaning": "adv. 正好，恰好"
+        },
+        {
+          "id": "nce1-l069-008",
+          "word": "finish",
+          "meaning": "n. 结尾，结束"
+        },
+        {
+          "id": "nce1-l069-009",
+          "word": "winner",
+          "meaning": "n. 获胜者"
+        },
+        {
+          "id": "nce1-l069-010",
+          "word": "behind",
+          "meaning": "prep. 在……之后"
+        },
+        {
+          "id": "nce1-l069-011",
+          "word": "way",
+          "meaning": "n. 路途"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l070",
+      "lesson": 70,
+      "label": "Lesson 70",
+      "title": "When were they there？他们是什么时候在那里的？",
+      "sourcePdfPage": 175,
+      "words": [
+        {
+          "id": "nce1-l070-001",
+          "word": "stationer",
+          "meaning": "n. 文具商"
+        },
+        {
+          "id": "nce1-l070-002",
+          "word": "Denmark",
+          "meaning": "n. 丹麦"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l071",
+      "lesson": 71,
+      "label": "Lesson 71",
+      "title": "He’s awful！他讨厌透了！",
+      "sourcePdfPage": 177,
+      "words": [
+        {
+          "id": "nce1-l071-001",
+          "word": "awful",
+          "meaning": "adj. 让人讨厌的，坏的"
+        },
+        {
+          "id": "nce1-l071-002",
+          "word": "telephone",
+          "meaning": "v. & n. 打电话；电话"
+        },
+        {
+          "id": "nce1-l071-003",
+          "word": "time",
+          "meaning": "n. 次（数）"
+        },
+        {
+          "id": "nce1-l071-004",
+          "word": "answer",
+          "meaning": "v. 接（电话）"
+        },
+        {
+          "id": "nce1-l071-005",
+          "word": "last",
+          "meaning": "adj. 最后的，前一次的"
+        },
+        {
+          "id": "nce1-l071-006",
+          "word": "phone",
+          "meaning": "n. 电话（= telephone）"
+        },
+        {
+          "id": "nce1-l071-007",
+          "word": "again",
+          "meaning": "adv. 又一次地"
+        },
+        {
+          "id": "nce1-l071-008",
+          "word": "say",
+          "meaning": "v. 说",
+          "textbookEntry": "say (said)"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l073",
+      "lesson": 73,
+      "label": "Lesson 73",
+      "title": "The way to King Street到国王街的走法",
+      "sourcePdfPage": 185,
+      "words": [
+        {
+          "id": "nce1-l073-001",
+          "word": "week",
+          "meaning": "n. 周"
+        },
+        {
+          "id": "nce1-l073-002",
+          "word": "London",
+          "meaning": "n. 伦敦"
+        },
+        {
+          "id": "nce1-l073-003",
+          "word": "suddenly",
+          "meaning": "adv. 突然地"
+        },
+        {
+          "id": "nce1-l073-004",
+          "word": "bus stop",
+          "meaning": "公共汽车站"
+        },
+        {
+          "id": "nce1-l073-005",
+          "word": "smile",
+          "meaning": "v. 微笑"
+        },
+        {
+          "id": "nce1-l073-006",
+          "word": "pleasantly",
+          "meaning": "adv. 愉快地"
+        },
+        {
+          "id": "nce1-l073-007",
+          "word": "understand",
+          "meaning": "v. 懂，明白",
+          "textbookEntry": "understand (understood)"
+        },
+        {
+          "id": "nce1-l073-008",
+          "word": "speak",
+          "meaning": "v. 讲，说",
+          "textbookEntry": "speak (spoke)"
+        },
+        {
+          "id": "nce1-l073-009",
+          "word": "hand",
+          "meaning": "n. 手"
+        },
+        {
+          "id": "nce1-l073-010",
+          "word": "pocket",
+          "meaning": "n. 衣袋"
+        },
+        {
+          "id": "nce1-l073-011",
+          "word": "phrasebook",
+          "meaning": "n. 短语手册，常用语手册"
+        },
+        {
+          "id": "nce1-l073-012",
+          "word": "phrase",
+          "meaning": "n. 短语"
+        },
+        {
+          "id": "nce1-l073-013",
+          "word": "slowly",
+          "meaning": "adv. 缓慢地"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l074",
+      "lesson": 74,
+      "label": "Lesson 74",
+      "title": "What did they do？他们干了什么？",
+      "sourcePdfPage": 187,
+      "words": [
+        {
+          "id": "nce1-l074-001",
+          "word": "hurriedly",
+          "meaning": "adv. 匆忙地"
+        },
+        {
+          "id": "nce1-l074-002",
+          "word": "cut",
+          "meaning": "v. 割，切",
+          "textbookEntry": "cut (cut)"
+        },
+        {
+          "id": "nce1-l074-003",
+          "word": "thirstily",
+          "meaning": "adv. 口渴地"
+        },
+        {
+          "id": "nce1-l074-004",
+          "word": "go",
+          "meaning": "v. 走",
+          "textbookEntry": "go (went)"
+        },
+        {
+          "id": "nce1-l074-005",
+          "word": "greet",
+          "meaning": "v. 问候，打招呼"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l075",
+      "lesson": 75,
+      "label": "Lesson 75",
+      "title": "Uncomfortable shoes不舒适的鞋子",
+      "sourcePdfPage": 189,
+      "words": [
+        {
+          "id": "nce1-l075-001",
+          "word": "ago",
+          "meaning": "adv. 以前"
+        },
+        {
+          "id": "nce1-l075-002",
+          "word": "buy",
+          "meaning": "v. 买",
+          "textbookEntry": "buy (bought)"
+        },
+        {
+          "id": "nce1-l075-003",
+          "word": "pair",
+          "meaning": "n. 双，对"
+        },
+        {
+          "id": "nce1-l075-004",
+          "word": "fashion",
+          "meaning": "n. （服装的）流行式样"
+        },
+        {
+          "id": "nce1-l075-005",
+          "word": "uncomfortable",
+          "meaning": "adj. 不舒服的"
+        },
+        {
+          "id": "nce1-l075-006",
+          "word": "wear",
+          "meaning": "v. 穿着",
+          "textbookEntry": "wear (wore)"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l077",
+      "lesson": 77,
+      "label": "Lesson 77",
+      "title": "Terrible toothache要命的牙痛",
+      "sourcePdfPage": 193,
+      "words": [
+        {
+          "id": "nce1-l077-001",
+          "word": "appointment",
+          "meaning": "n. 约会，预约"
+        },
+        {
+          "id": "nce1-l077-002",
+          "word": "urgent",
+          "meaning": "adj. 紧急的，急迫的"
+        },
+        {
+          "id": "nce1-l077-003",
+          "word": "till",
+          "meaning": "prep. 直到……为止"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l079",
+      "lesson": 79,
+      "label": "Lesson 79",
+      "title": "Carol’s shopping list卡罗尔的购物单",
+      "sourcePdfPage": 197,
+      "words": [
+        {
+          "id": "nce1-l079-001",
+          "word": "shopping",
+          "meaning": "n. 购物"
+        },
+        {
+          "id": "nce1-l079-002",
+          "word": "list",
+          "meaning": "n. 单子"
+        },
+        {
+          "id": "nce1-l079-003",
+          "word": "vegetable",
+          "meaning": "n. 蔬菜"
+        },
+        {
+          "id": "nce1-l079-004",
+          "word": "need",
+          "meaning": "v. 需要"
+        },
+        {
+          "id": "nce1-l079-005",
+          "word": "hope",
+          "meaning": "v. 希望"
+        },
+        {
+          "id": "nce1-l079-006",
+          "word": "thing",
+          "meaning": "n. 事物"
+        },
+        {
+          "id": "nce1-l079-007",
+          "word": "money",
+          "meaning": "n. 钱"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l080",
+      "lesson": 80,
+      "label": "Lesson 80",
+      "title": "I must go to the…我必须去……",
+      "sourcePdfPage": 199,
+      "words": [
+        {
+          "id": "nce1-l080-001",
+          "word": "groceries",
+          "meaning": "n. 食品杂货"
+        },
+        {
+          "id": "nce1-l080-002",
+          "word": "fruit",
+          "meaning": "n. 水果"
+        },
+        {
+          "id": "nce1-l080-003",
+          "word": "stationery",
+          "meaning": "n. 文具"
+        },
+        {
+          "id": "nce1-l080-004",
+          "word": "newsagent",
+          "meaning": "n. 报刊零售人"
+        },
+        {
+          "id": "nce1-l080-005",
+          "word": "chemist",
+          "meaning": "n. 药剂师"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l081",
+      "lesson": 81,
+      "label": "Lesson 81",
+      "title": "Roast beef and potatoes烤牛肉和土豆",
+      "sourcePdfPage": 201,
+      "words": [
+        {
+          "id": "nce1-l081-001",
+          "word": "bath",
+          "meaning": "n. 洗澡"
+        },
+        {
+          "id": "nce1-l081-002",
+          "word": "nearly",
+          "meaning": "adv. 几乎，将近"
+        },
+        {
+          "id": "nce1-l081-003",
+          "word": "ready",
+          "meaning": "adj. 准备好的，完好的"
+        },
+        {
+          "id": "nce1-l081-004",
+          "word": "dinner",
+          "meaning": "n. 正餐，晚餐"
+        },
+        {
+          "id": "nce1-l081-005",
+          "word": "restaurant",
+          "meaning": "n. 饭馆，餐馆"
+        },
+        {
+          "id": "nce1-l081-006",
+          "word": "roast",
+          "meaning": "adj. 烤的"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l082",
+      "lesson": 82,
+      "label": "Lesson 82",
+      "title": "I had…我吃（喝、从事）了……",
+      "sourcePdfPage": 203,
+      "words": [
+        {
+          "id": "nce1-l082-001",
+          "word": "breakfast",
+          "meaning": "n. 早饭"
+        },
+        {
+          "id": "nce1-l082-002",
+          "word": "haircut",
+          "meaning": "n. 理发"
+        },
+        {
+          "id": "nce1-l082-003",
+          "word": "party",
+          "meaning": "n. 聚会"
+        },
+        {
+          "id": "nce1-l082-004",
+          "word": "holiday",
+          "meaning": "n. 假日"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l083",
+      "lesson": 83,
+      "label": "Lesson 83",
+      "title": "Going on holiday度假",
+      "sourcePdfPage": 205,
+      "words": [
+        {
+          "id": "nce1-l083-001",
+          "word": "mess",
+          "meaning": "n. 杂乱，凌乱"
+        },
+        {
+          "id": "nce1-l083-002",
+          "word": "pack",
+          "meaning": "v. 打包，装箱"
+        },
+        {
+          "id": "nce1-l083-003",
+          "word": "suitcase",
+          "meaning": "n. 手提箱"
+        },
+        {
+          "id": "nce1-l083-004",
+          "word": "leave",
+          "meaning": "v. 离开",
+          "textbookEntry": "leave (left, left)"
+        },
+        {
+          "id": "nce1-l083-005",
+          "word": "already",
+          "meaning": "adv. 已经"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l085",
+      "lesson": 85,
+      "label": "Lesson 85",
+      "title": "Paris in the spring巴黎之春",
+      "sourcePdfPage": 209,
+      "words": [
+        {
+          "id": "nce1-l085-001",
+          "word": "Paris",
+          "meaning": "n. 巴黎"
+        },
+        {
+          "id": "nce1-l085-002",
+          "word": "cinema",
+          "meaning": "n. 电影院"
+        },
+        {
+          "id": "nce1-l085-003",
+          "word": "film",
+          "meaning": "n. 电影"
+        },
+        {
+          "id": "nce1-l085-004",
+          "word": "beautiful",
+          "meaning": "adj. 漂亮的"
+        },
+        {
+          "id": "nce1-l085-005",
+          "word": "city",
+          "meaning": "n. 城市"
+        },
+        {
+          "id": "nce1-l085-006",
+          "word": "never",
+          "meaning": "adv. 从来没有"
+        },
+        {
+          "id": "nce1-l085-007",
+          "word": "ever",
+          "meaning": "adv. 在任何时候"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l087",
+      "lesson": 87,
+      "label": "Lesson 87",
+      "title": "A car crash车祸",
+      "sourcePdfPage": 213,
+      "words": [
+        {
+          "id": "nce1-l087-001",
+          "word": "attendant",
+          "meaning": "n. 接待员"
+        },
+        {
+          "id": "nce1-l087-002",
+          "word": "bring",
+          "meaning": "v. 带来，送来",
+          "textbookEntry": "bring (brought, brought)"
+        },
+        {
+          "id": "nce1-l087-003",
+          "word": "garage",
+          "meaning": "n. 车库，汽车修理厂"
+        },
+        {
+          "id": "nce1-l087-004",
+          "word": "crash",
+          "meaning": "n. 碰撞"
+        },
+        {
+          "id": "nce1-l087-005",
+          "word": "lamp-post",
+          "meaning": "n. 灯杆，路灯柱",
+          "acceptedAnswers": [
+            "lamp post",
+            "lamppost"
+          ]
+        },
+        {
+          "id": "nce1-l087-006",
+          "word": "repair",
+          "meaning": "v. 修理"
+        },
+        {
+          "id": "nce1-l087-007",
+          "word": "try",
+          "meaning": "v. 努力，设法"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l089",
+      "lesson": 89,
+      "label": "Lesson 89",
+      "title": "For sale待售",
+      "sourcePdfPage": 217,
+      "words": [
+        {
+          "id": "nce1-l089-001",
+          "word": "believe",
+          "meaning": "v. 相信，认为"
+        },
+        {
+          "id": "nce1-l089-002",
+          "word": "may",
+          "meaning": "modal verb （用于请求许可）可以"
+        },
+        {
+          "id": "nce1-l089-003",
+          "word": "how long",
+          "meaning": "多长"
+        },
+        {
+          "id": "nce1-l089-004",
+          "word": "since",
+          "meaning": "prep. 自从"
+        },
+        {
+          "id": "nce1-l089-005",
+          "word": "why",
+          "meaning": "adv. 为什么"
+        },
+        {
+          "id": "nce1-l089-006",
+          "word": "sell",
+          "meaning": "v. 卖，出售",
+          "textbookEntry": "sell (sold, sold)"
+        },
+        {
+          "id": "nce1-l089-007",
+          "word": "because",
+          "meaning": "conj. 因为"
+        },
+        {
+          "id": "nce1-l089-008",
+          "word": "retire",
+          "meaning": "v. 退休"
+        },
+        {
+          "id": "nce1-l089-009",
+          "word": "cost",
+          "meaning": "v. 花费",
+          "textbookEntry": "cost (cost, cost)"
+        },
+        {
+          "id": "nce1-l089-010",
+          "word": "pound",
+          "meaning": "n. 英镑（£）"
+        },
+        {
+          "id": "nce1-l089-011",
+          "word": "worth",
+          "meaning": "adj. 值……钱的"
+        },
+        {
+          "id": "nce1-l089-012",
+          "word": "penny",
+          "meaning": "n. 便士"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l091",
+      "lesson": 91,
+      "label": "Lesson 91",
+      "title": "Poor Ian！可怜的伊恩！",
+      "sourcePdfPage": 221,
+      "words": [
+        {
+          "id": "nce1-l091-001",
+          "word": "still",
+          "meaning": "adv. 还，仍旧"
+        },
+        {
+          "id": "nce1-l091-002",
+          "word": "move",
+          "meaning": "v. 搬家"
+        },
+        {
+          "id": "nce1-l091-003",
+          "word": "miss",
+          "meaning": "v. 想念，思念"
+        },
+        {
+          "id": "nce1-l091-004",
+          "word": "neighbour",
+          "meaning": "n. 邻居",
+          "acceptedAnswers": [
+            "neighbor"
+          ]
+        },
+        {
+          "id": "nce1-l091-005",
+          "word": "person",
+          "meaning": "n. 人"
+        },
+        {
+          "id": "nce1-l091-006",
+          "word": "people",
+          "meaning": "n. 人们"
+        },
+        {
+          "id": "nce1-l091-007",
+          "word": "poor",
+          "meaning": "adj. 可怜的"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l093",
+      "lesson": 93,
+      "label": "Lesson 93",
+      "title": "Our new neighbour我们的新邻居",
+      "sourcePdfPage": 225,
+      "words": [
+        {
+          "id": "nce1-l093-001",
+          "word": "pilot",
+          "meaning": "n. 飞行员"
+        },
+        {
+          "id": "nce1-l093-002",
+          "word": "return",
+          "meaning": "v. 返回"
+        },
+        {
+          "id": "nce1-l093-003",
+          "word": "New York",
+          "meaning": "n. 纽约"
+        },
+        {
+          "id": "nce1-l093-004",
+          "word": "Tokyo",
+          "meaning": "n. 东京"
+        },
+        {
+          "id": "nce1-l093-005",
+          "word": "Madrid",
+          "meaning": "n. 马德里"
+        },
+        {
+          "id": "nce1-l093-006",
+          "word": "fly",
+          "meaning": "v. 飞行",
+          "textbookEntry": "fly (flew, flown)"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l094",
+      "lesson": 94,
+      "label": "Lesson 94",
+      "title": "When did you/will you go to…？你过去/将在什么时候去……？",
+      "sourcePdfPage": 227,
+      "words": [
+        {
+          "id": "nce1-l094-001",
+          "word": "Athens",
+          "meaning": "n. 雅典"
+        },
+        {
+          "id": "nce1-l094-002",
+          "word": "Berlin",
+          "meaning": "n. 柏林"
+        },
+        {
+          "id": "nce1-l094-003",
+          "word": "Bombay",
+          "meaning": "n. 孟买"
+        },
+        {
+          "id": "nce1-l094-004",
+          "word": "Geneva",
+          "meaning": "n. 日内瓦"
+        },
+        {
+          "id": "nce1-l094-005",
+          "word": "Moscow",
+          "meaning": "n. 莫斯科"
+        },
+        {
+          "id": "nce1-l094-006",
+          "word": "Rome",
+          "meaning": "n. 罗马"
+        },
+        {
+          "id": "nce1-l094-007",
+          "word": "Seoul",
+          "meaning": "n. 首尔"
+        },
+        {
+          "id": "nce1-l094-008",
+          "word": "Stockholm",
+          "meaning": "n. 斯德哥尔摩"
+        },
+        {
+          "id": "nce1-l094-009",
+          "word": "Sydney",
+          "meaning": "n. 悉尼"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l095",
+      "lesson": 95,
+      "label": "Lesson 95",
+      "title": "Tickets，please.请把车票拿出来。",
+      "sourcePdfPage": 229,
+      "words": [
+        {
+          "id": "nce1-l095-001",
+          "word": "return",
+          "meaning": "n. 往返"
+        },
+        {
+          "id": "nce1-l095-002",
+          "word": "train",
+          "meaning": "n. 火车"
+        },
+        {
+          "id": "nce1-l095-003",
+          "word": "platform",
+          "meaning": "n. 站台"
+        },
+        {
+          "id": "nce1-l095-004",
+          "word": "plenty",
+          "meaning": "n. 大量"
+        },
+        {
+          "id": "nce1-l095-005",
+          "word": "bar",
+          "meaning": "n. 酒吧"
+        },
+        {
+          "id": "nce1-l095-006",
+          "word": "station",
+          "meaning": "n. 车站，火车站"
+        },
+        {
+          "id": "nce1-l095-007",
+          "word": "porter",
+          "meaning": "n. 乘务员"
+        },
+        {
+          "id": "nce1-l095-008",
+          "word": "catch",
+          "meaning": "v. 赶上",
+          "textbookEntry": "catch (caught, caught)"
+        },
+        {
+          "id": "nce1-l095-009",
+          "word": "miss",
+          "meaning": "v. 错过"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l097",
+      "lesson": 97,
+      "label": "Lesson 97",
+      "title": "A small blue case一只蓝色的小箱子",
+      "sourcePdfPage": 233,
+      "words": [
+        {
+          "id": "nce1-l097-001",
+          "word": "leave",
+          "meaning": "v. 遗留",
+          "textbookEntry": "leave (left, left)"
+        },
+        {
+          "id": "nce1-l097-002",
+          "word": "describe",
+          "meaning": "v. 描述"
+        },
+        {
+          "id": "nce1-l097-003",
+          "word": "zip",
+          "meaning": "n. 拉链"
+        },
+        {
+          "id": "nce1-l097-004",
+          "word": "label",
+          "meaning": "n. 标签"
+        },
+        {
+          "id": "nce1-l097-005",
+          "word": "handle",
+          "meaning": "n. 提手，把手"
+        },
+        {
+          "id": "nce1-l097-006",
+          "word": "address",
+          "meaning": "n. 地址"
+        },
+        {
+          "id": "nce1-l097-007",
+          "word": "pence",
+          "meaning": "n. penny 的复数形式"
+        },
+        {
+          "id": "nce1-l097-008",
+          "word": "belong",
+          "meaning": "v. 属于"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l099",
+      "lesson": 99,
+      "label": "Lesson 99",
+      "title": "Ow！啊哟！",
+      "sourcePdfPage": 237,
+      "words": [
+        {
+          "id": "nce1-l099-001",
+          "word": "ow",
+          "meaning": "int. 哎哟"
+        },
+        {
+          "id": "nce1-l099-002",
+          "word": "slip",
+          "meaning": "v. 滑倒"
+        },
+        {
+          "id": "nce1-l099-003",
+          "word": "fall",
+          "meaning": "v. 落下，跌倒",
+          "textbookEntry": "fall (fell, fallen)"
+        },
+        {
+          "id": "nce1-l099-004",
+          "word": "downstairs",
+          "meaning": "adv. 往楼下"
+        },
+        {
+          "id": "nce1-l099-005",
+          "word": "hurt",
+          "meaning": "v. 伤，伤害，疼痛",
+          "textbookEntry": "hurt (hurt, hurt)"
+        },
+        {
+          "id": "nce1-l099-006",
+          "word": "back",
+          "meaning": "n. 背"
+        },
+        {
+          "id": "nce1-l099-007",
+          "word": "stand up",
+          "meaning": "起立，站起来"
+        },
+        {
+          "id": "nce1-l099-008",
+          "word": "help",
+          "meaning": "v. 帮助"
+        },
+        {
+          "id": "nce1-l099-009",
+          "word": "at once",
+          "meaning": "立即"
+        },
+        {
+          "id": "nce1-l099-010",
+          "word": "sure",
+          "meaning": "adj. 一定的，确信的"
+        },
+        {
+          "id": "nce1-l099-011",
+          "word": "X-ray",
+          "meaning": "n. X 光透视"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l100",
+      "lesson": 100,
+      "label": "Lesson 100",
+      "title": "He says that…She says that…They say that…他/她/他们说……",
+      "sourcePdfPage": 239,
+      "words": [
+        {
+          "id": "nce1-l100-001",
+          "word": "licence",
+          "meaning": "n. 执照",
+          "acceptedAnswers": [
+            "license"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nce1-l101",
+      "lesson": 101,
+      "label": "Lesson 101",
+      "title": "A card from Jimmy吉米的明信片",
+      "sourcePdfPage": 241,
+      "words": [
+        {
+          "id": "nce1-l101-001",
+          "word": "Scotland",
+          "meaning": "n. 苏格兰（英国）"
+        },
+        {
+          "id": "nce1-l101-002",
+          "word": "card",
+          "meaning": "n. 明信片"
+        },
+        {
+          "id": "nce1-l101-003",
+          "word": "youth",
+          "meaning": "n. 青年"
+        },
+        {
+          "id": "nce1-l101-004",
+          "word": "hostel",
+          "meaning": "n. 招待所，旅馆"
+        },
+        {
+          "id": "nce1-l101-005",
+          "word": "association",
+          "meaning": "n. 协会"
+        },
+        {
+          "id": "nce1-l101-006",
+          "word": "soon",
+          "meaning": "adv. 不久"
+        },
+        {
+          "id": "nce1-l101-007",
+          "word": "write",
+          "meaning": "v. 写",
+          "textbookEntry": "write (wrote, written)"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l103",
+      "lesson": 103,
+      "label": "Lesson 103",
+      "title": "The French test法语考试",
+      "sourcePdfPage": 245,
+      "words": [
+        {
+          "id": "nce1-l103-001",
+          "word": "exam",
+          "meaning": "n. 考试"
+        },
+        {
+          "id": "nce1-l103-002",
+          "word": "pass",
+          "meaning": "v. 及格，通过"
+        },
+        {
+          "id": "nce1-l103-003",
+          "word": "mathematics",
+          "meaning": "n. 数学",
+          "textbookEntry": "mathematics (maths 是缩写)",
+          "acceptedAnswers": [
+            "maths"
+          ]
+        },
+        {
+          "id": "nce1-l103-004",
+          "word": "question",
+          "meaning": "n. 问题"
+        },
+        {
+          "id": "nce1-l103-005",
+          "word": "easy",
+          "meaning": "adj. 容易的"
+        },
+        {
+          "id": "nce1-l103-006",
+          "word": "enough",
+          "meaning": "adv. 足够地"
+        },
+        {
+          "id": "nce1-l103-007",
+          "word": "paper",
+          "meaning": "n. 考卷"
+        },
+        {
+          "id": "nce1-l103-008",
+          "word": "fail",
+          "meaning": "v. 未及格，失败"
+        },
+        {
+          "id": "nce1-l103-009",
+          "word": "answer",
+          "meaning": "v. 回答"
+        },
+        {
+          "id": "nce1-l103-010",
+          "word": "mark",
+          "meaning": "n. 分数"
+        },
+        {
+          "id": "nce1-l103-011",
+          "word": "rest",
+          "meaning": "n. 其他的东西"
+        },
+        {
+          "id": "nce1-l103-012",
+          "word": "difficult",
+          "meaning": "adj. 困难的"
+        },
+        {
+          "id": "nce1-l103-013",
+          "word": "hate",
+          "meaning": "v. 讨厌"
+        },
+        {
+          "id": "nce1-l103-014",
+          "word": "low",
+          "meaning": "adj. 低的"
+        },
+        {
+          "id": "nce1-l103-015",
+          "word": "cheer",
+          "meaning": "v. 振作，振奋"
+        },
+        {
+          "id": "nce1-l103-016",
+          "word": "guy",
+          "meaning": "n. 家伙，人"
+        },
+        {
+          "id": "nce1-l103-017",
+          "word": "top",
+          "meaning": "n. 上方，顶部"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l104",
+      "lesson": 104,
+      "label": "Lesson 104",
+      "title": "Too，very，enough太、非常、足够",
+      "sourcePdfPage": 247,
+      "words": [
+        {
+          "id": "nce1-l104-001",
+          "word": "clever",
+          "meaning": "adj. 聪明的"
+        },
+        {
+          "id": "nce1-l104-002",
+          "word": "stupid",
+          "meaning": "adj. 笨的"
+        },
+        {
+          "id": "nce1-l104-003",
+          "word": "cheap",
+          "meaning": "adj. 便宜的"
+        },
+        {
+          "id": "nce1-l104-004",
+          "word": "expensive",
+          "meaning": "adj. 贵的"
+        },
+        {
+          "id": "nce1-l104-005",
+          "word": "fresh",
+          "meaning": "adj. 新鲜的"
+        },
+        {
+          "id": "nce1-l104-006",
+          "word": "stale",
+          "meaning": "adj. 不新鲜的，变味的"
+        },
+        {
+          "id": "nce1-l104-007",
+          "word": "low",
+          "meaning": "adj. 低的，矮的"
+        },
+        {
+          "id": "nce1-l104-008",
+          "word": "loud",
+          "meaning": "adj. 大声的"
+        },
+        {
+          "id": "nce1-l104-009",
+          "word": "high",
+          "meaning": "adj. 高的"
+        },
+        {
+          "id": "nce1-l104-010",
+          "word": "hard",
+          "meaning": "adj. 硬的"
+        },
+        {
+          "id": "nce1-l104-011",
+          "word": "sweet",
+          "meaning": "adj. 甜的"
+        },
+        {
+          "id": "nce1-l104-012",
+          "word": "soft",
+          "meaning": "adj. 软的"
+        },
+        {
+          "id": "nce1-l104-013",
+          "word": "sour",
+          "meaning": "adj. 酸的"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l105",
+      "lesson": 105,
+      "label": "Lesson 105",
+      "title": "Full of mistakes错误百出",
+      "sourcePdfPage": 249,
+      "words": [
+        {
+          "id": "nce1-l105-001",
+          "word": "spell",
+          "meaning": "v. 拼写",
+          "textbookEntry": "spell (spelt, spelt)"
+        },
+        {
+          "id": "nce1-l105-002",
+          "word": "intelligent",
+          "meaning": "adj. 聪明的，有智慧的"
+        },
+        {
+          "id": "nce1-l105-003",
+          "word": "mistake",
+          "meaning": "n. 错误"
+        },
+        {
+          "id": "nce1-l105-004",
+          "word": "present",
+          "meaning": "n. 礼物"
+        },
+        {
+          "id": "nce1-l105-005",
+          "word": "dictionary",
+          "meaning": "n. 词典"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l106",
+      "lesson": 106,
+      "label": "Lesson 106",
+      "title": "I want you/him/her/them to…我要你/他/她/他们……  Tell him/her/them to…告诉他/她/他们……",
+      "sourcePdfPage": 251,
+      "words": [
+        {
+          "id": "nce1-l106-001",
+          "word": "carry",
+          "meaning": "v. 带"
+        },
+        {
+          "id": "nce1-l106-002",
+          "word": "keep",
+          "meaning": "v. 保存，保留"
+        },
+        {
+          "id": "nce1-l106-003",
+          "word": "correct",
+          "meaning": "v. 改正，纠正"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l107",
+      "lesson": 107,
+      "label": "Lesson 107",
+      "title": "It’s too small.太小了。",
+      "sourcePdfPage": 253,
+      "words": [
+        {
+          "id": "nce1-l107-001",
+          "word": "madam",
+          "meaning": "n. 夫人，女士（对妇女的尊称）"
+        },
+        {
+          "id": "nce1-l107-002",
+          "word": "smart",
+          "meaning": "adj. 漂亮的"
+        },
+        {
+          "id": "nce1-l107-003",
+          "word": "as well",
+          "meaning": "同样"
+        },
+        {
+          "id": "nce1-l107-004",
+          "word": "suit",
+          "meaning": "v. 适于"
+        },
+        {
+          "id": "nce1-l107-005",
+          "word": "pretty",
+          "meaning": "adj. 漂亮的"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l109",
+      "lesson": 109,
+      "label": "Lesson 109",
+      "title": "A good idea好主意",
+      "sourcePdfPage": 257,
+      "words": [
+        {
+          "id": "nce1-l109-001",
+          "word": "idea",
+          "meaning": "n. 主意"
+        },
+        {
+          "id": "nce1-l109-002",
+          "word": "a little",
+          "meaning": "少许（用于不可数名词之前）"
+        },
+        {
+          "id": "nce1-l109-003",
+          "word": "teaspoonful",
+          "meaning": "n. 一满茶匙"
+        },
+        {
+          "id": "nce1-l109-004",
+          "word": "less",
+          "meaning": "adj. (little 的比较级) 较少的，更小的"
+        },
+        {
+          "id": "nce1-l109-005",
+          "word": "a few",
+          "meaning": "几个（用于可数名词之前）"
+        },
+        {
+          "id": "nce1-l109-006",
+          "word": "pity",
+          "meaning": "n. 遗憾"
+        },
+        {
+          "id": "nce1-l109-007",
+          "word": "instead",
+          "meaning": "adv. 代替"
+        },
+        {
+          "id": "nce1-l109-008",
+          "word": "advice",
+          "meaning": "n. 建议，忠告"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l110",
+      "lesson": 110,
+      "label": "Lesson 110",
+      "title": "How do they compare？比一比",
+      "sourcePdfPage": 259,
+      "words": [
+        {
+          "id": "nce1-l110-001",
+          "word": "most",
+          "meaning": "adj. (many, much 的最高级) 最多的"
+        },
+        {
+          "id": "nce1-l110-002",
+          "word": "least",
+          "meaning": "adj. (little 的最高级) 最小的，最少的"
+        },
+        {
+          "id": "nce1-l110-003",
+          "word": "best",
+          "meaning": "adj. (good 的最高级) 最好的"
+        },
+        {
+          "id": "nce1-l110-004",
+          "word": "worse",
+          "meaning": "adj. (bad 的比较级) 更坏的"
+        },
+        {
+          "id": "nce1-l110-005",
+          "word": "worst",
+          "meaning": "adj. (bad 的最高级) 最坏的"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l111",
+      "lesson": 111,
+      "label": "Lesson 111",
+      "title": "The most expensive model最昂贵的型号",
+      "sourcePdfPage": 261,
+      "words": [
+        {
+          "id": "nce1-l111-001",
+          "word": "model",
+          "meaning": "n. 型号，式样"
+        },
+        {
+          "id": "nce1-l111-002",
+          "word": "afford",
+          "meaning": "v. 付得起（钱）"
+        },
+        {
+          "id": "nce1-l111-003",
+          "word": "deposit",
+          "meaning": "n. 预付订金"
+        },
+        {
+          "id": "nce1-l111-004",
+          "word": "instalment",
+          "meaning": "n. 分期付款",
+          "acceptedAnswers": [
+            "installment"
+          ]
+        },
+        {
+          "id": "nce1-l111-005",
+          "word": "price",
+          "meaning": "n. 价格"
+        },
+        {
+          "id": "nce1-l111-006",
+          "word": "millionaire",
+          "meaning": "n. 百万富翁"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l113",
+      "lesson": 113,
+      "label": "Lesson 113",
+      "title": "Small change零钱",
+      "sourcePdfPage": 265,
+      "words": [
+        {
+          "id": "nce1-l113-001",
+          "word": "conductor",
+          "meaning": "n. 售票员"
+        },
+        {
+          "id": "nce1-l113-002",
+          "word": "fare",
+          "meaning": "n. 车费，车票"
+        },
+        {
+          "id": "nce1-l113-003",
+          "word": "change",
+          "meaning": "v. 兑换（钱）"
+        },
+        {
+          "id": "nce1-l113-004",
+          "word": "note",
+          "meaning": "n. 纸币"
+        },
+        {
+          "id": "nce1-l113-005",
+          "word": "passenger",
+          "meaning": "n. 乘客"
+        },
+        {
+          "id": "nce1-l113-006",
+          "word": "none",
+          "meaning": "pron. 没有任何东西"
+        },
+        {
+          "id": "nce1-l113-007",
+          "word": "neither",
+          "meaning": "adv. 也不"
+        },
+        {
+          "id": "nce1-l113-008",
+          "word": "get off",
+          "meaning": "下车"
+        },
+        {
+          "id": "nce1-l113-009",
+          "word": "tramp",
+          "meaning": "n. 流浪汉"
+        },
+        {
+          "id": "nce1-l113-010",
+          "word": "except",
+          "meaning": "prep. 除……外"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l115",
+      "lesson": 115,
+      "label": "Lesson 115",
+      "title": "Knock，knock！敲敲门！",
+      "sourcePdfPage": 269,
+      "words": [
+        {
+          "id": "nce1-l115-001",
+          "word": "anyone",
+          "meaning": "pron. （用于疑问句、否定式）任何人"
+        },
+        {
+          "id": "nce1-l115-002",
+          "word": "knock",
+          "meaning": "v. 敲，打"
+        },
+        {
+          "id": "nce1-l115-003",
+          "word": "everything",
+          "meaning": "pron. 一切事物"
+        },
+        {
+          "id": "nce1-l115-004",
+          "word": "quiet",
+          "meaning": "adj. 宁静的，安静的"
+        },
+        {
+          "id": "nce1-l115-005",
+          "word": "impossible",
+          "meaning": "adj. 不可能的"
+        },
+        {
+          "id": "nce1-l115-006",
+          "word": "invite",
+          "meaning": "v. 邀请"
+        },
+        {
+          "id": "nce1-l115-007",
+          "word": "anything",
+          "meaning": "pron. 任何东西"
+        },
+        {
+          "id": "nce1-l115-008",
+          "word": "nothing",
+          "meaning": "pron. 什么也没有"
+        },
+        {
+          "id": "nce1-l115-009",
+          "word": "lemonade",
+          "meaning": "n. 柠檬水"
+        },
+        {
+          "id": "nce1-l115-010",
+          "word": "joke",
+          "meaning": "v. 开玩笑"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l116",
+      "lesson": 116,
+      "label": "Lesson 116",
+      "title": "Every，no，any and some每一、无、若干和一些",
+      "sourcePdfPage": 271,
+      "words": [
+        {
+          "id": "nce1-l116-001",
+          "word": "asleep",
+          "meaning": "adj. 睡觉，睡着（用作表语）"
+        },
+        {
+          "id": "nce1-l116-002",
+          "word": "glasses",
+          "meaning": "n. 眼镜"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l117",
+      "lesson": 117,
+      "label": "Lesson 117",
+      "title": "Tommy’s breakfast汤米的早餐",
+      "sourcePdfPage": 273,
+      "words": [
+        {
+          "id": "nce1-l117-001",
+          "word": "dining room",
+          "meaning": "饭厅"
+        },
+        {
+          "id": "nce1-l117-002",
+          "word": "coin",
+          "meaning": "n. 硬币"
+        },
+        {
+          "id": "nce1-l117-003",
+          "word": "mouth",
+          "meaning": "n. 嘴"
+        },
+        {
+          "id": "nce1-l117-004",
+          "word": "swallow",
+          "meaning": "v. 吞下"
+        },
+        {
+          "id": "nce1-l117-005",
+          "word": "later",
+          "meaning": "adv. 后来"
+        },
+        {
+          "id": "nce1-l117-006",
+          "word": "toilet",
+          "meaning": "n. 厕所，盥洗室"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l119",
+      "lesson": 119,
+      "label": "Lesson 119",
+      "title": "A true story一个真实的故事",
+      "sourcePdfPage": 277,
+      "words": [
+        {
+          "id": "nce1-l119-001",
+          "word": "story",
+          "meaning": "n. 故事"
+        },
+        {
+          "id": "nce1-l119-002",
+          "word": "happen",
+          "meaning": "v. 发生"
+        },
+        {
+          "id": "nce1-l119-003",
+          "word": "thief",
+          "meaning": "n. 贼",
+          "textbookEntry": "thief (复数 thieves)"
+        },
+        {
+          "id": "nce1-l119-004",
+          "word": "enter",
+          "meaning": "v. 进入"
+        },
+        {
+          "id": "nce1-l119-005",
+          "word": "dark",
+          "meaning": "adj. 黑暗的"
+        },
+        {
+          "id": "nce1-l119-006",
+          "word": "torch",
+          "meaning": "n. 手电筒"
+        },
+        {
+          "id": "nce1-l119-007",
+          "word": "voice",
+          "meaning": "n. （说话的）声音"
+        },
+        {
+          "id": "nce1-l119-008",
+          "word": "parrot",
+          "meaning": "n. 鹦鹉"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l121",
+      "lesson": 121,
+      "label": "Lesson 121",
+      "title": "The man in a hat戴帽子的男士",
+      "sourcePdfPage": 281,
+      "words": [
+        {
+          "id": "nce1-l121-001",
+          "word": "customer",
+          "meaning": "n. 顾客"
+        },
+        {
+          "id": "nce1-l121-002",
+          "word": "forget",
+          "meaning": "v. 忘记",
+          "textbookEntry": "forget (forgot, forgotten)"
+        },
+        {
+          "id": "nce1-l121-003",
+          "word": "manager",
+          "meaning": "n. 经理"
+        },
+        {
+          "id": "nce1-l121-004",
+          "word": "serve",
+          "meaning": "v. 照应，服务，接待"
+        },
+        {
+          "id": "nce1-l121-005",
+          "word": "counter",
+          "meaning": "n. 柜台"
+        },
+        {
+          "id": "nce1-l121-006",
+          "word": "recognize",
+          "meaning": "v. 认出",
+          "acceptedAnswers": [
+            "recognise"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nce1-l122",
+      "lesson": 122,
+      "label": "Lesson 122",
+      "title": "Who （whom），which and that关系代词",
+      "sourcePdfPage": 283,
+      "words": [
+        {
+          "id": "nce1-l122-001",
+          "word": "road",
+          "meaning": "n. 路"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l123",
+      "lesson": 123,
+      "label": "Lesson 123",
+      "title": "A trip to Australia澳大利亚之行",
+      "sourcePdfPage": 285,
+      "words": [
+        {
+          "id": "nce1-l123-001",
+          "word": "during",
+          "meaning": "prep. 在……期间"
+        },
+        {
+          "id": "nce1-l123-002",
+          "word": "trip",
+          "meaning": "n. 旅行"
+        },
+        {
+          "id": "nce1-l123-003",
+          "word": "travel",
+          "meaning": "v. 旅行"
+        },
+        {
+          "id": "nce1-l123-004",
+          "word": "offer",
+          "meaning": "v. 提供"
+        },
+        {
+          "id": "nce1-l123-005",
+          "word": "job",
+          "meaning": "n. 工作"
+        },
+        {
+          "id": "nce1-l123-006",
+          "word": "guess",
+          "meaning": "v. 猜"
+        },
+        {
+          "id": "nce1-l123-007",
+          "word": "grow",
+          "meaning": "v. 长，让……生长",
+          "textbookEntry": "grow (grew, grown)"
+        },
+        {
+          "id": "nce1-l123-008",
+          "word": "beard",
+          "meaning": "n. （下巴上的）胡子，络腮胡子"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l124",
+      "lesson": 124,
+      "label": "Lesson 124",
+      "title": "（Who）/（whom），（which） and （that）关系代词",
+      "sourcePdfPage": 287,
+      "words": [
+        {
+          "id": "nce1-l124-001",
+          "word": "kitten",
+          "meaning": "n. 小猫"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l125",
+      "lesson": 125,
+      "label": "Lesson 125",
+      "title": "Tea for two两个人一起喝茶",
+      "sourcePdfPage": 289,
+      "words": [
+        {
+          "id": "nce1-l125-001",
+          "word": "water",
+          "meaning": "v. 浇水"
+        },
+        {
+          "id": "nce1-l125-002",
+          "word": "terribly",
+          "meaning": "adv. 非常"
+        },
+        {
+          "id": "nce1-l125-003",
+          "word": "dry",
+          "meaning": "adj. 干燥的，干的"
+        },
+        {
+          "id": "nce1-l125-004",
+          "word": "nuisance",
+          "meaning": "n. 讨厌的东西或人"
+        },
+        {
+          "id": "nce1-l125-005",
+          "word": "mean",
+          "meaning": "v. 意味着，意思是",
+          "textbookEntry": "mean (meant, meant)"
+        },
+        {
+          "id": "nce1-l125-006",
+          "word": "surprise",
+          "meaning": "n. 惊奇，意外的事"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l126",
+      "lesson": 126,
+      "label": "Lesson 126",
+      "title": "Have to and do not need to不得不和不必要",
+      "sourcePdfPage": 291,
+      "words": [
+        {
+          "id": "nce1-l126-001",
+          "word": "immediately",
+          "meaning": "adv. 立即地"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l127",
+      "lesson": 127,
+      "label": "Lesson 127",
+      "title": "A famous actress著名的女演员",
+      "sourcePdfPage": 293,
+      "words": [
+        {
+          "id": "nce1-l127-001",
+          "word": "famous",
+          "meaning": "adj. 著名的"
+        },
+        {
+          "id": "nce1-l127-002",
+          "word": "actress",
+          "meaning": "n. 女演员"
+        },
+        {
+          "id": "nce1-l127-003",
+          "word": "at least",
+          "meaning": "至少"
+        },
+        {
+          "id": "nce1-l127-004",
+          "word": "actor",
+          "meaning": "n. 男演员"
+        },
+        {
+          "id": "nce1-l127-005",
+          "word": "read",
+          "meaning": "v. 通过阅读得知",
+          "textbookEntry": "read (read, read)"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l129",
+      "lesson": 129,
+      "label": "Lesson 129",
+      "title": "Seventy miles an hour时速70英里",
+      "sourcePdfPage": 297,
+      "words": [
+        {
+          "id": "nce1-l129-001",
+          "word": "wave",
+          "meaning": "v. 招手"
+        },
+        {
+          "id": "nce1-l129-002",
+          "word": "track",
+          "meaning": "n. 跑道"
+        },
+        {
+          "id": "nce1-l129-003",
+          "word": "mile",
+          "meaning": "n. 英里"
+        },
+        {
+          "id": "nce1-l129-004",
+          "word": "overtake",
+          "meaning": "v. 从后面超越，超车",
+          "textbookEntry": "overtake (overtook, overtaken)"
+        },
+        {
+          "id": "nce1-l129-005",
+          "word": "speed limit",
+          "meaning": "限速"
+        },
+        {
+          "id": "nce1-l129-006",
+          "word": "dream",
+          "meaning": "v. 做梦，思想不集中"
+        },
+        {
+          "id": "nce1-l129-007",
+          "word": "sign",
+          "meaning": "n. 标记，牌子"
+        },
+        {
+          "id": "nce1-l129-008",
+          "word": "driving licence",
+          "meaning": "驾驶执照",
+          "acceptedAnswers": [
+            "driving license"
+          ]
+        },
+        {
+          "id": "nce1-l129-009",
+          "word": "charge",
+          "meaning": "v. 罚款"
+        },
+        {
+          "id": "nce1-l129-010",
+          "word": "darling",
+          "meaning": "n. 亲爱的（用作表示称呼）"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l131",
+      "lesson": 131,
+      "label": "Lesson 131",
+      "title": "Don’t be so sure！别那么肯定！",
+      "sourcePdfPage": 301,
+      "words": [
+        {
+          "id": "nce1-l131-001",
+          "word": "Egypt",
+          "meaning": "n. 埃及"
+        },
+        {
+          "id": "nce1-l131-002",
+          "word": "abroad",
+          "meaning": "adv. 国外"
+        },
+        {
+          "id": "nce1-l131-003",
+          "word": "worry",
+          "meaning": "v. 担忧"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l133",
+      "lesson": 133,
+      "label": "Lesson 133",
+      "title": "Sensational news！爆炸性新闻！",
+      "sourcePdfPage": 305,
+      "words": [
+        {
+          "id": "nce1-l133-001",
+          "word": "reporter",
+          "meaning": "n. 记者"
+        },
+        {
+          "id": "nce1-l133-002",
+          "word": "sensational",
+          "meaning": "adj. 爆炸性的，耸人听闻的"
+        },
+        {
+          "id": "nce1-l133-003",
+          "word": "mink coat",
+          "meaning": "貂皮大衣"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l135",
+      "lesson": 135,
+      "label": "Lesson 135",
+      "title": "The latest report最新消息",
+      "sourcePdfPage": 309,
+      "words": [
+        {
+          "id": "nce1-l135-001",
+          "word": "future",
+          "meaning": "adj. 未来的"
+        },
+        {
+          "id": "nce1-l135-002",
+          "word": "get married",
+          "meaning": "结婚"
+        },
+        {
+          "id": "nce1-l135-003",
+          "word": "hotel",
+          "meaning": "n. 饭店"
+        },
+        {
+          "id": "nce1-l135-004",
+          "word": "latest",
+          "meaning": "adj. 最新的"
+        },
+        {
+          "id": "nce1-l135-005",
+          "word": "introduce",
+          "meaning": "v. 介绍"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l137",
+      "lesson": 137,
+      "label": "Lesson 137",
+      "title": "A pleasant dream美好的梦",
+      "sourcePdfPage": 313,
+      "words": [
+        {
+          "id": "nce1-l137-001",
+          "word": "football",
+          "meaning": "n. 足球"
+        },
+        {
+          "id": "nce1-l137-002",
+          "word": "pool",
+          "meaning": "n. 赌注"
+        },
+        {
+          "id": "nce1-l137-003",
+          "word": "win",
+          "meaning": "v. 赢",
+          "textbookEntry": "win (won, won)"
+        },
+        {
+          "id": "nce1-l137-004",
+          "word": "world",
+          "meaning": "n. 世界"
+        },
+        {
+          "id": "nce1-l137-005",
+          "word": "poor",
+          "meaning": "adj. 贫穷的"
+        },
+        {
+          "id": "nce1-l137-006",
+          "word": "depend",
+          "meaning": "v. 依靠 (on)"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l139",
+      "lesson": 139,
+      "label": "Lesson 139",
+      "title": "Is that you，John？是你吗，约翰？",
+      "sourcePdfPage": 317,
+      "words": [
+        {
+          "id": "nce1-l139-001",
+          "word": "extra",
+          "meaning": "adj. 额外的"
+        },
+        {
+          "id": "nce1-l139-002",
+          "word": "overseas",
+          "meaning": "adj. 海外的，国外的"
+        },
+        {
+          "id": "nce1-l139-003",
+          "word": "engineering",
+          "meaning": "n. 工程"
+        },
+        {
+          "id": "nce1-l139-004",
+          "word": "company",
+          "meaning": "n. 公司"
+        },
+        {
+          "id": "nce1-l139-005",
+          "word": "line",
+          "meaning": "n. 线路"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l141",
+      "lesson": 141,
+      "label": "Lesson 141",
+      "title": "Sally’s first train ride萨莉第一次乘火车旅行",
+      "sourcePdfPage": 321,
+      "words": [
+        {
+          "id": "nce1-l141-001",
+          "word": "excited",
+          "meaning": "adj. 兴奋的"
+        },
+        {
+          "id": "nce1-l141-002",
+          "word": "get on",
+          "meaning": "登上"
+        },
+        {
+          "id": "nce1-l141-003",
+          "word": "middle-aged",
+          "meaning": "adj. 中年的"
+        },
+        {
+          "id": "nce1-l141-004",
+          "word": "opposite",
+          "meaning": "prep. 在……对面"
+        },
+        {
+          "id": "nce1-l141-005",
+          "word": "curiously",
+          "meaning": "adv. 好奇地"
+        },
+        {
+          "id": "nce1-l141-006",
+          "word": "funny",
+          "meaning": "adj. 可笑的，滑稽的"
+        },
+        {
+          "id": "nce1-l141-007",
+          "word": "powder",
+          "meaning": "n. 香粉"
+        },
+        {
+          "id": "nce1-l141-008",
+          "word": "compact",
+          "meaning": "n. 带镜的化妆盒"
+        },
+        {
+          "id": "nce1-l141-009",
+          "word": "kindly",
+          "meaning": "adv. 和蔼地"
+        },
+        {
+          "id": "nce1-l141-010",
+          "word": "ugly",
+          "meaning": "adj. 丑陋的"
+        },
+        {
+          "id": "nce1-l141-011",
+          "word": "amused",
+          "meaning": "adj. 有趣的"
+        },
+        {
+          "id": "nce1-l141-012",
+          "word": "smile",
+          "meaning": "v. 微笑"
+        },
+        {
+          "id": "nce1-l141-013",
+          "word": "embarrassed",
+          "meaning": "adj. 尴尬的，窘迫的"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l142",
+      "lesson": 142,
+      "label": "Lesson 142",
+      "title": "Someone invited Sally to a party.有人邀请萨莉出席一个聚会。  Sally was invited to a p…",
+      "sourcePdfPage": 323,
+      "words": [
+        {
+          "id": "nce1-l142-001",
+          "word": "worried",
+          "meaning": "adj. 担心的，担忧的"
+        },
+        {
+          "id": "nce1-l142-002",
+          "word": "regularly",
+          "meaning": "adv. 经常地，定期地"
+        }
+      ]
+    },
+    {
+      "id": "nce1-l143",
+      "lesson": 143,
+      "label": "Lesson 143",
+      "title": "A walk through the woods林中散步",
+      "sourcePdfPage": 325,
+      "words": [
+        {
+          "id": "nce1-l143-001",
+          "word": "surround",
+          "meaning": "v. 包围"
+        },
+        {
+          "id": "nce1-l143-002",
+          "word": "wood",
+          "meaning": "n. 树林"
+        },
+        {
+          "id": "nce1-l143-003",
+          "word": "beauty spot",
+          "meaning": "风景点"
+        },
+        {
+          "id": "nce1-l143-004",
+          "word": "hundred",
+          "meaning": "n. 百"
+        },
+        {
+          "id": "nce1-l143-005",
+          "word": "city",
+          "meaning": "n. 城市"
+        },
+        {
+          "id": "nce1-l143-006",
+          "word": "through",
+          "meaning": "prep. 穿过"
+        },
+        {
+          "id": "nce1-l143-007",
+          "word": "visitor",
+          "meaning": "n. 参观者，游客，来访者"
+        },
+        {
+          "id": "nce1-l143-008",
+          "word": "tidy",
+          "meaning": "adj. 整齐的"
+        },
+        {
+          "id": "nce1-l143-009",
+          "word": "litter",
+          "meaning": "n. 杂乱的东西"
+        },
+        {
+          "id": "nce1-l143-010",
+          "word": "litter basket",
+          "meaning": "废物筐"
+        },
+        {
+          "id": "nce1-l143-011",
+          "word": "place",
+          "meaning": "v. 放"
+        },
+        {
+          "id": "nce1-l143-012",
+          "word": "throw",
+          "meaning": "v. 扔，抛",
+          "textbookEntry": "throw (threw, thrown)"
+        },
+        {
+          "id": "nce1-l143-013",
+          "word": "rubbish",
+          "meaning": "n. 垃圾"
+        },
+        {
+          "id": "nce1-l143-014",
+          "word": "count",
+          "meaning": "v. 数，点"
+        },
+        {
+          "id": "nce1-l143-015",
+          "word": "cover",
+          "meaning": "v. 覆盖"
+        },
+        {
+          "id": "nce1-l143-016",
+          "word": "piece",
+          "meaning": "n. 碎片"
+        },
+        {
+          "id": "nce1-l143-017",
+          "word": "tyre",
+          "meaning": "n. 轮胎",
+          "acceptedAnswers": [
+            "tire"
+          ]
+        },
+        {
+          "id": "nce1-l143-018",
+          "word": "rusty",
+          "meaning": "adj. 生锈的"
+        },
+        {
+          "id": "nce1-l143-019",
+          "word": "among",
+          "meaning": "prep. 在……之间"
+        },
+        {
+          "id": "nce1-l143-020",
+          "word": "prosecute",
+          "meaning": "v. 依法处置"
+        }
+      ]
+    }
+  ]
+}

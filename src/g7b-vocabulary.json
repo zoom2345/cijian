@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "courseId": "g7b",
+  "ready": false,
+  "metadata": {
+    "title": "人教版七年级下册（2024审定）",
+    "shortLabel": "人教版七年级下册",
+    "edition": "义务教育教科书·英语·七年级下册（2022年版课标修订）",
+    "asOf": "2026-12-19",
+    "scope": "教材词库入口已就绪；因原 .edupdf 文件受加密保护未直接解析，提供未加密 PDF 或书后词表后即可完整导入。",
+    "verification": "待导入未加密教材词表。"
+  },
+  "units": []
+}
