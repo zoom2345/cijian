@@ -1,13 +1,13 @@
 import {pageSlice,paginationHTML,bindPagination,focusPagination} from './pagination.js?v=1.12.9';
-import {createLearningStorage} from './learning-backup.js?v=1.17.0';
-import {BACKUP_SECTION,bindBackupUI} from './backup-ui.js?v=1.17.0';
-import {validateStorageRecords} from './backup-validation.js?v=1.17.0';
+import {createLearningStorage} from './learning-backup.js?v=1.15.3';
+import {BACKUP_SECTION,bindBackupUI} from './backup-ui.js?v=1.15.3';
+import {validateStorageRecords} from './backup-validation.js?v=1.15.3';
 import {createCustomKokoro} from './custom-kokoro.js?v=1.12.1';
 import {builtinSentenceWords} from './sentence-tracking.js?v=1.11.9';
 import {customLearningWords,customLearningSkills,reconcileCustomLearning,isCustomSentenceAnswer} from './custom-learning.js?v=1.11.8';
-import {createLearningLedger,buildDailyReport,buildWeeklyReport,localDay} from './daily-insights.js?v=1.17.0';
-import {renderDailyInsights} from './daily-insights-ui.js?v=1.17.0';
-import {buildDailySpellingMistakes,summarizeRedictationSession} from './daily-spelling-mistakes.js?v=1.17.0';
+import {createLearningLedger,buildDailyReport,buildWeeklyReport,localDay} from './daily-insights.js?v=1.15.3';
+import {renderDailyInsights} from './daily-insights-ui.js?v=1.15.3';
+import {buildDailySpellingMistakes,summarizeRedictationSession} from './daily-spelling-mistakes.js?v=1.15.3';
 import {PHRASE_KEY,loadPhrases,phraseDue} from './phrases.js?v=1.12.3';
 import {createPhraseUI} from './phrases-ui.js?v=1.13.9';
 import {createAnswerFocus} from './answer-focus.js?v=1.13.9';
@@ -29,9 +29,9 @@ import {contextExample,contextSpeech,maskCustomExample} from './context-audio.js
 import {freshPractice} from './adaptive.js?v=1.13.9';
 import {renderAdaptive} from './adaptive-ui.js?v=1.13.9';
 import {WORDS as BASE,UNITS,BOOK} from './vocabulary.js?v=1.13.11';
-import {COURSE_IDS,DEFAULT_COURSE,normalizeCourseId,buildCourseCatalog} from './courses.js?v=1.17.0';
+import {COURSE_IDS,DEFAULT_COURSE,normalizeCourseId,buildCourseCatalog} from './courses.js?v=1.15.3';
 import {MINUTE,DAY,SKILLS,LABELS,fresh,valid,schedule,dueItems,mistakeItems,migrate} from './scheduler.js';
-import {createControlReplay,createPageTransitions} from './interactions.js?v=1.17.0';
+import {createControlReplay,createPageTransitions} from './interactions.js?v=1.15.3';
 import {createDictionaryLookup,parseBatch,sameWord} from './dictionary.js?v=4.5';
 import {audioEntryMap,createAudioController} from './audio.js?v=1.12.1';
 import {isCorrectAnswer} from './engine.js?v=4.5';
@@ -53,7 +53,7 @@ const [PILOT,ADAPTIVE_BANK,PHRASE_BANK,PHRASE_AUDIO,PRACTICE_AUDIO,CONTEXT_AUDIO
  fetchOptionalJson('./syllable-correction-manifest.json',{entries:[],metadata:{}}),
  fetchOptionalJson('./sentence-dictation.json',{groups:[],metadata:{}}),
  fetchOptionalJson('./audio-manifest.json',null),
- fetchOptionalJson('./g7b-vocabulary.json?v=1.17.0',null),
+ fetchOptionalJson('./g7b-vocabulary.json?v=1.15.3',null),
  fetchOptionalJson('./nce1-vocabulary.json',null)
 ]);
 const COURSE_CATALOG=buildCourseCatalog({g7aBook:BOOK,g7aUnits:UNITS,g7aWords:BASE,g7bData:G7B_DATA,nce1Data:NCE1_DATA});
