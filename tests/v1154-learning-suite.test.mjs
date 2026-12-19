@@ -9,7 +9,7 @@ import { selectToolWords, buildMockQuiz, gradeMockQuiz, buildPrintableSheetHTML,
 import { extractTextbookInflections, wordMorphologyHints, buildMorphologyQuestions, diagnoseSpellingPatterns, buildConfusableGroups, createWordLabController } from '../src/word-lab.js';
 import { validateStorageRecords as validate, KNOWN_KEYS as K } from '../src/backup-validation.js';
 import { DAILY_MODES, LEARNING_EVENT_PREFIX } from '../src/daily-insights.js';
-import { onlineUSAudioUrl, createAudioController } from '../src/audio.js';
+import { cleanSpokenEnglish, createAudioController } from '../src/audio.js';
 
 const appURL = new URL('../src/app.js', import.meta.url);
 const settle = () => new Promise(resolve => setImmediate(resolve));
@@ -269,26 +269,16 @@ test('Full app integration: Ctrl+K lookup, #study-tools, #word-lab render cleanl
   }
 });
 
-test('Audio routing: onlineUSAudioUrl normalizes phrases, direct playback skips fetch, builtin words use online US audio and custom words use local Kokoro', async () => {
-  assert.equal(onlineUSAudioUrl('penguin'), 'https://dict.youdao.com/dictvoice?audio=penguin&type=2');
-  assert.equal(onlineUSAudioUrl('not ... at all'), 'https://dict.youdao.com/dictvoice?audio=not%20at%20all&type=2');
-  assert.equal(onlineUSAudioUrl("to sb's surprise"), "https://dict.youdao.com/dictvoice?audio=to%20one's%20surprise&type=2");
-  assert.equal(onlineUSAudioUrl('   '), null);
+test('Audio routing: restores free Kokoro-only US voice, removes Youdao TTS, and cleans spoken phrases', async () => {
+  assert.equal(cleanSpokenEnglish('not ... at all'), 'not at all');
+  assert.equal(cleanSpokenEnglish("to sb's surprise"), "to one's surprise");
+  assert.equal(cleanSpokenEnglish('make sb’s/the bed'), 'make the bed');
+  assert.equal(cleanSpokenEnglish('   '), '');
 
-  let fetched = 0;
-  const srcs = [];
-  class FakeAudio { constructor(src) { this.src = src; srcs.push(src); } async play() {} pause() {} }
-  const player = createAudioController({
-    AudioCtor: FakeAudio,
-    fetchImpl: () => { fetched++; throw new Error('direct online audio must not call fetch'); },
-    urlAPI: URL
-  });
-  const ok = await player.playFile('https://dict.youdao.com/dictvoice?audio=penguin&type=2', { direct: true });
-  assert.equal(ok, true);
-  assert.equal(fetched, 0);
-  assert.equal(srcs[0], 'https://dict.youdao.com/dictvoice?audio=penguin&type=2');
-
+  const audioSrc = await readFile(new URL('../src/audio.js', import.meta.url), 'utf8');
   const appSrc = await readFile(appURL, 'utf8');
-  assert.match(appSrc, /onlineUSAudioUrl\(w\.english\)/);
-  assert.match(appSrc, /w\.status==='custom'\)customKokoro\.play/);
+  assert.ok(!audioSrc.includes('dict.youdao.com'), 'Youdao mechanical TTS must be removed from audio.js');
+  assert.ok(!appSrc.includes('dict.youdao.com'), 'Youdao mechanical TTS must be removed from app.js');
+  assert.match(appSrc, /if\(recorded\)player\.playFile/);
+  assert.match(appSrc, /else customKokoro\.play\(cleanSpokenEnglish/);
 });

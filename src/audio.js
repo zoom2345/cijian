@@ -1,7 +1,6 @@
 /** Whole-word player. One active voice at a time; stale callbacks cannot grade another item. */
-export function onlineUSAudioUrl(text){
- const clean=String(text||'').normalize('NFKC').replace(/[‘’]/g,"'").replace(/\bsb's\/the\b/gi,'the').replace(/\bsb's\b/gi,"one's").replace(/\bsth\b/gi,'something').replace(/\bsb\b/gi,'somebody').replace(/\.{2,}|…/g,' ').replace(/\s+/g,' ').trim();
- return clean?'https://dict.youdao.com/dictvoice?audio='+encodeURIComponent(clean)+'&type=2':null;
+export function cleanSpokenEnglish(text){
+ return String(text||'').normalize('NFKC').replace(/[‘’]/g,"'").replace(/\bsb's\/the\b/gi,'the').replace(/\bsb's\b/gi,"one's").replace(/\bsth\b/gi,'something').replace(/\bsb\b/gi,'somebody').replace(/\.{2,}|…/g,' ').replace(/\s+/g,' ').trim();
 }
 export function audioEntryMap(manifest){
  const entries=Array.isArray(manifest?.entries)?manifest.entries:[];
@@ -31,11 +30,11 @@ export function createAudioController({AudioCtor=globalThis.Audio,synthesis=glob
    denied.delete(url);const objectURL=urlAPI.createObjectURL(blob);cache.set(url,{objectURL});evict();return objectURL;
   }finally{clearTimeout(timer);pending.delete(url);}})();pending.set(url,load);return load;
  }
- async function playFile(url,{onComplete=()=>{},onError=()=>{},onStart=()=>{},onLoading=()=>{},retry=false,direct=false}={}){
+ async function playFile(url,{onComplete=()=>{},onError=()=>{},onStart=()=>{},onLoading=()=>{},retry=false}={}){
   stop();onPlaybackState('loading');const t=token;let reported=false;
   const fail=message=>{if(t!==token||reported)return;reported=true;onPlaybackState('idle');onError(message);};
   if(typeof AudioCtor!=='function'){fail('音频播放器不可用。');return false;}
-  let a,startTimer;try{let source=url;if(buffered&&!direct&&!String(url).startsWith('blob:')){onLoading('正在加载 Kokoro 美音…');const cached=cache.get(url);if(cached){cache.delete(url);cache.set(url,cached);source=cached.objectURL;}else source=await prepareFile(url,{retry});if(t!==token)return false;}else if(direct){onLoading('正在加载联网美音…');}
+  let a,startTimer;try{let source=url;if(buffered&&!String(url).startsWith('blob:')){onLoading('正在加载 Kokoro 美音…');const cached=cache.get(url);if(cached){cache.delete(url);cache.set(url,cached);source=cached.objectURL;}else source=await prepareFile(url,{retry});if(t!==token)return false;}
    a=new AudioCtor(source);active=a;a.preload='auto';a.onplaying=()=>{if(t===token&&active===a)onPlaybackState('playing');};a.onwaiting=a.onstalled=()=>{if(t===token&&active===a)onPlaybackState('loading');};a.onended=()=>{if(t===token&&active===a){active=null;onPlaybackState('idle');onComplete();}};a.onerror=()=>{if(t===token&&active===a){active=null;fail(a.error?.code===3?'浏览器无法解码这段音频，请重试。':a.error?.code===4?'浏览器未能识别音频格式，请重试。':'音频未能加载，请重试。');}};
    await Promise.race([a.play(),new Promise((_,reject)=>{startTimer=setTimeout(()=>reject(new Error('音频已下载，但播放启动超时，请点击朗读重试。')),timeoutMs);})]);clearTimeout(startTimer);if(t===token&&active===a){onPlaybackState('playing');onStart();return true;}return false;
   }catch(e){clearTimeout(startTimer);if(a){try{a.pause();}catch{}a.onended=a.onerror=a.onplaying=a.onwaiting=a.onstalled=null;}if(t===token){if(active===a)active=null;fail(errorMessage(e));}return false;}

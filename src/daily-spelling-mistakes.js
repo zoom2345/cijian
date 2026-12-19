@@ -1,4 +1,4 @@
-import { localDay } from './daily-insights.js?v=1.15.4';
+import { localDay } from './daily-insights.js?v=1.15.5';
 
 export const SPELLING_MISTAKE_MODES = Object.freeze(['dictation', 'spelling']);
 
