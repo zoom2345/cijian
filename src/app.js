@@ -1,13 +1,13 @@
 import {pageSlice,paginationHTML,bindPagination,focusPagination} from './pagination.js?v=1.12.9';
-import {createLearningStorage} from './learning-backup.js?v=1.16.0';
-import {BACKUP_SECTION,bindBackupUI} from './backup-ui.js?v=1.16.0';
-import {validateStorageRecords} from './backup-validation.js?v=1.16.0';
+import {createLearningStorage} from './learning-backup.js?v=1.17.0';
+import {BACKUP_SECTION,bindBackupUI} from './backup-ui.js?v=1.17.0';
+import {validateStorageRecords} from './backup-validation.js?v=1.17.0';
 import {createCustomKokoro} from './custom-kokoro.js?v=1.12.1';
 import {builtinSentenceWords} from './sentence-tracking.js?v=1.11.9';
 import {customLearningWords,customLearningSkills,reconcileCustomLearning,isCustomSentenceAnswer} from './custom-learning.js?v=1.11.8';
-import {createLearningLedger,buildDailyReport,buildWeeklyReport,localDay} from './daily-insights.js?v=1.16.0';
-import {renderDailyInsights} from './daily-insights-ui.js?v=1.16.0';
-import {buildDailySpellingMistakes,summarizeRedictationSession} from './daily-spelling-mistakes.js?v=1.16.0';
+import {createLearningLedger,buildDailyReport,buildWeeklyReport,localDay} from './daily-insights.js?v=1.17.0';
+import {renderDailyInsights} from './daily-insights-ui.js?v=1.17.0';
+import {buildDailySpellingMistakes,summarizeRedictationSession} from './daily-spelling-mistakes.js?v=1.17.0';
 import {PHRASE_KEY,loadPhrases,phraseDue} from './phrases.js?v=1.12.3';
 import {createPhraseUI} from './phrases-ui.js?v=1.13.9';
 import {createAnswerFocus} from './answer-focus.js?v=1.13.9';
@@ -29,9 +29,9 @@ import {contextExample,contextSpeech,maskCustomExample} from './context-audio.js
 import {freshPractice} from './adaptive.js?v=1.13.9';
 import {renderAdaptive} from './adaptive-ui.js?v=1.13.9';
 import {WORDS as BASE,UNITS,BOOK} from './vocabulary.js?v=1.13.11';
-import {COURSE_IDS,DEFAULT_COURSE,normalizeCourseId,buildCourseCatalog} from './courses.js?v=1.16.0';
+import {COURSE_IDS,DEFAULT_COURSE,normalizeCourseId,buildCourseCatalog} from './courses.js?v=1.17.0';
 import {MINUTE,DAY,SKILLS,LABELS,fresh,valid,schedule,dueItems,mistakeItems,migrate} from './scheduler.js';
-import {createControlReplay,createPageTransitions} from './interactions.js?v=1.16.0';
+import {createControlReplay,createPageTransitions} from './interactions.js?v=1.17.0';
 import {createDictionaryLookup,parseBatch,sameWord} from './dictionary.js?v=4.5';
 import {audioEntryMap,createAudioController} from './audio.js?v=1.12.1';
 import {isCorrectAnswer} from './engine.js?v=4.5';
@@ -53,7 +53,7 @@ const [PILOT,ADAPTIVE_BANK,PHRASE_BANK,PHRASE_AUDIO,PRACTICE_AUDIO,CONTEXT_AUDIO
  fetchOptionalJson('./syllable-correction-manifest.json',{entries:[],metadata:{}}),
  fetchOptionalJson('./sentence-dictation.json',{groups:[],metadata:{}}),
  fetchOptionalJson('./audio-manifest.json',null),
- fetchOptionalJson('./g7b-vocabulary.json',null),
+ fetchOptionalJson('./g7b-vocabulary.json?v=1.17.0',null),
  fetchOptionalJson('./nce1-vocabulary.json',null)
 ]);
 const COURSE_CATALOG=buildCourseCatalog({g7aBook:BOOK,g7aUnits:UNITS,g7aWords:BASE,g7bData:G7B_DATA,nce1Data:NCE1_DATA});
@@ -251,7 +251,7 @@ function unitTiles(){
   const words=unitPartWords(u.id),extra=unitPartWords(u.id,'primary'),count=words.filter(learned).length,selected=state.selectedUnit===u.id;
   const session=state.session;
   const pending=session?.kind==='unit-cycle'&&session.unitId===u.id&&!session.done?unitCyclePart(session):null;
-  const coreLabel=/^(starter[1-3]|unit[1-7])$/.test(u.id)?'教材单词':/^nce1-/.test(u.id)?'课文生词':'循环学习';
+  const coreLabel=/^(starter[1-3]|unit[1-7]|g7b-u[1-8])$/.test(u.id)?'教材单词':/^nce1-/.test(u.id)?'课文生词':'循环学习';
   const entry=(part,label,list,style)=>button((pending===part?'继续':'')+label+' · '+list.length+'词','unit-cycle',style,'data-unit-id="'+esc(u.id)+'" data-unit-part="'+part+'" aria-label="'+esc(u.label)+' · '+(pending===part?'继续':'')+label+' '+list.length+'词" '+(list.length?'':'disabled'));
   return '<article class="unit-tile unit-cycle-tile '+(selected?'active':'')+'"><strong>'+esc(u.label)+'</strong><span>'+esc(u.title)+'</span><div class="progress-line"><i style="width:'+(words.length?count/words.length*100:0)+'%"></i></div><span>'+coreLabel+' '+count+' / '+words.length+' 已学</span><div class="unit-cycle-actions">'+entry('core',coreLabel,words,'primary')+(extra.length?'<div class="unit-primary-entry">'+entry('primary','小学词汇',extra,'secondary')+'<span>小学词汇 '+extra.filter(learned).length+' / '+extra.length+' 已学</span></div>':'')+'<button class="unit-select text-button" data-unit="'+esc(u.id)+'" aria-pressed="'+selected+'" aria-label="'+esc(u.label)+' · 设为新课范围">'+(selected?'✓ 当前新课范围':'设为新课范围')+'</button></div></article>';
  }).join('');
@@ -261,7 +261,7 @@ function openUnitPractice(unitId,part){
  if(!validUnitPractice(unitId,part)||!unitPartWords(unitId,part).length)return;
  go('unit-practice',true,{learningTrack:'regular',filter:'all',unitPracticeId:unitId,unitPracticePart:part});
 }
-function unitPracticeLabel(unitId,part){return part==='primary'?'小学词汇':/^(starter[1-3]|unit[1-7])$/.test(unitId)?'教材单词':/^nce1-/.test(unitId)?'课文生词':unitId==='custom'?'自定义单词':'单元词汇';}
+function unitPracticeLabel(unitId,part){return part==='primary'?'小学词汇':/^(starter[1-3]|unit[1-7]|g7b-u[1-8])$/.test(unitId)?'教材单词':/^nce1-/.test(unitId)?'课文生词':unitId==='custom'?'自定义单词':'单元词汇';}
 function matchesUnitSingle(session,unitId,part,mode){
  const origin=session?.origin;
  return session?.kind==='unit-single'&&origin?.unitPracticeId===unitId&&origin?.unitPracticePart===part&&(!mode||session.items.every(i=>i.skill===mode||mode==='memory'&&i.skill==='study'));
@@ -304,7 +304,7 @@ function startUnitCycle(unitId,part='core'){
   for(const skill of ['study',...BASIC])for(const word of group)items.push({wordId:word.id,skill});
  }
  const round=sameCycle&&previous.done?(previous.round||1)+1:1;
- const label=part==='primary'?'小学词汇':/^(starter[1-3]|unit[1-7])$/.test(unitId)?'教材单词':'单元循环';
+ const label=part==='primary'?'小学词汇':/^(starter[1-3]|unit[1-7]|g7b-u[1-8])$/.test(unitId)?'教材单词':'单元循环';
  startSession(items,unitLabel(unitId)+' · '+label+' · 第'+round+'轮','unit-cycle',{manual:true,unitId,unitPart:part,round,origin:sameCycle?previous.origin:{...routeContext(),view:'tasks'}});
  if(state.session?.id!==previous?.id){
   if(previous){state.sessionHistory??=[];state.sessionHistory.push(structuredClone(previous));}

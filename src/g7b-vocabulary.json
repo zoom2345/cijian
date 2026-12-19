@@ -1,14 +1,2893 @@
 {
   "schemaVersion": 1,
   "courseId": "g7b",
-  "ready": false,
+  "ready": true,
   "metadata": {
     "title": "人教版七年级下册（2024审定）",
     "shortLabel": "人教版七年级下册",
+    "coverageLabel": "全册单元词表（Unit 1–Unit 8，共 454 词条）",
     "edition": "义务教育教科书·英语·七年级下册（2022年版课标修订）",
     "asOf": "2026-12-19",
-    "scope": "教材词库入口已就绪；因原 .edupdf 文件受加密保护未直接解析，提供未加密 PDF 或书后词表后即可完整导入。",
-    "verification": "待导入未加密教材词表。"
+    "scope": "按人教版七年级下册书后 Vocabulary in Each Unit（p.97–p.105）完整录入 Unit 1–Unit 8 全部单词与短语（共 454 条），已按要求排除 11 个人名（Malee、Mary、Tony、Anne、Eric、Steve、Adam、Beth、Anna、John、Hans Christian Andersen）。",
+    "verification": "已对照全部 9 页教材原图逐条视觉核对录入并校验格式、去重与人名排除规则。",
+    "totalWords": 454,
+    "unitCount": 8
   },
-  "units": []
+  "units": [
+    {
+      "id": "g7b-u1",
+      "unit": 1,
+      "label": "第1单元",
+      "title": "Unit 1",
+      "words": [
+        {
+          "id": "g7b-u1-001",
+          "word": "fox",
+          "meaning": "n. 狐狸",
+          "sourcePage": 2
+        },
+        {
+          "id": "g7b-u1-002",
+          "word": "giraffe",
+          "meaning": "n. 长颈鹿",
+          "sourcePage": 2
+        },
+        {
+          "id": "g7b-u1-003",
+          "word": "eagle",
+          "meaning": "n. 雕；鹰",
+          "sourcePage": 2
+        },
+        {
+          "id": "g7b-u1-004",
+          "word": "wolf",
+          "meaning": "n. 狼",
+          "sourcePage": 2,
+          "textbookEntry": "wolf (pl. wolves)"
+        },
+        {
+          "id": "g7b-u1-005",
+          "word": "penguin",
+          "meaning": "n. 企鹅",
+          "sourcePage": 2
+        },
+        {
+          "id": "g7b-u1-006",
+          "word": "care",
+          "meaning": "n. 照顾；护理 v. 关心；在乎",
+          "sourcePage": 2
+        },
+        {
+          "id": "g7b-u1-007",
+          "word": "take care of",
+          "meaning": "照顾；处理",
+          "sourcePage": 2
+        },
+        {
+          "id": "g7b-u1-008",
+          "word": "sandwich",
+          "meaning": "n. 三明治",
+          "sourcePage": 3
+        },
+        {
+          "id": "g7b-u1-009",
+          "word": "snake",
+          "meaning": "n. 蛇",
+          "sourcePage": 5
+        },
+        {
+          "id": "g7b-u1-010",
+          "word": "scary",
+          "meaning": "adj. 吓人的；恐怖的",
+          "sourcePage": 5
+        },
+        {
+          "id": "g7b-u1-011",
+          "word": "neck",
+          "meaning": "n. 脖子",
+          "sourcePage": 5
+        },
+        {
+          "id": "g7b-u1-012",
+          "word": "guess",
+          "meaning": "v. 猜测；估计",
+          "sourcePage": 5
+        },
+        {
+          "id": "g7b-u1-013",
+          "word": "shark",
+          "meaning": "n. 鲨鱼",
+          "sourcePage": 5
+        },
+        {
+          "id": "g7b-u1-014",
+          "word": "whale",
+          "meaning": "n. 鲸",
+          "sourcePage": 5
+        },
+        {
+          "id": "g7b-u1-015",
+          "word": "huge",
+          "meaning": "adj. 巨大的；极多的",
+          "sourcePage": 5
+        },
+        {
+          "id": "g7b-u1-016",
+          "word": "dangerous",
+          "meaning": "adj. 危险的；有危害的",
+          "sourcePage": 5
+        },
+        {
+          "id": "g7b-u1-017",
+          "word": "save",
+          "meaning": "v. 救；储蓄；保存",
+          "sourcePage": 6
+        },
+        {
+          "id": "g7b-u1-018",
+          "word": "luck",
+          "meaning": "n. 幸运；运气",
+          "sourcePage": 6
+        },
+        {
+          "id": "g7b-u1-019",
+          "word": "Thai",
+          "meaning": "adj. 泰国的；泰国人的 n. 泰国人；泰语",
+          "sourcePage": 6
+        },
+        {
+          "id": "g7b-u1-020",
+          "word": "trunk",
+          "meaning": "n. 象鼻",
+          "sourcePage": 6
+        },
+        {
+          "id": "g7b-u1-021",
+          "word": "pick",
+          "meaning": "v. 捡；摘",
+          "sourcePage": 6
+        },
+        {
+          "id": "g7b-u1-022",
+          "word": "pick up",
+          "meaning": "拿起；举起；接载",
+          "sourcePage": 6
+        },
+        {
+          "id": "g7b-u1-023",
+          "word": "carry",
+          "meaning": "v. 拿；提",
+          "sourcePage": 6
+        },
+        {
+          "id": "g7b-u1-024",
+          "word": "playful",
+          "meaning": "adj. 爱嬉戏的；爱玩的",
+          "sourcePage": 6
+        },
+        {
+          "id": "g7b-u1-025",
+          "word": "swimmer",
+          "meaning": "n. 游泳者",
+          "sourcePage": 6
+        },
+        {
+          "id": "g7b-u1-026",
+          "word": "one another",
+          "meaning": "互相",
+          "sourcePage": 6
+        },
+        {
+          "id": "g7b-u1-027",
+          "word": "look after",
+          "meaning": "照顾",
+          "sourcePage": 6
+        },
+        {
+          "id": "g7b-u1-028",
+          "word": "culture",
+          "meaning": "n. 文化；文明",
+          "sourcePage": 6
+        },
+        {
+          "id": "g7b-u1-029",
+          "word": "however",
+          "meaning": "adv. 然而；不过",
+          "sourcePage": 6
+        },
+        {
+          "id": "g7b-u1-030",
+          "word": "danger",
+          "meaning": "n. 危险",
+          "sourcePage": 6
+        },
+        {
+          "id": "g7b-u1-031",
+          "word": "in danger",
+          "meaning": "处于危险之中",
+          "sourcePage": 6
+        },
+        {
+          "id": "g7b-u1-032",
+          "word": "forest",
+          "meaning": "n. 森林",
+          "sourcePage": 6
+        },
+        {
+          "id": "g7b-u1-033",
+          "word": "cut down",
+          "meaning": "砍伐；减少",
+          "sourcePage": 6
+        },
+        {
+          "id": "g7b-u1-034",
+          "word": "too many",
+          "meaning": "太多",
+          "sourcePage": 6
+        },
+        {
+          "id": "g7b-u1-035",
+          "word": "kill",
+          "meaning": "v. 杀死；弄死",
+          "sourcePage": 6
+        },
+        {
+          "id": "g7b-u1-036",
+          "word": "ivory",
+          "meaning": "n. 象牙",
+          "sourcePage": 6
+        },
+        {
+          "id": "g7b-u1-037",
+          "word": "made of",
+          "meaning": "由……制成的",
+          "sourcePage": 6
+        },
+        {
+          "id": "g7b-u1-038",
+          "word": "friendly",
+          "meaning": "adj. 友好的",
+          "sourcePage": 7
+        },
+        {
+          "id": "g7b-u1-039",
+          "word": "quite",
+          "meaning": "adv. 相当；完全",
+          "sourcePage": 7
+        },
+        {
+          "id": "g7b-u1-040",
+          "word": "quite a",
+          "meaning": "相当；非常",
+          "sourcePage": 7
+        },
+        {
+          "id": "g7b-u1-041",
+          "word": "not ... at all",
+          "meaning": "一点也不；完全不",
+          "sourcePage": 7,
+          "acceptedAnswers": [
+            "not at all"
+          ]
+        },
+        {
+          "id": "g7b-u1-042",
+          "word": "fur",
+          "meaning": "n. （动物浓厚的）软毛",
+          "sourcePage": 7
+        },
+        {
+          "id": "g7b-u1-043",
+          "word": "blind",
+          "meaning": "adj. 瞎的；失明的",
+          "sourcePage": 7
+        },
+        {
+          "id": "g7b-u1-044",
+          "word": "hearing",
+          "meaning": "n. 听力；听觉",
+          "sourcePage": 7
+        },
+        {
+          "id": "g7b-u1-045",
+          "word": "Antarctica",
+          "meaning": "南极洲",
+          "sourcePage": 3
+        },
+        {
+          "id": "g7b-u1-046",
+          "word": "Africa",
+          "meaning": "非洲",
+          "sourcePage": 5
+        },
+        {
+          "id": "g7b-u1-047",
+          "word": "Thailand",
+          "meaning": "泰国",
+          "sourcePage": 6
+        }
+      ]
+    },
+    {
+      "id": "g7b-u2",
+      "unit": 2,
+      "label": "第2单元",
+      "title": "Unit 2",
+      "words": [
+        {
+          "id": "g7b-u2-001",
+          "word": "rule",
+          "meaning": "n. 规则；规章",
+          "sourcePage": 9
+        },
+        {
+          "id": "g7b-u2-002",
+          "word": "order",
+          "meaning": "n. 秩序；命令 v. 点菜；命令",
+          "sourcePage": 9
+        },
+        {
+          "id": "g7b-u2-003",
+          "word": "follow",
+          "meaning": "v. 遵循；跟随",
+          "sourcePage": 10
+        },
+        {
+          "id": "g7b-u2-004",
+          "word": "late for",
+          "meaning": "迟到",
+          "sourcePage": 10
+        },
+        {
+          "id": "g7b-u2-005",
+          "word": "arrive",
+          "meaning": "v. 到达",
+          "sourcePage": 10
+        },
+        {
+          "id": "g7b-u2-006",
+          "word": "on time",
+          "meaning": "准时",
+          "sourcePage": 10
+        },
+        {
+          "id": "g7b-u2-007",
+          "word": "hallway",
+          "meaning": "n. 走廊",
+          "sourcePage": 10
+        },
+        {
+          "id": "g7b-u2-008",
+          "word": "uniform",
+          "meaning": "n. 校服；制服",
+          "sourcePage": 10
+        },
+        {
+          "id": "g7b-u2-009",
+          "word": "litter",
+          "meaning": "v. 乱扔 n. 垃圾",
+          "sourcePage": 10
+        },
+        {
+          "id": "g7b-u2-010",
+          "word": "polite",
+          "meaning": "adj. 有礼貌的",
+          "sourcePage": 10
+        },
+        {
+          "id": "g7b-u2-011",
+          "word": "treat",
+          "meaning": "v. 对待；招待；治疗 n. 款待",
+          "sourcePage": 10
+        },
+        {
+          "id": "g7b-u2-012",
+          "word": "respect",
+          "meaning": "n. & v. 尊敬",
+          "sourcePage": 10
+        },
+        {
+          "id": "g7b-u2-013",
+          "word": "if",
+          "meaning": "conj. 如果",
+          "sourcePage": 10
+        },
+        {
+          "id": "g7b-u2-014",
+          "word": "jacket",
+          "meaning": "n. 夹克衫；短上衣",
+          "sourcePage": 10
+        },
+        {
+          "id": "g7b-u2-015",
+          "word": "have to",
+          "meaning": "不得不",
+          "sourcePage": 10
+        },
+        {
+          "id": "g7b-u2-016",
+          "word": "everything",
+          "meaning": "pron. 每件事；一切",
+          "sourcePage": 11
+        },
+        {
+          "id": "g7b-u2-017",
+          "word": "lend",
+          "meaning": "v. 借给；借出",
+          "sourcePage": 11
+        },
+        {
+          "id": "g7b-u2-018",
+          "word": "sweet",
+          "meaning": "n. 糖果 adj. 甜的",
+          "sourcePage": 11
+        },
+        {
+          "id": "g7b-u2-019",
+          "word": "snack",
+          "meaning": "n. 点心；小吃",
+          "sourcePage": 11
+        },
+        {
+          "id": "g7b-u2-020",
+          "word": "of course",
+          "meaning": "当然",
+          "sourcePage": 11
+        },
+        {
+          "id": "g7b-u2-021",
+          "word": "mobile",
+          "meaning": "adj. 可移动的",
+          "sourcePage": 11
+        },
+        {
+          "id": "g7b-u2-022",
+          "word": "mobile phone",
+          "meaning": "手机",
+          "sourcePage": 11
+        },
+        {
+          "id": "g7b-u2-023",
+          "word": "turn off",
+          "meaning": "关掉（水、电或煤气）",
+          "sourcePage": 11
+        },
+        {
+          "id": "g7b-u2-024",
+          "word": "queue",
+          "meaning": "n. 队",
+          "sourcePage": 13
+        },
+        {
+          "id": "g7b-u2-025",
+          "word": "jump the queue",
+          "meaning": "插队",
+          "sourcePage": 13
+        },
+        {
+          "id": "g7b-u2-026",
+          "word": "feed",
+          "meaning": "v. 喂养；饲养",
+          "sourcePage": 13
+        },
+        {
+          "id": "g7b-u2-027",
+          "word": "leave",
+          "meaning": "v. 离开；留下",
+          "sourcePage": 13
+        },
+        {
+          "id": "g7b-u2-028",
+          "word": "absent",
+          "meaning": "adj. 缺席的；不在的",
+          "sourcePage": 13
+        },
+        {
+          "id": "g7b-u2-029",
+          "word": "absent from",
+          "meaning": "缺席；不在",
+          "sourcePage": 13
+        },
+        {
+          "id": "g7b-u2-030",
+          "word": "shh",
+          "meaning": "interj. 嘘（用以让别人安静下来）",
+          "sourcePage": 13,
+          "textbookEntry": "shh (= sh)",
+          "acceptedAnswers": [
+            "sh"
+          ]
+        },
+        {
+          "id": "g7b-u2-031",
+          "word": "quietly",
+          "meaning": "adv. 轻声地；安静地",
+          "sourcePage": 13
+        },
+        {
+          "id": "g7b-u2-032",
+          "word": "put on",
+          "meaning": "戴上；穿上；增加",
+          "sourcePage": 13
+        },
+        {
+          "id": "g7b-u2-033",
+          "word": "belt",
+          "meaning": "n. 安全带；腰带；皮带",
+          "sourcePage": 13
+        },
+        {
+          "id": "g7b-u2-034",
+          "word": "noise",
+          "meaning": "n. 声音；噪声",
+          "sourcePage": 13
+        },
+        {
+          "id": "g7b-u2-035",
+          "word": "unhappy",
+          "meaning": "adj. 不快乐的",
+          "sourcePage": 14
+        },
+        {
+          "id": "g7b-u2-036",
+          "word": "Dr",
+          "meaning": "博士；医生",
+          "sourcePage": 14,
+          "textbookEntry": "Dr (= doctor)",
+          "acceptedAnswers": [
+            "Dr.",
+            "doctor"
+          ]
+        },
+        {
+          "id": "g7b-u2-037",
+          "word": "make the bed",
+          "meaning": "整理床铺；铺床",
+          "sourcePage": 14,
+          "textbookEntry": "make sb’s/the bed",
+          "acceptedAnswers": [
+            "make sb's/the bed",
+            "make sb's bed",
+            "make one's bed"
+          ]
+        },
+        {
+          "id": "g7b-u2-038",
+          "word": "either",
+          "meaning": "adv. 也（用于否定词组后）",
+          "sourcePage": 14
+        },
+        {
+          "id": "g7b-u2-039",
+          "word": "practise",
+          "meaning": "v. 训练；练习",
+          "sourcePage": 14,
+          "acceptedAnswers": [
+            "practice"
+          ]
+        },
+        {
+          "id": "g7b-u2-040",
+          "word": "hang",
+          "meaning": "v. 悬挂",
+          "sourcePage": 14
+        },
+        {
+          "id": "g7b-u2-041",
+          "word": "hang out",
+          "meaning": "闲逛；常去某处",
+          "sourcePage": 14
+        },
+        {
+          "id": "g7b-u2-042",
+          "word": "weekday",
+          "meaning": "n. 工作日（星期一至星期五的任何一天）",
+          "sourcePage": 14
+        },
+        {
+          "id": "g7b-u2-043",
+          "word": "awful",
+          "meaning": "adj. 糟糕的；讨厌的",
+          "sourcePage": 14
+        },
+        {
+          "id": "g7b-u2-044",
+          "word": "become",
+          "meaning": "v. 变成；成为",
+          "sourcePage": 14
+        },
+        {
+          "id": "g7b-u2-045",
+          "word": "better",
+          "meaning": "adj. 较好的 adv. 较好地",
+          "sourcePage": 14
+        },
+        {
+          "id": "g7b-u2-046",
+          "word": "person",
+          "meaning": "n. 人",
+          "sourcePage": 14
+        },
+        {
+          "id": "g7b-u2-047",
+          "word": "focus",
+          "meaning": "v. 集中（注意力、精力等）；聚焦",
+          "sourcePage": 14
+        },
+        {
+          "id": "g7b-u2-048",
+          "word": "focus on",
+          "meaning": "集中（注意力、精力等）于",
+          "sourcePage": 14
+        },
+        {
+          "id": "g7b-u2-049",
+          "word": "build",
+          "meaning": "v. 创建；建造",
+          "sourcePage": 14
+        },
+        {
+          "id": "g7b-u2-050",
+          "word": "spirit",
+          "meaning": "n. 精神；情绪",
+          "sourcePage": 14
+        },
+        {
+          "id": "g7b-u2-051",
+          "word": "think about",
+          "meaning": "思考；考虑",
+          "sourcePage": 14
+        },
+        {
+          "id": "g7b-u2-052",
+          "word": "relax",
+          "meaning": "v. 放松；休息",
+          "sourcePage": 14
+        },
+        {
+          "id": "g7b-u2-053",
+          "word": "advice",
+          "meaning": "n. 建议；意见",
+          "sourcePage": 15
+        },
+        {
+          "id": "g7b-u2-054",
+          "word": "understand",
+          "meaning": "v. 理解；领会",
+          "sourcePage": 15
+        },
+        {
+          "id": "g7b-u2-055",
+          "word": "untidy",
+          "meaning": "adj. 不整洁的",
+          "sourcePage": 15
+        }
+      ]
+    },
+    {
+      "id": "g7b-u3",
+      "unit": 3,
+      "label": "第3单元",
+      "title": "Unit 3",
+      "words": [
+        {
+          "id": "g7b-u3-001",
+          "word": "fit",
+          "meaning": "adj. 健康的；健壮的 v. 适合",
+          "sourcePage": 17
+        },
+        {
+          "id": "g7b-u3-002",
+          "word": "baseball",
+          "meaning": "n. 棒球（运动）",
+          "sourcePage": 18
+        },
+        {
+          "id": "g7b-u3-003",
+          "word": "glove",
+          "meaning": "n. （手指分开的）手套",
+          "sourcePage": 18
+        },
+        {
+          "id": "g7b-u3-004",
+          "word": "mat",
+          "meaning": "n. 垫子",
+          "sourcePage": 18
+        },
+        {
+          "id": "g7b-u3-005",
+          "word": "rope",
+          "meaning": "n. 绳子；粗绳",
+          "sourcePage": 18
+        },
+        {
+          "id": "g7b-u3-006",
+          "word": "jump rope",
+          "meaning": "跳绳用的绳子；跳绳（运动）",
+          "sourcePage": 18
+        },
+        {
+          "id": "g7b-u3-007",
+          "word": "racket",
+          "meaning": "n. （网球、羽毛球等的）球拍",
+          "sourcePage": 18
+        },
+        {
+          "id": "g7b-u3-008",
+          "word": "hardly",
+          "meaning": "adv. 几乎不；几乎没有",
+          "sourcePage": 18
+        },
+        {
+          "id": "g7b-u3-009",
+          "word": "ever",
+          "meaning": "adv. 在任何时候；从来；曾经",
+          "sourcePage": 18
+        },
+        {
+          "id": "g7b-u3-010",
+          "word": "hardly ever",
+          "meaning": "几乎从不",
+          "sourcePage": 18
+        },
+        {
+          "id": "g7b-u3-011",
+          "word": "once",
+          "meaning": "adv. 一次；曾经 conj. 一旦",
+          "sourcePage": 18
+        },
+        {
+          "id": "g7b-u3-012",
+          "word": "twice",
+          "meaning": "adv. 两次；两倍",
+          "sourcePage": 18
+        },
+        {
+          "id": "g7b-u3-013",
+          "word": "mine",
+          "meaning": "pron. 我的（所有物）",
+          "sourcePage": 19
+        },
+        {
+          "id": "g7b-u3-014",
+          "word": "hers",
+          "meaning": "pron. 她的（所有物）",
+          "sourcePage": 19
+        },
+        {
+          "id": "g7b-u3-015",
+          "word": "maybe",
+          "meaning": "adv. 也许；大概",
+          "sourcePage": 19
+        },
+        {
+          "id": "g7b-u3-016",
+          "word": "well-used",
+          "meaning": "adj. 使用得多的",
+          "sourcePage": 19,
+          "acceptedAnswers": [
+            "well used"
+          ]
+        },
+        {
+          "id": "g7b-u3-017",
+          "word": "practice",
+          "meaning": "n. 练习；实践",
+          "sourcePage": 19
+        },
+        {
+          "id": "g7b-u3-018",
+          "word": "perfect",
+          "meaning": "adj. 完美的；极好的",
+          "sourcePage": 19
+        },
+        {
+          "id": "g7b-u3-019",
+          "word": "seldom",
+          "meaning": "adv. 很少；不常",
+          "sourcePage": 19
+        },
+        {
+          "id": "g7b-u3-020",
+          "word": "badminton",
+          "meaning": "n. 羽毛球运动",
+          "sourcePage": 19
+        },
+        {
+          "id": "g7b-u3-021",
+          "word": "double",
+          "meaning": "n. 双打（doubles）；两倍 adj. 成双的；两倍的",
+          "sourcePage": 19,
+          "textbookEntry": "double (doubles)"
+        },
+        {
+          "id": "g7b-u3-022",
+          "word": "sometime",
+          "meaning": "adv. 在某个时候",
+          "sourcePage": 19
+        },
+        {
+          "id": "g7b-u3-023",
+          "word": "volleyball",
+          "meaning": "n. 排球（运动）",
+          "sourcePage": 20
+        },
+        {
+          "id": "g7b-u3-024",
+          "word": "theirs",
+          "meaning": "pron. 他们的，她们的，它们的（所有物）",
+          "sourcePage": 20
+        },
+        {
+          "id": "g7b-u3-025",
+          "word": "ours",
+          "meaning": "pron. 我们的（所有物）",
+          "sourcePage": 20
+        },
+        {
+          "id": "g7b-u3-026",
+          "word": "jog",
+          "meaning": "v. 慢跑",
+          "sourcePage": 20
+        },
+        {
+          "id": "g7b-u3-027",
+          "word": "few",
+          "meaning": "adj. （表示否定的）很少的；几乎没有的",
+          "sourcePage": 20
+        },
+        {
+          "id": "g7b-u3-028",
+          "word": "a few",
+          "meaning": "少数；几个",
+          "sourcePage": 20
+        },
+        {
+          "id": "g7b-u3-029",
+          "word": "excuse",
+          "meaning": "v. 原谅；宽恕",
+          "sourcePage": 20
+        },
+        {
+          "id": "g7b-u3-030",
+          "word": "excuse me",
+          "meaning": "劳驾；请原谅",
+          "sourcePage": 20
+        },
+        {
+          "id": "g7b-u3-031",
+          "word": "over there",
+          "meaning": "在那边",
+          "sourcePage": 21
+        },
+        {
+          "id": "g7b-u3-032",
+          "word": "just",
+          "meaning": "adv. 只是；正好",
+          "sourcePage": 21
+        },
+        {
+          "id": "g7b-u3-033",
+          "word": "T-shirt",
+          "meaning": "n. T恤衫",
+          "sourcePage": 21,
+          "acceptedAnswers": [
+            "t-shirt",
+            "T shirt"
+          ]
+        },
+        {
+          "id": "g7b-u3-034",
+          "word": "belong",
+          "meaning": "v. 应在（某处）",
+          "sourcePage": 21
+        },
+        {
+          "id": "g7b-u3-035",
+          "word": "belong to",
+          "meaning": "属于（某人）",
+          "sourcePage": 21
+        },
+        {
+          "id": "g7b-u3-036",
+          "word": "working",
+          "meaning": "adj. 工作的",
+          "sourcePage": 21
+        },
+        {
+          "id": "g7b-u3-037",
+          "word": "working day",
+          "meaning": "工作日",
+          "sourcePage": 21
+        },
+        {
+          "id": "g7b-u3-038",
+          "word": "full of",
+          "meaning": "有许多；充满",
+          "sourcePage": 21
+        },
+        {
+          "id": "g7b-u3-039",
+          "word": "energy",
+          "meaning": "n. 精力；能量",
+          "sourcePage": 21
+        },
+        {
+          "id": "g7b-u3-040",
+          "word": "group",
+          "meaning": "n. 组；群",
+          "sourcePage": 21
+        },
+        {
+          "id": "g7b-u3-041",
+          "word": "skateboard",
+          "meaning": "n. 滑板",
+          "sourcePage": 22
+        },
+        {
+          "id": "g7b-u3-042",
+          "word": "encourage",
+          "meaning": "v. 鼓励；激励",
+          "sourcePage": 22
+        },
+        {
+          "id": "g7b-u3-043",
+          "word": "trick",
+          "meaning": "n. 技巧；戏法",
+          "sourcePage": 22
+        },
+        {
+          "id": "g7b-u3-044",
+          "word": "succeed",
+          "meaning": "v. 成功；达到目标",
+          "sourcePage": 22
+        },
+        {
+          "id": "g7b-u3-045",
+          "word": "skateboarding",
+          "meaning": "n. 滑板运动",
+          "sourcePage": 22
+        },
+        {
+          "id": "g7b-u3-046",
+          "word": "goal",
+          "meaning": "n. 目标；目的",
+          "sourcePage": 22
+        },
+        {
+          "id": "g7b-u3-047",
+          "word": "sit-up",
+          "meaning": "n. 仰卧起坐",
+          "sourcePage": 22,
+          "acceptedAnswers": [
+            "sit up"
+          ]
+        },
+        {
+          "id": "g7b-u3-048",
+          "word": "work out",
+          "meaning": "锻炼",
+          "sourcePage": 22
+        },
+        {
+          "id": "g7b-u3-049",
+          "word": "app",
+          "meaning": "n. 应用程序",
+          "sourcePage": 22,
+          "textbookEntry": "app (= application)",
+          "acceptedAnswers": [
+            "application"
+          ]
+        },
+        {
+          "id": "g7b-u3-050",
+          "word": "progress",
+          "meaning": "n. 进步；进展",
+          "sourcePage": 22
+        },
+        {
+          "id": "g7b-u3-051",
+          "word": "match",
+          "meaning": "n. 比赛；竞赛",
+          "sourcePage": 22
+        },
+        {
+          "id": "g7b-u3-052",
+          "word": "team",
+          "meaning": "n. 队；组",
+          "sourcePage": 22
+        },
+        {
+          "id": "g7b-u3-053",
+          "word": "lose",
+          "meaning": "v. 输掉；丢失",
+          "sourcePage": 22
+        },
+        {
+          "id": "g7b-u3-054",
+          "word": "teenager",
+          "meaning": "n. 青少年",
+          "sourcePage": 23
+        }
+      ]
+    },
+    {
+      "id": "g7b-u4",
+      "unit": 4,
+      "label": "第4单元",
+      "title": "Unit 4",
+      "words": [
+        {
+          "id": "g7b-u4-001",
+          "word": "watermelon",
+          "meaning": "n. 西瓜",
+          "sourcePage": 26
+        },
+        {
+          "id": "g7b-u4-002",
+          "word": "cabbage",
+          "meaning": "n. 卷心菜",
+          "sourcePage": 26
+        },
+        {
+          "id": "g7b-u4-003",
+          "word": "mutton",
+          "meaning": "n. 羊肉",
+          "sourcePage": 26
+        },
+        {
+          "id": "g7b-u4-004",
+          "word": "cookie",
+          "meaning": "n. 曲奇饼",
+          "sourcePage": 26
+        },
+        {
+          "id": "g7b-u4-005",
+          "word": "onion",
+          "meaning": "n. 洋葱；葱头",
+          "sourcePage": 26
+        },
+        {
+          "id": "g7b-u4-006",
+          "word": "dumpling",
+          "meaning": "n. 饺子",
+          "sourcePage": 26
+        },
+        {
+          "id": "g7b-u4-007",
+          "word": "coffee",
+          "meaning": "n. 咖啡",
+          "sourcePage": 26
+        },
+        {
+          "id": "g7b-u4-008",
+          "word": "bean",
+          "meaning": "n. 豆",
+          "sourcePage": 26
+        },
+        {
+          "id": "g7b-u4-009",
+          "word": "chip",
+          "meaning": "n. 炸薯条",
+          "sourcePage": 26
+        },
+        {
+          "id": "g7b-u4-010",
+          "word": "fish and chips",
+          "meaning": "炸鱼薯条",
+          "sourcePage": 26
+        },
+        {
+          "id": "g7b-u4-011",
+          "word": "salad",
+          "meaning": "n. 沙拉；色拉",
+          "sourcePage": 26
+        },
+        {
+          "id": "g7b-u4-012",
+          "word": "porridge",
+          "meaning": "n. 粥；麦片粥",
+          "sourcePage": 26
+        },
+        {
+          "id": "g7b-u4-013",
+          "word": "waiter",
+          "meaning": "n. （男）服务员",
+          "sourcePage": 27
+        },
+        {
+          "id": "g7b-u4-014",
+          "word": "What about ...?",
+          "meaning": "……怎么样？",
+          "sourcePage": 27,
+          "acceptedAnswers": [
+            "What about",
+            "what about"
+          ]
+        },
+        {
+          "id": "g7b-u4-015",
+          "word": "taste",
+          "meaning": "v. 有……味道；尝 n. 味道",
+          "sourcePage": 27
+        },
+        {
+          "id": "g7b-u4-016",
+          "word": "anything",
+          "meaning": "pron. 某事物；任何事物",
+          "sourcePage": 27
+        },
+        {
+          "id": "g7b-u4-017",
+          "word": "dish",
+          "meaning": "n. 一道菜；盘子",
+          "sourcePage": 27
+        },
+        {
+          "id": "g7b-u4-018",
+          "word": "choice",
+          "meaning": "n. 选择",
+          "sourcePage": 28
+        },
+        {
+          "id": "g7b-u4-019",
+          "word": "meal",
+          "meaning": "n. 一餐所吃的食物；一餐",
+          "sourcePage": 28
+        },
+        {
+          "id": "g7b-u4-020",
+          "word": "pork",
+          "meaning": "n. 猪肉",
+          "sourcePage": 28
+        },
+        {
+          "id": "g7b-u4-021",
+          "word": "strawberry",
+          "meaning": "n. 草莓",
+          "sourcePage": 28
+        },
+        {
+          "id": "g7b-u4-022",
+          "word": "menu",
+          "meaning": "n. 菜单",
+          "sourcePage": 28
+        },
+        {
+          "id": "g7b-u4-023",
+          "word": "customer",
+          "meaning": "n. 顾客",
+          "sourcePage": 29
+        },
+        {
+          "id": "g7b-u4-024",
+          "word": "serve",
+          "meaning": "v. 提供；服务",
+          "sourcePage": 29
+        },
+        {
+          "id": "g7b-u4-025",
+          "word": "waitress",
+          "meaning": "n. 女服务员",
+          "sourcePage": 29
+        },
+        {
+          "id": "g7b-u4-026",
+          "word": "sir",
+          "meaning": "n. 先生",
+          "sourcePage": 29
+        },
+        {
+          "id": "g7b-u4-027",
+          "word": "bill",
+          "meaning": "n. 账单；钞票",
+          "sourcePage": 29
+        },
+        {
+          "id": "g7b-u4-028",
+          "word": "go with",
+          "meaning": "搭配；相配",
+          "sourcePage": 29
+        },
+        {
+          "id": "g7b-u4-029",
+          "word": "instead",
+          "meaning": "adv. 反而；代替",
+          "sourcePage": 29
+        },
+        {
+          "id": "g7b-u4-030",
+          "word": "pear",
+          "meaning": "n. 梨",
+          "sourcePage": 29
+        },
+        {
+          "id": "g7b-u4-031",
+          "word": "too much",
+          "meaning": "太多",
+          "sourcePage": 29
+        },
+        {
+          "id": "g7b-u4-032",
+          "word": "sugar",
+          "meaning": "n. 糖",
+          "sourcePage": 29
+        },
+        {
+          "id": "g7b-u4-033",
+          "word": "newsletter",
+          "meaning": "n. 内部通讯；简讯",
+          "sourcePage": 30
+        },
+        {
+          "id": "g7b-u4-034",
+          "word": "improve",
+          "meaning": "v. 改进；改善",
+          "sourcePage": 30
+        },
+        {
+          "id": "g7b-u4-035",
+          "word": "habit",
+          "meaning": "n. 习惯",
+          "sourcePage": 30
+        },
+        {
+          "id": "g7b-u4-036",
+          "word": "fast food",
+          "meaning": "快餐",
+          "sourcePage": 30
+        },
+        {
+          "id": "g7b-u4-037",
+          "word": "salt",
+          "meaning": "n. 盐",
+          "sourcePage": 30
+        },
+        {
+          "id": "g7b-u4-038",
+          "word": "fat",
+          "meaning": "n. 脂肪 adj. 肥胖的",
+          "sourcePage": 30
+        },
+        {
+          "id": "g7b-u4-039",
+          "word": "weight",
+          "meaning": "n. 体重；重量",
+          "sourcePage": 30
+        },
+        {
+          "id": "g7b-u4-040",
+          "word": "hamburger",
+          "meaning": "n. 汉堡包",
+          "sourcePage": 30
+        },
+        {
+          "id": "g7b-u4-041",
+          "word": "cause",
+          "meaning": "v. 造成；导致",
+          "sourcePage": 30
+        },
+        {
+          "id": "g7b-u4-042",
+          "word": "heart",
+          "meaning": "n. 心脏；中心",
+          "sourcePage": 30
+        },
+        {
+          "id": "g7b-u4-043",
+          "word": "balanced",
+          "meaning": "adj. 均衡的；平衡的",
+          "sourcePage": 30
+        },
+        {
+          "id": "g7b-u4-044",
+          "word": "too ... to",
+          "meaning": "太……以至于不能",
+          "sourcePage": 30,
+          "acceptedAnswers": [
+            "too to"
+          ]
+        },
+        {
+          "id": "g7b-u4-045",
+          "word": "sleepy",
+          "meaning": "adj. 困倦的；想睡的",
+          "sourcePage": 30
+        },
+        {
+          "id": "g7b-u4-046",
+          "word": "after all",
+          "meaning": "毕竟；终归",
+          "sourcePage": 30
+        },
+        {
+          "id": "g7b-u4-047",
+          "word": "away",
+          "meaning": "adv. 离开；在别处",
+          "sourcePage": 30
+        },
+        {
+          "id": "g7b-u4-048",
+          "word": "poor",
+          "meaning": "adj. 不好的；贫穷的；可怜的",
+          "sourcePage": 31
+        },
+        {
+          "id": "g7b-u4-049",
+          "word": "result",
+          "meaning": "n. 后果；结果",
+          "sourcePage": 31
+        },
+        {
+          "id": "g7b-u4-050",
+          "word": "article",
+          "meaning": "n. 文章；冠词",
+          "sourcePage": 31
+        },
+        {
+          "id": "g7b-u4-051",
+          "word": "common",
+          "meaning": "adj. 共同的；普遍的",
+          "sourcePage": 31
+        },
+        {
+          "id": "g7b-u4-052",
+          "word": "among",
+          "meaning": "prep. 在……中；……之一",
+          "sourcePage": 31
+        },
+        {
+          "id": "g7b-u4-053",
+          "word": "soft",
+          "meaning": "adj. 柔和的；柔软的",
+          "sourcePage": 31
+        },
+        {
+          "id": "g7b-u4-054",
+          "word": "soft drink",
+          "meaning": "软饮料（不含酒精）",
+          "sourcePage": 31
+        },
+        {
+          "id": "g7b-u4-055",
+          "word": "enough",
+          "meaning": "adj. 足够的；充足的 adv. 足够地；充分地 pron. 足够；充分",
+          "sourcePage": 31
+        },
+        {
+          "id": "g7b-u4-056",
+          "word": "thirsty",
+          "meaning": "adj. 渴的",
+          "sourcePage": 31
+        },
+        {
+          "id": "g7b-u4-057",
+          "word": "Gongbao chicken",
+          "meaning": "宫保鸡丁",
+          "sourcePage": 27
+        },
+        {
+          "id": "g7b-u4-058",
+          "word": "America",
+          "meaning": "美国；美洲",
+          "sourcePage": 27
+        },
+        {
+          "id": "g7b-u4-059",
+          "word": "Dongpo pork",
+          "meaning": "东坡肉",
+          "sourcePage": 28
+        },
+        {
+          "id": "g7b-u4-060",
+          "word": "Joy Clinic",
+          "meaning": "快乐诊所",
+          "sourcePage": 30
+        }
+      ]
+    },
+    {
+      "id": "g7b-u5",
+      "unit": 5,
+      "label": "第5单元",
+      "title": "Unit 5",
+      "words": [
+        {
+          "id": "g7b-u5-001",
+          "word": "right now",
+          "meaning": "现在；立刻",
+          "sourcePage": 34
+        },
+        {
+          "id": "g7b-u5-002",
+          "word": "ride",
+          "meaning": "v. 骑 n. 旅程",
+          "sourcePage": 34
+        },
+        {
+          "id": "g7b-u5-003",
+          "word": "moment",
+          "meaning": "n. 某个时刻；片刻；瞬间",
+          "sourcePage": 34
+        },
+        {
+          "id": "g7b-u5-004",
+          "word": "at the moment",
+          "meaning": "现在；此刻",
+          "sourcePage": 34
+        },
+        {
+          "id": "g7b-u5-005",
+          "word": "work on",
+          "meaning": "做；从事",
+          "sourcePage": 34
+        },
+        {
+          "id": "g7b-u5-006",
+          "word": "dragon",
+          "meaning": "n. 龙",
+          "sourcePage": 35
+        },
+        {
+          "id": "g7b-u5-007",
+          "word": "festival",
+          "meaning": "n. 节日",
+          "sourcePage": 35
+        },
+        {
+          "id": "g7b-u5-008",
+          "word": "hold",
+          "meaning": "v. 拿着；抓住",
+          "sourcePage": 35
+        },
+        {
+          "id": "g7b-u5-009",
+          "word": "hold on",
+          "meaning": "别挂断电话；等一等",
+          "sourcePage": 35
+        },
+        {
+          "id": "g7b-u5-010",
+          "word": "voice",
+          "meaning": "n. 嗓音；声音",
+          "sourcePage": 35
+        },
+        {
+          "id": "g7b-u5-011",
+          "word": "race",
+          "meaning": "n. 比赛；竞赛",
+          "sourcePage": 35
+        },
+        {
+          "id": "g7b-u5-012",
+          "word": "darling",
+          "meaning": "n. 亲爱的；宝贝",
+          "sourcePage": 35
+        },
+        {
+          "id": "g7b-u5-013",
+          "word": "somebody",
+          "meaning": "pron. 某人；有人",
+          "sourcePage": 36
+        },
+        {
+          "id": "g7b-u5-014",
+          "word": "could",
+          "meaning": "modal v. 能；可以",
+          "sourcePage": 36
+        },
+        {
+          "id": "g7b-u5-015",
+          "word": "message",
+          "meaning": "n. 消息；信息",
+          "sourcePage": 36
+        },
+        {
+          "id": "g7b-u5-016",
+          "word": "take a message",
+          "meaning": "捎个口信",
+          "sourcePage": 36
+        },
+        {
+          "id": "g7b-u5-017",
+          "word": "leave a message",
+          "meaning": "留个口信",
+          "sourcePage": 36
+        },
+        {
+          "id": "g7b-u5-018",
+          "word": "call back",
+          "meaning": "回电话",
+          "sourcePage": 36
+        },
+        {
+          "id": "g7b-u5-019",
+          "word": "kick",
+          "meaning": "v. 踢；踹",
+          "sourcePage": 37
+        },
+        {
+          "id": "g7b-u5-020",
+          "word": "wow",
+          "meaning": "interj. 哇；呀",
+          "sourcePage": 37
+        },
+        {
+          "id": "g7b-u5-021",
+          "word": "online",
+          "meaning": "adj. 在线的",
+          "sourcePage": 37
+        },
+        {
+          "id": "g7b-u5-022",
+          "word": "shuttlecock",
+          "meaning": "n. 羽毛球",
+          "sourcePage": 37
+        },
+        {
+          "id": "g7b-u5-023",
+          "word": "sight",
+          "meaning": "n. 名胜；风景；视力",
+          "sourcePage": 37
+        },
+        {
+          "id": "g7b-u5-024",
+          "word": "exam",
+          "meaning": "n. 考试",
+          "sourcePage": 37,
+          "textbookEntry": "exam (= examination)",
+          "acceptedAnswers": [
+            "examination"
+          ]
+        },
+        {
+          "id": "g7b-u5-025",
+          "word": "hope",
+          "meaning": "v. & n. 希望",
+          "sourcePage": 37
+        },
+        {
+          "id": "g7b-u5-026",
+          "word": "forward",
+          "meaning": "adv. 向前",
+          "sourcePage": 37
+        },
+        {
+          "id": "g7b-u5-027",
+          "word": "look forward to",
+          "meaning": "盼望",
+          "sourcePage": 37
+        },
+        {
+          "id": "g7b-u5-028",
+          "word": "skate",
+          "meaning": "v. 滑冰",
+          "sourcePage": 37
+        },
+        {
+          "id": "g7b-u5-029",
+          "word": "happen",
+          "meaning": "v. 发生",
+          "sourcePage": 38
+        },
+        {
+          "id": "g7b-u5-030",
+          "word": "zone",
+          "meaning": "n. 地区；地带；区域",
+          "sourcePage": 38
+        },
+        {
+          "id": "g7b-u5-031",
+          "word": "time zone",
+          "meaning": "时区",
+          "sourcePage": 38
+        },
+        {
+          "id": "g7b-u5-032",
+          "word": "around the world",
+          "meaning": "世界各地",
+          "sourcePage": 38
+        },
+        {
+          "id": "g7b-u5-033",
+          "word": "rush",
+          "meaning": "v. & n. 冲；奔",
+          "sourcePage": 38
+        },
+        {
+          "id": "g7b-u5-034",
+          "word": "in a hurry",
+          "meaning": "匆忙",
+          "sourcePage": 38
+        },
+        {
+          "id": "g7b-u5-035",
+          "word": "shine",
+          "meaning": "v. 发光；照耀 n. 光亮",
+          "sourcePage": 38
+        },
+        {
+          "id": "g7b-u5-036",
+          "word": "brightly",
+          "meaning": "adv. 明亮地",
+          "sourcePage": 38
+        },
+        {
+          "id": "g7b-u5-037",
+          "word": "colourful",
+          "meaning": "adj. 色彩鲜艳的",
+          "sourcePage": 38,
+          "acceptedAnswers": [
+            "colorful"
+          ]
+        },
+        {
+          "id": "g7b-u5-038",
+          "word": "slowly",
+          "meaning": "adv. 缓慢地",
+          "sourcePage": 38
+        },
+        {
+          "id": "g7b-u5-039",
+          "word": "such",
+          "meaning": "adj. 这样的；那样的 pron. 这样（那样）的人或事物",
+          "sourcePage": 38
+        },
+        {
+          "id": "g7b-u5-040",
+          "word": "such as",
+          "meaning": "例如",
+          "sourcePage": 38
+        },
+        {
+          "id": "g7b-u5-041",
+          "word": "painting",
+          "meaning": "n. 绘画作品；绘画；油画",
+          "sourcePage": 38
+        },
+        {
+          "id": "g7b-u5-042",
+          "word": "market",
+          "meaning": "n. 市场",
+          "sourcePage": 38
+        },
+        {
+          "id": "g7b-u5-043",
+          "word": "side",
+          "meaning": "n. 边；侧",
+          "sourcePage": 38
+        },
+        {
+          "id": "g7b-u5-044",
+          "word": "side by side",
+          "meaning": "并排；并肩地",
+          "sourcePage": 38
+        },
+        {
+          "id": "g7b-u5-045",
+          "word": "rush hour",
+          "meaning": "（上下班时的）交通高峰期",
+          "sourcePage": 38
+        },
+        {
+          "id": "g7b-u5-046",
+          "word": "subway",
+          "meaning": "n. 地铁",
+          "sourcePage": 38
+        },
+        {
+          "id": "g7b-u5-047",
+          "word": "bright",
+          "meaning": "adj. 鲜艳的；明亮的；聪明的",
+          "sourcePage": 38
+        },
+        {
+          "id": "g7b-u5-048",
+          "word": "drop",
+          "meaning": "v. 运送；落下 n. 滴；下降",
+          "sourcePage": 38
+        },
+        {
+          "id": "g7b-u5-049",
+          "word": "drop off",
+          "meaning": "（开车）把某人送到某处",
+          "sourcePage": 38
+        },
+        {
+          "id": "g7b-u5-050",
+          "word": "passenger",
+          "meaning": "n. 乘客",
+          "sourcePage": 38
+        },
+        {
+          "id": "g7b-u5-051",
+          "word": "central",
+          "meaning": "adj. 中心的；中央的",
+          "sourcePage": 38
+        },
+        {
+          "id": "g7b-u5-052",
+          "word": "explain",
+          "meaning": "v. 解释；说明",
+          "sourcePage": 39
+        },
+        {
+          "id": "g7b-u5-053",
+          "word": "take part in",
+          "meaning": "参加",
+          "sourcePage": 39
+        },
+        {
+          "id": "g7b-u5-054",
+          "word": "tour",
+          "meaning": "n. & v. 旅行；旅游",
+          "sourcePage": 39
+        },
+        {
+          "id": "g7b-u5-055",
+          "word": "sunshine",
+          "meaning": "n. 阳光",
+          "sourcePage": 39
+        },
+        {
+          "id": "g7b-u5-056",
+          "word": "drive",
+          "meaning": "v. 开车；驾驶",
+          "sourcePage": 39
+        },
+        {
+          "id": "g7b-u5-057",
+          "word": "Dragon Boat Festival",
+          "meaning": "端午节",
+          "sourcePage": 35
+        },
+        {
+          "id": "g7b-u5-058",
+          "word": "Nairobi",
+          "meaning": "内罗毕（肯尼亚首都）",
+          "sourcePage": 38
+        },
+        {
+          "id": "g7b-u5-059",
+          "word": "New York",
+          "meaning": "纽约",
+          "sourcePage": 38
+        },
+        {
+          "id": "g7b-u5-060",
+          "word": "Kenya",
+          "meaning": "肯尼亚",
+          "sourcePage": 38
+        },
+        {
+          "id": "g7b-u5-061",
+          "word": "USA",
+          "meaning": "美国",
+          "sourcePage": 38
+        },
+        {
+          "id": "g7b-u5-062",
+          "word": "Central Park",
+          "meaning": "中央公园",
+          "sourcePage": 38
+        }
+      ]
+    },
+    {
+      "id": "g7b-u6",
+      "unit": 6,
+      "label": "第6单元",
+      "title": "Unit 6",
+      "words": [
+        {
+          "id": "g7b-u6-001",
+          "word": "rain or shine",
+          "meaning": "不论是雨或是晴；不管发生什么事",
+          "sourcePage": 41
+        },
+        {
+          "id": "g7b-u6-002",
+          "word": "affect",
+          "meaning": "v. 影响",
+          "sourcePage": 41
+        },
+        {
+          "id": "g7b-u6-003",
+          "word": "dry",
+          "meaning": "adj. 干的；干旱的",
+          "sourcePage": 42
+        },
+        {
+          "id": "g7b-u6-004",
+          "word": "lightning",
+          "meaning": "n. 闪电",
+          "sourcePage": 42
+        },
+        {
+          "id": "g7b-u6-005",
+          "word": "stormy",
+          "meaning": "adj. 有暴风雨（或暴风雪）的",
+          "sourcePage": 42
+        },
+        {
+          "id": "g7b-u6-006",
+          "word": "north",
+          "meaning": "n. 北部；北；北方",
+          "sourcePage": 42
+        },
+        {
+          "id": "g7b-u6-007",
+          "word": "west",
+          "meaning": "n. 西部；西；西方",
+          "sourcePage": 42
+        },
+        {
+          "id": "g7b-u6-008",
+          "word": "south",
+          "meaning": "n. 南部；南；南方",
+          "sourcePage": 42
+        },
+        {
+          "id": "g7b-u6-009",
+          "word": "east",
+          "meaning": "n. 东部；东；东方",
+          "sourcePage": 42
+        },
+        {
+          "id": "g7b-u6-010",
+          "word": "stay in",
+          "meaning": "待在家里；没有外出",
+          "sourcePage": 42
+        },
+        {
+          "id": "g7b-u6-011",
+          "word": "lucky",
+          "meaning": "adj. 运气好的；带来好运的",
+          "sourcePage": 43
+        },
+        {
+          "id": "g7b-u6-012",
+          "word": "lucky you",
+          "meaning": "你真幸运",
+          "sourcePage": 43
+        },
+        {
+          "id": "g7b-u6-013",
+          "word": "sunbathe",
+          "meaning": "v. 沐日光浴；晒太阳",
+          "sourcePage": 43
+        },
+        {
+          "id": "g7b-u6-014",
+          "word": "some day",
+          "meaning": "将来；有朝一日",
+          "sourcePage": 43,
+          "acceptedAnswers": [
+            "someday"
+          ]
+        },
+        {
+          "id": "g7b-u6-015",
+          "word": "temperature",
+          "meaning": "n. 温度",
+          "sourcePage": 44
+        },
+        {
+          "id": "g7b-u6-016",
+          "word": "snowman",
+          "meaning": "n. 雪人",
+          "sourcePage": 44,
+          "textbookEntry": "snowman (pl. snowmen)"
+        },
+        {
+          "id": "g7b-u6-017",
+          "word": "heavily",
+          "meaning": "adv. 大量地；沉重地",
+          "sourcePage": 44
+        },
+        {
+          "id": "g7b-u6-018",
+          "word": "snowy",
+          "meaning": "adj. 下雪的；雪白的",
+          "sourcePage": 45
+        },
+        {
+          "id": "g7b-u6-019",
+          "word": "beach volleyball",
+          "meaning": "沙滩排球",
+          "sourcePage": 45
+        },
+        {
+          "id": "g7b-u6-020",
+          "word": "high",
+          "meaning": "adv. & adj. 高",
+          "sourcePage": 45
+        },
+        {
+          "id": "g7b-u6-021",
+          "word": "freezing",
+          "meaning": "adj. 极冷的；冰冻的",
+          "sourcePage": 45
+        },
+        {
+          "id": "g7b-u6-022",
+          "word": "tourist",
+          "meaning": "n. 旅行者；观光客",
+          "sourcePage": 45
+        },
+        {
+          "id": "g7b-u6-023",
+          "word": "mount",
+          "meaning": "n. （在现代英语里仅用于地名）山；山峰",
+          "sourcePage": 46
+        },
+        {
+          "id": "g7b-u6-024",
+          "word": "cloud",
+          "meaning": "n. 云；云彩",
+          "sourcePage": 46
+        },
+        {
+          "id": "g7b-u6-025",
+          "word": "feel like",
+          "meaning": "感觉像",
+          "sourcePage": 46
+        },
+        {
+          "id": "g7b-u6-026",
+          "word": "magical",
+          "meaning": "adj. 魔法的；神奇的",
+          "sourcePage": 46
+        },
+        {
+          "id": "g7b-u6-027",
+          "word": "rock",
+          "meaning": "n. 岩石",
+          "sourcePage": 46
+        },
+        {
+          "id": "g7b-u6-028",
+          "word": "rest",
+          "meaning": "n. 休息；剩余部分",
+          "sourcePage": 46
+        },
+        {
+          "id": "g7b-u6-029",
+          "word": "area",
+          "meaning": "n. 场地；地区",
+          "sourcePage": 46
+        },
+        {
+          "id": "g7b-u6-030",
+          "word": "rest area",
+          "meaning": "休息区",
+          "sourcePage": 46
+        },
+        {
+          "id": "g7b-u6-031",
+          "word": "make progress",
+          "meaning": "取得进展",
+          "sourcePage": 46
+        },
+        {
+          "id": "g7b-u6-032",
+          "word": "although",
+          "meaning": "conj. 虽然；尽管",
+          "sourcePage": 46
+        },
+        {
+          "id": "g7b-u6-033",
+          "word": "still",
+          "meaning": "adv. 还；仍然",
+          "sourcePage": 46
+        },
+        {
+          "id": "g7b-u6-034",
+          "word": "in high spirits",
+          "meaning": "情绪高涨；兴高采烈",
+          "sourcePage": 46
+        },
+        {
+          "id": "g7b-u6-035",
+          "word": "experience",
+          "meaning": "n. 经历；经验 v. 经历",
+          "sourcePage": 46
+        },
+        {
+          "id": "g7b-u6-036",
+          "word": "through",
+          "meaning": "prep. 穿过；凭借",
+          "sourcePage": 46
+        },
+        {
+          "id": "g7b-u6-037",
+          "word": "glad",
+          "meaning": "adj. 高兴的",
+          "sourcePage": 46
+        },
+        {
+          "id": "g7b-u6-038",
+          "word": "peak",
+          "meaning": "n. 山顶；顶点",
+          "sourcePage": 46
+        },
+        {
+          "id": "g7b-u6-039",
+          "word": "grey",
+          "meaning": "adj. 灰色的",
+          "sourcePage": 46,
+          "textbookEntry": "grey (AmE gray)",
+          "acceptedAnswers": [
+            "gray"
+          ]
+        },
+        {
+          "id": "g7b-u6-040",
+          "word": "because of",
+          "meaning": "因为",
+          "sourcePage": 46
+        },
+        {
+          "id": "g7b-u6-041",
+          "word": "fog",
+          "meaning": "n. 雾",
+          "sourcePage": 46
+        },
+        {
+          "id": "g7b-u6-042",
+          "word": "ground",
+          "meaning": "n. 地面",
+          "sourcePage": 46
+        },
+        {
+          "id": "g7b-u6-043",
+          "word": "wet",
+          "meaning": "adj. 湿的",
+          "sourcePage": 46
+        },
+        {
+          "id": "g7b-u6-044",
+          "word": "tiring",
+          "meaning": "adj. 令人疲倦的；累人的",
+          "sourcePage": 46
+        },
+        {
+          "id": "g7b-u6-045",
+          "word": "seem",
+          "meaning": "v. 似乎；好像",
+          "sourcePage": 46
+        },
+        {
+          "id": "g7b-u6-046",
+          "word": "sunlight",
+          "meaning": "n. 阳光；日光",
+          "sourcePage": 46
+        },
+        {
+          "id": "g7b-u6-047",
+          "word": "at the top",
+          "meaning": "在顶部；在顶端",
+          "sourcePage": 46
+        },
+        {
+          "id": "g7b-u6-048",
+          "word": "description",
+          "meaning": "n. 描述；说明",
+          "sourcePage": 47
+        },
+        {
+          "id": "g7b-u6-049",
+          "word": "mountain",
+          "meaning": "n. 山；高山",
+          "sourcePage": 47
+        },
+        {
+          "id": "g7b-u6-050",
+          "word": "at the start",
+          "meaning": "开始；起初",
+          "sourcePage": 47
+        },
+        {
+          "id": "g7b-u6-051",
+          "word": "end",
+          "meaning": "n. 末尾；结束",
+          "sourcePage": 47
+        },
+        {
+          "id": "g7b-u6-052",
+          "word": "at the end",
+          "meaning": "最后；在末尾",
+          "sourcePage": 47
+        },
+        {
+          "id": "g7b-u6-053",
+          "word": "storm",
+          "meaning": "n. 暴风雨；暴风雪",
+          "sourcePage": 47
+        },
+        {
+          "id": "g7b-u6-054",
+          "word": "pour",
+          "meaning": "v. 倾倒；倒出",
+          "sourcePage": 47
+        },
+        {
+          "id": "g7b-u6-055",
+          "word": "wind",
+          "meaning": "n. 风",
+          "sourcePage": 47
+        },
+        {
+          "id": "g7b-u6-056",
+          "word": "shout",
+          "meaning": "v. & n. 喊叫；呼唤",
+          "sourcePage": 47
+        },
+        {
+          "id": "g7b-u6-057",
+          "word": "run after",
+          "meaning": "追逐",
+          "sourcePage": 47
+        },
+        {
+          "id": "g7b-u6-058",
+          "word": "Stockholm",
+          "meaning": "斯德哥尔摩（瑞典首都）",
+          "sourcePage": 43
+        },
+        {
+          "id": "g7b-u6-059",
+          "word": "Mount Huangshan",
+          "meaning": "黄山",
+          "sourcePage": 46
+        },
+        {
+          "id": "g7b-u6-060",
+          "word": "Bright Peak",
+          "meaning": "光明顶",
+          "sourcePage": 46
+        }
+      ]
+    },
+    {
+      "id": "g7b-u7",
+      "unit": 7,
+      "label": "第7单元",
+      "title": "Unit 7",
+      "words": [
+        {
+          "id": "g7b-u7-001",
+          "word": "meet up",
+          "meaning": "碰头；相聚",
+          "sourcePage": 50
+        },
+        {
+          "id": "g7b-u7-002",
+          "word": "museum",
+          "meaning": "n. 博物馆",
+          "sourcePage": 50
+        },
+        {
+          "id": "g7b-u7-003",
+          "word": "exhibition",
+          "meaning": "n. 展览",
+          "sourcePage": 50
+        },
+        {
+          "id": "g7b-u7-004",
+          "word": "direction",
+          "meaning": "n. 方向",
+          "sourcePage": 50
+        },
+        {
+          "id": "g7b-u7-005",
+          "word": "trip",
+          "meaning": "n. 旅行",
+          "sourcePage": 51
+        },
+        {
+          "id": "g7b-u7-006",
+          "word": "wastewater",
+          "meaning": "n. 废水",
+          "sourcePage": 51
+        },
+        {
+          "id": "g7b-u7-007",
+          "word": "plant",
+          "meaning": "n. 工厂",
+          "sourcePage": 51
+        },
+        {
+          "id": "g7b-u7-008",
+          "word": "into",
+          "meaning": "prep. 到……里面；进入",
+          "sourcePage": 51
+        },
+        {
+          "id": "g7b-u7-009",
+          "word": "screen",
+          "meaning": "n. 滤网；隔板；屏障",
+          "sourcePage": 51
+        },
+        {
+          "id": "g7b-u7-010",
+          "word": "remove",
+          "meaning": "v. 移开；拿走",
+          "sourcePage": 51
+        },
+        {
+          "id": "g7b-u7-011",
+          "word": "piece",
+          "meaning": "n. 片；块",
+          "sourcePage": 51
+        },
+        {
+          "id": "g7b-u7-012",
+          "word": "waste",
+          "meaning": "n. 废弃物 v. 浪费",
+          "sourcePage": 51
+        },
+        {
+          "id": "g7b-u7-013",
+          "word": "machine",
+          "meaning": "n. 机器",
+          "sourcePage": 51
+        },
+        {
+          "id": "g7b-u7-014",
+          "word": "germ",
+          "meaning": "n. 微生物；细菌",
+          "sourcePage": 51
+        },
+        {
+          "id": "g7b-u7-015",
+          "word": "step",
+          "meaning": "n. 步骤；脚步",
+          "sourcePage": 51
+        },
+        {
+          "id": "g7b-u7-016",
+          "word": "used to",
+          "meaning": "过去常常（做）",
+          "sourcePage": 51
+        },
+        {
+          "id": "g7b-u7-017",
+          "word": "realize",
+          "meaning": "v. 认识到；实现",
+          "sourcePage": 51,
+          "textbookEntry": "realize (= realise)",
+          "acceptedAnswers": [
+            "realise"
+          ]
+        },
+        {
+          "id": "g7b-u7-018",
+          "word": "inside",
+          "meaning": "prep. 在……里面 adv. 在里面",
+          "sourcePage": 52
+        },
+        {
+          "id": "g7b-u7-019",
+          "word": "go on a trip",
+          "meaning": "去旅行",
+          "sourcePage": 52
+        },
+        {
+          "id": "g7b-u7-020",
+          "word": "process",
+          "meaning": "n. 过程",
+          "sourcePage": 52
+        },
+        {
+          "id": "g7b-u7-021",
+          "word": "theatre",
+          "meaning": "n. 戏院；剧场；电影院",
+          "sourcePage": 52,
+          "acceptedAnswers": [
+            "theater"
+          ]
+        },
+        {
+          "id": "g7b-u7-022",
+          "word": "factory",
+          "meaning": "n. 工厂",
+          "sourcePage": 52
+        },
+        {
+          "id": "g7b-u7-023",
+          "word": "terrible",
+          "meaning": "adj. 糟糕的",
+          "sourcePage": 53
+        },
+        {
+          "id": "g7b-u7-024",
+          "word": "actor",
+          "meaning": "n. 演员",
+          "sourcePage": 53
+        },
+        {
+          "id": "g7b-u7-025",
+          "word": "gun",
+          "meaning": "n. 枪",
+          "sourcePage": 53
+        },
+        {
+          "id": "g7b-u7-026",
+          "word": "try on",
+          "meaning": "试穿",
+          "sourcePage": 53
+        },
+        {
+          "id": "g7b-u7-027",
+          "word": "along",
+          "meaning": "prep. 沿着；顺着",
+          "sourcePage": 53
+        },
+        {
+          "id": "g7b-u7-028",
+          "word": "road",
+          "meaning": "n. 道路",
+          "sourcePage": 53
+        },
+        {
+          "id": "g7b-u7-029",
+          "word": "create",
+          "meaning": "v. 创造",
+          "sourcePage": 53
+        },
+        {
+          "id": "g7b-u7-030",
+          "word": "record",
+          "meaning": "v. 记录 n. 记录",
+          "sourcePage": 54
+        },
+        {
+          "id": "g7b-u7-031",
+          "word": "thought",
+          "meaning": "n. 想法",
+          "sourcePage": 54
+        },
+        {
+          "id": "g7b-u7-032",
+          "word": "skill",
+          "meaning": "n. 技能",
+          "sourcePage": 54
+        },
+        {
+          "id": "g7b-u7-033",
+          "word": "write down",
+          "meaning": "写下；记下",
+          "sourcePage": 54
+        },
+        {
+          "id": "g7b-u7-034",
+          "word": "explore",
+          "meaning": "v. 探索",
+          "sourcePage": 54
+        },
+        {
+          "id": "g7b-u7-035",
+          "word": "tent",
+          "meaning": "n. 帐篷",
+          "sourcePage": 54
+        },
+        {
+          "id": "g7b-u7-036",
+          "word": "cucumber",
+          "meaning": "n. 黄瓜",
+          "sourcePage": 54
+        },
+        {
+          "id": "g7b-u7-037",
+          "word": "from ... to ...",
+          "meaning": "从……到……",
+          "sourcePage": 54,
+          "acceptedAnswers": [
+            "from to"
+          ]
+        },
+        {
+          "id": "g7b-u7-038",
+          "word": "straight",
+          "meaning": "adv. 直接；立即；笔直地 adj. 直的",
+          "sourcePage": 54
+        },
+        {
+          "id": "g7b-u7-039",
+          "word": "fill",
+          "meaning": "v. 装满；盛满",
+          "sourcePage": 54
+        },
+        {
+          "id": "g7b-u7-040",
+          "word": "basket",
+          "meaning": "n. 篮子；筐",
+          "sourcePage": 54
+        },
+        {
+          "id": "g7b-u7-041",
+          "word": "teach",
+          "meaning": "v. 教",
+          "sourcePage": 54,
+          "textbookEntry": "teach (taught)"
+        },
+        {
+          "id": "g7b-u7-042",
+          "word": "branch",
+          "meaning": "n. 分支；树枝",
+          "sourcePage": 54
+        },
+        {
+          "id": "g7b-u7-043",
+          "word": "leaf",
+          "meaning": "n. 叶；叶子",
+          "sourcePage": 54,
+          "textbookEntry": "leaf (pl. leaves)"
+        },
+        {
+          "id": "g7b-u7-044",
+          "word": "finally",
+          "meaning": "adv. 终于",
+          "sourcePage": 54
+        },
+        {
+          "id": "g7b-u7-045",
+          "word": "think of",
+          "meaning": "考虑；想起",
+          "sourcePage": 54
+        },
+        {
+          "id": "g7b-u7-046",
+          "word": "grain",
+          "meaning": "n. 谷物；谷粒",
+          "sourcePage": 54
+        },
+        {
+          "id": "g7b-u7-047",
+          "word": "fresh",
+          "meaning": "adj. 新鲜的",
+          "sourcePage": 54
+        },
+        {
+          "id": "g7b-u7-048",
+          "word": "certainly",
+          "meaning": "adv. 肯定；当然",
+          "sourcePage": 54
+        },
+        {
+          "id": "g7b-u7-049",
+          "word": "diary",
+          "meaning": "n. 日记；日记本",
+          "sourcePage": 55
+        },
+        {
+          "id": "g7b-u7-050",
+          "word": "entry",
+          "meaning": "n. （日记的）一则；入口",
+          "sourcePage": 55
+        },
+        {
+          "id": "g7b-u7-051",
+          "word": "agree",
+          "meaning": "v. 赞成；同意",
+          "sourcePage": 55
+        },
+        {
+          "id": "g7b-u7-052",
+          "word": "agree with",
+          "meaning": "赞成；同意",
+          "sourcePage": 55
+        }
+      ]
+    },
+    {
+      "id": "g7b-u8",
+      "unit": 8,
+      "label": "第8单元",
+      "title": "Unit 8",
+      "words": [
+        {
+          "id": "g7b-u8-001",
+          "word": "upon",
+          "meaning": "prep. 在……上",
+          "sourcePage": 57
+        },
+        {
+          "id": "g7b-u8-002",
+          "word": "once upon a time",
+          "meaning": "从前；很久以前",
+          "sourcePage": 57
+        },
+        {
+          "id": "g7b-u8-003",
+          "word": "bite",
+          "meaning": "v. 咬；咬伤",
+          "sourcePage": 58,
+          "textbookEntry": "bite (bit)"
+        },
+        {
+          "id": "g7b-u8-004",
+          "word": "bite through",
+          "meaning": "咬穿",
+          "sourcePage": 58
+        },
+        {
+          "id": "g7b-u8-005",
+          "word": "net",
+          "meaning": "n. 网；网状物",
+          "sourcePage": 58
+        },
+        {
+          "id": "g7b-u8-006",
+          "word": "hunter",
+          "meaning": "n. 猎人；搜寻者",
+          "sourcePage": 58
+        },
+        {
+          "id": "g7b-u8-007",
+          "word": "promise",
+          "meaning": "v. 承诺；保证 n. 承诺；诺言",
+          "sourcePage": 58
+        },
+        {
+          "id": "g7b-u8-008",
+          "word": "long ago",
+          "meaning": "很久以前",
+          "sourcePage": 58
+        },
+        {
+          "id": "g7b-u8-009",
+          "word": "war",
+          "meaning": "n. 战争",
+          "sourcePage": 58
+        },
+        {
+          "id": "g7b-u8-010",
+          "word": "neighbour",
+          "meaning": "n. 邻居",
+          "sourcePage": 58,
+          "acceptedAnswers": [
+            "neighbor"
+          ]
+        },
+        {
+          "id": "g7b-u8-011",
+          "word": "wise",
+          "meaning": "adj. 明智的；高明的",
+          "sourcePage": 58
+        },
+        {
+          "id": "g7b-u8-012",
+          "word": "emperor",
+          "meaning": "n. 皇帝",
+          "sourcePage": 59
+        },
+        {
+          "id": "g7b-u8-013",
+          "word": "lie",
+          "meaning": "v. 撒谎 n. 谎言",
+          "sourcePage": 59
+        },
+        {
+          "id": "g7b-u8-014",
+          "word": "pretend",
+          "meaning": "v. 假装；伪装",
+          "sourcePage": 59
+        },
+        {
+          "id": "g7b-u8-015",
+          "word": "official",
+          "meaning": "n. 官员；高级职员",
+          "sourcePage": 59
+        },
+        {
+          "id": "g7b-u8-016",
+          "word": "silly",
+          "meaning": "adj. 愚蠢的；傻的",
+          "sourcePage": 59
+        },
+        {
+          "id": "g7b-u8-017",
+          "word": "decide",
+          "meaning": "v. 决定",
+          "sourcePage": 59
+        },
+        {
+          "id": "g7b-u8-018",
+          "word": "praise",
+          "meaning": "v. & n. 赞美；表扬",
+          "sourcePage": 59
+        },
+        {
+          "id": "g7b-u8-019",
+          "word": "afraid",
+          "meaning": "adj. 害怕的；担心的",
+          "sourcePage": 59
+        },
+        {
+          "id": "g7b-u8-020",
+          "word": "suddenly",
+          "meaning": "adv. 突然地；出乎意料地",
+          "sourcePage": 59
+        },
+        {
+          "id": "g7b-u8-021",
+          "word": "at first",
+          "meaning": "起初；最初",
+          "sourcePage": 60
+        },
+        {
+          "id": "g7b-u8-022",
+          "word": "truth",
+          "meaning": "n. 真相；事实",
+          "sourcePage": 60
+        },
+        {
+          "id": "g7b-u8-023",
+          "word": "tell the truth",
+          "meaning": "说实话",
+          "sourcePage": 60
+        },
+        {
+          "id": "g7b-u8-024",
+          "word": "make money",
+          "meaning": "赚钱",
+          "sourcePage": 60
+        },
+        {
+          "id": "g7b-u8-025",
+          "word": "true",
+          "meaning": "adj. 符合事实的；真正的",
+          "sourcePage": 60
+        },
+        {
+          "id": "g7b-u8-026",
+          "word": "hate",
+          "meaning": "v. 不喜欢；厌恶；讨厌",
+          "sourcePage": 60
+        },
+        {
+          "id": "g7b-u8-027",
+          "word": "get out",
+          "meaning": "逃脱；离开",
+          "sourcePage": 61
+        },
+        {
+          "id": "g7b-u8-028",
+          "word": "king",
+          "meaning": "n. 君主；国王",
+          "sourcePage": 61
+        },
+        {
+          "id": "g7b-u8-029",
+          "word": "artist",
+          "meaning": "n. 美术家；艺术家",
+          "sourcePage": 61
+        },
+        {
+          "id": "g7b-u8-030",
+          "word": "quickly",
+          "meaning": "adv. 快速地；很快",
+          "sourcePage": 61
+        },
+        {
+          "id": "g7b-u8-031",
+          "word": "smile",
+          "meaning": "v. 微笑 n. 微笑；笑容",
+          "sourcePage": 61
+        },
+        {
+          "id": "g7b-u8-032",
+          "word": "all over",
+          "meaning": "到处；遍及",
+          "sourcePage": 61
+        },
+        {
+          "id": "g7b-u8-033",
+          "word": "ugly",
+          "meaning": "adj. 丑陋的；难看的",
+          "sourcePage": 62
+        },
+        {
+          "id": "g7b-u8-034",
+          "word": "duckling",
+          "meaning": "n. 小鸭子",
+          "sourcePage": 62
+        },
+        {
+          "id": "g7b-u8-035",
+          "word": "real",
+          "meaning": "adj. 真的；真正的",
+          "sourcePage": 62
+        },
+        {
+          "id": "g7b-u8-036",
+          "word": "laugh at",
+          "meaning": "嘲笑",
+          "sourcePage": 62
+        },
+        {
+          "id": "g7b-u8-037",
+          "word": "go away",
+          "meaning": "走开",
+          "sourcePage": 62
+        },
+        {
+          "id": "g7b-u8-038",
+          "word": "search",
+          "meaning": "v. 寻找；搜寻",
+          "sourcePage": 62
+        },
+        {
+          "id": "g7b-u8-039",
+          "word": "search for",
+          "meaning": "寻找",
+          "sourcePage": 62
+        },
+        {
+          "id": "g7b-u8-040",
+          "word": "hen",
+          "meaning": "n. 母鸡",
+          "sourcePage": 62
+        },
+        {
+          "id": "g7b-u8-041",
+          "word": "hopefully",
+          "meaning": "adv. 有希望地",
+          "sourcePage": 62
+        },
+        {
+          "id": "g7b-u8-042",
+          "word": "purr",
+          "meaning": "v. （猫）发出呼噜声",
+          "sourcePage": 62
+        },
+        {
+          "id": "g7b-u8-043",
+          "word": "lay",
+          "meaning": "v. 下（蛋）；放置；搁",
+          "sourcePage": 62,
+          "textbookEntry": "lay (laid)"
+        },
+        {
+          "id": "g7b-u8-044",
+          "word": "swan",
+          "meaning": "n. 天鹅",
+          "sourcePage": 62
+        },
+        {
+          "id": "g7b-u8-045",
+          "word": "feather",
+          "meaning": "n. 羽毛",
+          "sourcePage": 62
+        },
+        {
+          "id": "g7b-u8-046",
+          "word": "to sb's surprise",
+          "meaning": "出乎某人的意料",
+          "sourcePage": 62,
+          "textbookEntry": "to sb’s surprise",
+          "acceptedAnswers": [
+            "to one's surprise"
+          ]
+        },
+        {
+          "id": "g7b-u8-047",
+          "word": "size",
+          "meaning": "n. 大小；尺寸",
+          "sourcePage": 63
+        },
+        {
+          "id": "g7b-u8-048",
+          "word": "only if",
+          "meaning": "只有",
+          "sourcePage": 63
+        },
+        {
+          "id": "g7b-u8-049",
+          "word": "fisherman",
+          "meaning": "n. 渔夫",
+          "sourcePage": 63,
+          "textbookEntry": "fisherman (pl. fishermen)"
+        },
+        {
+          "id": "g7b-u8-050",
+          "word": "fishing",
+          "meaning": "n. 钓鱼；捕鱼",
+          "sourcePage": 63
+        },
+        {
+          "id": "g7b-u8-051",
+          "word": "come out",
+          "meaning": "出现；盛开",
+          "sourcePage": 63
+        },
+        {
+          "id": "g7b-u8-052",
+          "word": "genie",
+          "meaning": "n. 妖怪；鬼",
+          "sourcePage": 63
+        },
+        {
+          "id": "g7b-u8-053",
+          "word": "die",
+          "meaning": "v. 死亡；消失",
+          "sourcePage": 63
+        },
+        {
+          "id": "g7b-u8-054",
+          "word": "make a promise",
+          "meaning": "许下诺言",
+          "sourcePage": 63
+        },
+        {
+          "id": "g7b-u8-055",
+          "word": "someone",
+          "meaning": "pron. 某人；有人",
+          "sourcePage": 63
+        },
+        {
+          "id": "g7b-u8-056",
+          "word": "set",
+          "meaning": "v. 使处于某种状况；使开始",
+          "sourcePage": 63
+        },
+        {
+          "id": "g7b-u8-057",
+          "word": "set ... free",
+          "meaning": "释放",
+          "sourcePage": 63,
+          "acceptedAnswers": [
+            "set free"
+          ]
+        },
+        {
+          "id": "g7b-u8-058",
+          "word": "rich",
+          "meaning": "adj. 富有的；富含……的",
+          "sourcePage": 63
+        },
+        {
+          "id": "g7b-u8-059",
+          "word": "powerful",
+          "meaning": "adj. 强大的；有影响力的",
+          "sourcePage": 63
+        },
+        {
+          "id": "g7b-u8-060",
+          "word": "anyone",
+          "meaning": "pron. 任何人；某个人",
+          "sourcePage": 63
+        },
+        {
+          "id": "g7b-u8-061",
+          "word": "instead of",
+          "meaning": "而不是；代替",
+          "sourcePage": 63
+        },
+        {
+          "id": "g7b-u8-062",
+          "word": "succeed in doing sth",
+          "meaning": "成功做成某事",
+          "sourcePage": 63,
+          "acceptedAnswers": [
+            "succeed in"
+          ]
+        },
+        {
+          "id": "g7b-u8-063",
+          "word": "himself",
+          "meaning": "pron. 他自己；他本人",
+          "sourcePage": 63
+        },
+        {
+          "id": "g7b-u8-064",
+          "word": "in the end",
+          "meaning": "最后；终究",
+          "sourcePage": 63
+        }
+      ]
+    }
+  ]
 }

@@ -26,10 +26,10 @@ function normalizeExternalCourse(id, data, fallbackMeta) {
     status: 'official-list',
     caseSensitive: !!w.caseSensitive,
     textbookEntry: w.textbookEntry || w.word,
-    sourcePage: unit.sourcePdfPage ?? null,
+    sourcePage: w.sourcePage ?? unit.sourcePdfPage ?? null,
     answers: [...new Set([w.word, ...(w.acceptedAnswers || []), ...(w.aliases || [])])],
     memory: w.memory || {
-      method: '课文生词回忆',
+      method: id === 'g7b' ? '教材单词回忆' : '课文生词回忆',
       hint: `结合 ${unit.label}${unit.title ? `（${unit.title}）` : ''} 与中文释义回忆英文拼写。`,
       example: '',
       exampleZh: ''
@@ -75,10 +75,10 @@ export function buildCourseCatalog({ g7aBook, g7aUnits, g7aWords, g7bData = null
   const g7b = normalizeExternalCourse('g7b', g7bData, {
     title: '人教版七年级下册（2024审定）',
     shortLabel: '人教版七年级下册',
-    coverageLabel: '七年级下册单元词表',
+    coverageLabel: '全册单元词表（Unit 1–Unit 8，共 454 词条）',
     edition: '义务教育教科书·英语·七年级下册（2022年版课标修订）',
-    scope: '教材词库入口已就绪；因原 .edupdf 文件受加密保护未直接解析，提供未加密 PDF 或书后词表后即可完整导入。',
-    verification: '待导入未加密教材词表。'
+    scope: '按人教版七年级下册书后 Vocabulary in Each Unit（p.97–p.105）完整录入 Unit 1–Unit 8 全部单词与短语（排除人名）。',
+    verification: '已对照全部 9 页教材原图逐条视觉核对录入并校验格式、去重与人名排除规则。'
   });
   const nce1 = normalizeExternalCourse('nce1', nce1Data, {
     title: '新概念英语第一册 · 课文生词与短语',
