@@ -1,6 +1,6 @@
 import {KNOWN_KEYS,EVENT_PREFIX,isLearningKey,validateStorageRecords} from './backup-validation.js';
 
-export const BACKUP_FORMAT='cijian-learning-backup',BACKUP_VERSION=1,APP_VERSION='1.15.5';
+export const BACKUP_FORMAT='cijian-learning-backup',BACKUP_VERSION=1,APP_VERSION='1.15.6';
 export const MAX_BACKUP_BYTES=24*1024*1024;
 export const ACTIVE_KEY='word-garden.backup-active.v1',GEN_PREFIX='word-garden.backup-generation.v1:';
 const WORKSPACE='word-garden.workspace.v2',CUSTOM='word-garden.custom.v1',PHRASES='word-garden.phrases.v1',TIMER='vocabulary.effective-practice.v1',NOVELTY='word-garden.practice-novelty.v1',VOICES='word-garden.kokoro-voices.v1';

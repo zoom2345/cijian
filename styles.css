@@ -217,7 +217,12 @@
 .quiz-row.is-correct{border-color:#9bd2b4;background:#f3fbf6}
 .quiz-row.is-wrong{border-color:#eab3b3;background:#fff7f7}
 .quiz-num{font-weight:700;color:#4a5e55}
-.quiz-input-wrap input{width:100%}
+.quiz-input-wrap input,.quiz-input-wrap textarea{width:100%;font:inherit;padding:8px 10px;border:1px solid var(--line,#dce5df);border-radius:8px}
+.quiz-input-wrap textarea{resize:vertical}
+.quiz-row.is-sentence-row{grid-template-columns:36px 1fr}
+.quiz-row.is-sentence-row .quiz-input-wrap{grid-column:2 / -1}
+.print-one-col{display:flex;flex-direction:column;gap:12px}
+.print-sentence-item .print-blank-line{height:28px}
 .quiz-row-feedback{grid-column:2 / -1}
 .quiz-summary{margin-bottom:18px}
 .autoplay-card{text-align:center;padding:28px 18px;border:1px solid var(--line,#dce5df);border-radius:14px;background:#fbfdfb;margin-top:12px}

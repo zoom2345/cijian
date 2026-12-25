@@ -1,4 +1,4 @@
-import {APP_VERSION,BACKUP_FORMAT,BACKUP_VERSION,createLearningStorage,mergeLearningRecords,parseBackup} from './learning-backup.js?v=1.15.5';
+import {APP_VERSION,BACKUP_FORMAT,BACKUP_VERSION,createLearningStorage,mergeLearningRecords,parseBackup} from './learning-backup.js?v=1.15.6';
 import {createSupabaseBackupRepository} from './cloud-sync.js';
 
 const TIMER='vocabulary.effective-practice.v1';

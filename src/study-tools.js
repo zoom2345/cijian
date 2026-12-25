@@ -1,5 +1,6 @@
 import { isCorrectAnswer } from './engine.js';
 import { spellingDiffHTML } from './spelling-diff.js';
+import { gradeSentence } from './sentence-dictation.js';
 
 const defaultEsc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -9,9 +10,18 @@ export function selectToolWords({
   wrongWords = [],
   dailyMistakeWords = [],
   customWords = [],
+  sentenceWords = [],
+  sentenceMistakeWords = [],
   masteredFn = () => false
 } = {}) {
   const singles = list => (list || []).filter(w => w && !w.customSentence);
+  if (scope === 'sentences-all') return (sentenceWords || []).filter(Boolean);
+  if (scope === 'sentences-mistakes') return (sentenceMistakeWords || []).filter(Boolean);
+  if (scope === 'sentences-custom') return (sentenceWords || []).filter(w => w?.status === 'custom');
+  if (typeof scope === 'string' && scope.startsWith('sentence-unit:')) {
+    const unitId = scope.slice('sentence-unit:'.length);
+    return (sentenceWords || []).filter(w => w && w.unitId === unitId);
+  }
   if (scope === 'mistakes') return singles(wrongWords);
   if (scope === 'daily-mistakes') return singles(dailyMistakeWords);
   if (scope === 'custom') return singles(customWords);
@@ -37,7 +47,7 @@ export function buildMockQuiz({
   order = 'random',
   rng = Math.random
 } = {}) {
-  const clean = (words || []).filter(w => w && !w.customSentence && w.english && w.chinese);
+  const clean = (words || []).filter(w => w && w.english && (mode === 'dictation' || w.chinese));
   const ordered = order === 'random' ? shuffleWith(clean, rng) : [...clean];
   const limit = count === 'all' ? ordered.length : Math.max(1, Math.min(ordered.length, Number(count) || 20));
   const picked = ordered.slice(0, limit);
@@ -49,8 +59,10 @@ export function buildMockQuiz({
     items: picked.map(w => ({
       wordId: w.id,
       english: w.english,
-      chinese: w.chinese,
+      chinese: w.chinese || '',
       unitId: w.unitId || '',
+      customSentence: !!w.customSentence,
+      acceptedAnswers: Array.isArray(w.acceptedAnswers) ? [...w.acceptedAnswers] : [],
       answers: Array.isArray(w.answers) && w.answers.length ? [...w.answers] : [w.english],
       caseSensitive: !!w.caseSensitive
     }))
@@ -63,18 +75,21 @@ export function gradeMockQuiz(quiz, answersByWordId = {}) {
   const results = items.map(item => {
     const input = String(answersByWordId[item.wordId] ?? '');
     const trimmed = input.trim();
-    const correct = trimmed.length > 0 && isCorrectAnswer(item, input);
+    const correct = trimmed.length > 0 && (item.customSentence
+      ? gradeSentence({ english: item.english, acceptedAnswers: item.acceptedAnswers || [] }, input).correct === true
+      : isCorrectAnswer(item, input));
     if (correct) correctCount++;
     return {
       wordId: item.wordId,
       english: item.english,
       chinese: item.chinese,
+      customSentence: !!item.customSentence,
       input,
       blank: trimmed.length === 0,
       correct,
       diffWord: {
         english: item.english,
-        answers: item.answers,
+        answers: item.customSentence ? [item.english, ...(item.acceptedAnswers || [])] : item.answers,
         caseSensitive: item.caseSensitive
       }
     };
@@ -101,31 +116,36 @@ export function buildPrintableSheetHTML({
   includeHint = false,
   esc = defaultEsc
 } = {}) {
-  const list = (words || []).filter(w => w && !w.customSentence);
+  const raw = (words || []).filter(Boolean);
+  const isSentenceSheet = raw.some(w => w.customSentence);
+  const list = raw;
   const safeLayout = ['bilingual', 'mask-en', 'mask-zh'].includes(layout) ? layout : 'bilingual';
 
   const rowHTML = (w, i) => {
     const hint = includeHint && w.memory?.hint ? `<div class="print-hint">${esc(w.memory.hint)}</div>` : '';
+    const itemCls = w.customSentence ? 'print-item print-sentence-item' : 'print-item';
     if (safeLayout === 'mask-en') {
-      return `<div class="print-item"><span class="print-num">${i + 1}.</span><div class="print-body"><div class="print-zh">${esc(w.chinese)}</div>${hint}<div class="print-blank-line" aria-label="手写英语横线"></div></div></div>`;
+      return `<div class="${itemCls}"><span class="print-num">${i + 1}.</span><div class="print-body"><div class="print-zh">${esc(w.chinese || '（听音写句子）')}</div>${hint}<div class="print-blank-line" aria-label="手写英语横线"></div></div></div>`;
     }
     if (safeLayout === 'mask-zh') {
-      return `<div class="print-item"><span class="print-num">${i + 1}.</span><div class="print-body"><div class="print-en" lang="en">${esc(w.english)}</div>${hint}<div class="print-blank-line" aria-label="手写中文释义横线"></div></div></div>`;
+      return `<div class="${itemCls}"><span class="print-num">${i + 1}.</span><div class="print-body"><div class="print-en" lang="en">${esc(w.english)}</div>${hint}<div class="print-blank-line" aria-label="手写中文释义横线"></div></div></div>`;
     }
-    return `<div class="print-item"><span class="print-num">${i + 1}.</span><div class="print-body"><div class="print-en" lang="en">${esc(w.english)}</div><div class="print-zh">${esc(w.chinese)}</div>${hint}</div><span class="print-check" aria-hidden="true">☐</span></div>`;
+    return `<div class="${itemCls}"><span class="print-num">${i + 1}.</span><div class="print-body"><div class="print-en" lang="en">${esc(w.english)}</div><div class="print-zh">${esc(w.chinese || '')}</div>${hint}</div><span class="print-check" aria-hidden="true">☐</span></div>`;
   };
 
+  const unitLabel = isSentenceSheet ? '句' : '词';
+  const gridCls = isSentenceSheet ? 'print-one-col' : 'print-two-col';
   const answerSection = (showAnswers && safeLayout !== 'bilingual' && list.length)
-    ? `<section class="print-answer-page"><h3>${esc(title)} · 参考答案（共 ${list.length} 词）</h3><div class="print-two-col">${list.map((w, i) => `<div class="print-answer-item"><span class="print-num">${i + 1}.</span><strong lang="en">${esc(w.english)}</strong> — <span>${esc(w.chinese)}</span></div>`).join('')}</div></section>`
+    ? `<section class="print-answer-page"><h3>${esc(title)} · 参考答案（共 ${list.length} ${unitLabel}）</h3><div class="${gridCls}">${list.map((w, i) => `<div class="print-answer-item"><span class="print-num">${i + 1}.</span><strong lang="en">${esc(w.english)}</strong> — <span>${esc(w.chinese || '')}</span></div>`).join('')}</div></section>`
     : '';
 
   return `<article class="print-sheet" data-print-layout="${safeLayout}">
   <header class="print-sheet-header">
     <h2>${esc(title)}</h2>
-    <p>${esc(subtitle)}${subtitle ? ' · ' : ''}共 ${list.length} 词</p>
+    <p>${esc(subtitle)}${subtitle ? ' · ' : ''}共 ${list.length} ${unitLabel}</p>
     ${safeLayout === 'mask-en' ? '<div class="print-meta-line">姓名：____________　日期：____________　得分：______ / ' + list.length + '</div>' : ''}
   </header>
-  ${list.length ? `<div class="print-two-col">${list.map(rowHTML).join('')}</div>` : '<p class="muted">当前范围暂无可打印单词。</p>'}
+  ${list.length ? `<div class="${gridCls}">${list.map(rowHTML).join('')}</div>` : `<p class="muted">当前范围暂无可打印${isSentenceSheet ? '句子' : '单词'}。</p>`}
   ${answerSection}
 </article>`;
 }
@@ -213,7 +233,21 @@ export function createStudyToolsController({
       const n = ctx.activeWords.filter(w => !w.customSentence && (w.unitId === u.id || (w.groupIds || []).includes(u.id))).length;
       return `<option value="${esc(u.id)}"${selected === u.id ? ' selected' : ''}>${esc(u.label)}${u.title ? ' · ' + esc(u.title) : ''}（${n}）</option>`;
     }).join('');
-    return core + units;
+    const sAll = (ctx.sentenceWords || []).length;
+    const sMis = (ctx.sentenceMistakeWords || []).length;
+    const sCus = (ctx.sentenceWords || []).filter(w => w?.status === 'custom').length;
+    const sGroup = sAll > 0 || sMis > 0
+      ? `<optgroup label="句子听写与默写">`
+        + `<option value="sentences-all"${selected === 'sentences-all' ? ' selected' : ''}>全部句子（${sAll}句）</option>`
+        + `<option value="sentences-mistakes"${selected === 'sentences-mistakes' ? ' selected' : ''}>句子错题本（${sMis}句）</option>`
+        + `<option value="sentences-custom"${selected === 'sentences-custom' ? ' selected' : ''}>自定义句子（${sCus}句）</option>`
+        + (ctx.sentenceUnits || []).map(u => {
+          const n = (ctx.sentenceWords || []).filter(w => w.unitId === u.id).length;
+          return `<option value="sentence-unit:${esc(u.id)}"${selected === 'sentence-unit:' + u.id ? ' selected' : ''}>${esc(u.label)}（${n}句）</option>`;
+        }).join('')
+        + `</optgroup>`
+      : '';
+    return `<optgroup label="单词词库">${core}${units}</optgroup>${sGroup}`;
   }
 
   const scopeTitle = (scope, ctx) => {
@@ -223,9 +257,17 @@ export function createStudyToolsController({
       mastered: `${ctx.courseLabel} · 已掌握词`,
       mistakes: '错词本',
       'daily-mistakes': '今日听写错词',
-      custom: '自定义单词'
+      custom: '自定义单词',
+      'sentences-all': '全部句子',
+      'sentences-mistakes': '句子错题本',
+      'sentences-custom': '自定义句子'
     };
     if (map[scope]) return map[scope];
+    if (typeof scope === 'string' && scope.startsWith('sentence-unit:')) {
+      const uid = scope.slice('sentence-unit:'.length);
+      const su = (ctx.sentenceUnits || []).find(x => x.id === uid);
+      return su ? `${su.label} · 句子` : '教材句子';
+    }
     const u = (ctx.activeUnits || []).find(x => x.id === scope);
     return u ? `${ctx.courseLabel} · ${u.label}` : ctx.courseLabel;
   };
@@ -381,25 +423,26 @@ export function createStudyToolsController({
       return controls + `<div class="empty"><h2>当前范围暂无可测单词</h2><p>请切换其他单元、错词本或自定义词范围。</p></div>`;
     }
 
+    const isSentenceQuiz = quiz.items.some(i => i.customSentence);
     const resultSummary = quizResult ? `<section class="panel quiz-summary no-print" role="status" aria-live="polite">
   <h2>小测成绩：${quizResult.correctCount} / ${quizResult.total}（正确率 ${quizResult.accuracy}%）</h2>
-  <p>本次错题 / 留空：<strong>${quizResult.wrongCount}</strong> 词。</p>
+  <p>本次错题 / 留空：<strong>${quizResult.wrongCount}</strong> ${isSentenceQuiz ? '句' : '词'}。</p>
   <div class="button-row">
-    ${quizResult.missedIds.length ? `<button type="button" class="primary" id="quiz-study-missed">先学习本次错词（${quizResult.missedIds.length}词）</button><button type="button" class="secondary" id="quiz-dictate-missed">再听写本次错词（${quizResult.missedIds.length}词）</button>` : '<span class="badge">全部答对！</span>'}
+    ${quizResult.missedIds.length ? `<button type="button" class="primary" id="quiz-study-missed">先学习本次错${isSentenceQuiz ? '句' : '词'}（${quizResult.missedIds.length}${isSentenceQuiz ? '句' : '词'}）</button><button type="button" class="secondary" id="quiz-dictate-missed">再听写本次错${isSentenceQuiz ? '句' : '词'}（${quizResult.missedIds.length}${isSentenceQuiz ? '句' : '词'}）</button>` : '<span class="badge">全部答对！</span>'}
     <button type="button" class="secondary" id="quiz-retry-new">再抽一组</button>
   </div>
 </section>` : '';
 
     const interactiveQuiz = `<section class="panel quiz-sheet no-print">
   <div class="panel-heading">
-    <h2>${quiz.mode === 'dictation' ? '模拟听写小测' : '模拟默写小测'}（${quiz.items.length} 题）</h2>
+    <h2>${quiz.mode === 'dictation' ? (isSentenceQuiz ? '模拟整句听写小测' : '模拟听写小测') : (isSentenceQuiz ? '模拟整句默写小测' : '模拟默写小测')}（${quiz.items.length} 题）</h2>
     <span class="badge">${esc(scopeTitle(quizScope, ctx))}</span>
   </div>
   <form id="quiz-form">
     <div class="quiz-list">
       ${quiz.items.map((item, idx) => {
         const res = quizResult?.results?.[idx] || null;
-        return `<div class="quiz-row ${res ? (res.correct ? 'is-correct' : 'is-wrong') : ''}">
+        return `<div class="quiz-row ${item.customSentence ? 'is-sentence-row' : ''} ${res ? (res.correct ? 'is-correct' : 'is-wrong') : ''}">
           <span class="quiz-num">${idx + 1}.</span>
           <div class="quiz-prompt">
             ${quiz.mode === 'dictation'
@@ -407,7 +450,9 @@ export function createStudyToolsController({
               : `<strong>${esc(item.chinese)}</strong>`}
           </div>
           <div class="quiz-input-wrap">
-            <input type="text" lang="en" autocomplete="off" autocapitalize="off" spellcheck="false" data-quiz-input="${esc(item.wordId)}" value="${esc(quizAnswers[item.wordId] || '')}" placeholder="输入英文"${quizResult ? ' disabled' : ''}>
+            ${item.customSentence
+              ? `<textarea rows="2" lang="en" autocomplete="off" autocapitalize="off" spellcheck="false" data-quiz-input="${esc(item.wordId)}" placeholder="输入完整英文句子"${quizResult ? ' disabled' : ''}>${esc(quizAnswers[item.wordId] || '')}</textarea>`
+              : `<input type="text" lang="en" autocomplete="off" autocapitalize="off" spellcheck="false" data-quiz-input="${esc(item.wordId)}" value="${esc(quizAnswers[item.wordId] || '')}" placeholder="输入英文"${quizResult ? ' disabled' : ''}>`}
           </div>
           ${res ? `<div class="quiz-row-feedback">${res.correct ? `<span class="badge">✓ 正确：${esc(item.english)}</span>` : (res.blank ? `<span class="badge red">未作答</span> 正确答案：<strong lang="en">${esc(item.english)}</strong>` : spellingDiffHTML(res.diffWord, res.input, esc))}</div>` : ''}
         </div>`;
@@ -562,10 +607,14 @@ export function createStudyToolsController({
         render(container);
       });
       container.querySelector('#quiz-study-missed')?.addEventListener('click', () => {
-        if (quizResult?.missedIds?.length) onStartStudyWords(quizResult.missedIds, '模拟小测错词学习');
+        if (!quizResult?.missedIds?.length) return;
+        const isSent = !!quiz?.items?.some(i => i.customSentence);
+        onStartStudyWords(quizResult.missedIds, isSent ? '模拟小测错句学习' : '模拟小测错词学习', { isSentence: isSent });
       });
       container.querySelector('#quiz-dictate-missed')?.addEventListener('click', () => {
-        if (quizResult?.missedIds?.length) onStartDictationWords(quizResult.missedIds, '模拟小测错词再听写');
+        if (!quizResult?.missedIds?.length) return;
+        const isSent = !!quiz?.items?.some(i => i.customSentence);
+        onStartDictationWords(quizResult.missedIds, isSent ? '模拟小测错句再听写' : '模拟小测错词再听写', { isSentence: isSent });
       });
     } else if (tab === 'autoplay') {
       const words = getAutoWords();
@@ -632,6 +681,14 @@ export function createStudyToolsController({
   return {
     render,
     stopAutoplay,
-    setTab: next => { if (['quiz', 'autoplay', 'print'].includes(next)) tab = next; }
+    setTab: next => { if (['quiz', 'autoplay', 'print'].includes(next)) tab = next; },
+    setQuizConfig: ({ scope, mode, count } = {}) => {
+      if (scope) quizScope = scope;
+      if (mode === 'dictation' || mode === 'spelling') quizMode = mode;
+      if (count !== undefined) quizCount = String(count);
+      quiz = null;
+      quizAnswers = {};
+      quizResult = null;
+    }
   };
 }

@@ -1,5 +1,5 @@
 import {supabaseClientFor} from './supabase-client.js';
-import {createAccountLearningStorage} from './cloud-storage.js?v=1.15.5';
+import {createAccountLearningStorage} from './cloud-storage.js?v=1.15.6';
 
 const gate=document.querySelector('#auth-gate'),app=document.querySelector('#learning-app'),client=supabaseClientFor(window);
 const USER_DOMAIN='accounts.cijian.invalid';
@@ -28,7 +28,7 @@ function loginView(message=''){
 
 async function enter(session,username=accountName(session.user)){
  if(entering)return;entering=true;gate.hidden=false;gate.innerHTML='<main class="auth-card auth-loading"><div class="auth-spinner" aria-hidden="true"></div><h1>正在读取学习进度</h1><p>请稍候，正在连接账号云端…</p></main>';
- try{const storage=await createAccountLearningStorage(client,session.user.id);window.__CIJIAN_ACCOUNT__={user:session.user,username};window.__CIJIAN_CLOUD_STORAGE__=storage;currentUserId=session.user.id;app.hidden=false;gate.hidden=true;await import('./app.js?v=1.15.5');}
+ try{const storage=await createAccountLearningStorage(client,session.user.id);window.__CIJIAN_ACCOUNT__={user:session.user,username};window.__CIJIAN_CLOUD_STORAGE__=storage;currentUserId=session.user.id;app.hidden=false;gate.hidden=true;await import('./app.js?v=1.15.6');}
  catch(error){entering=false;try{await client.auth.signOut();}catch{}loginView('账号进度读取失败：'+(error?.message||'请检查网络后重试。'));}
 }
 
